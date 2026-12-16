@@ -1,0 +1,1511 @@
+{
+  "id": "u9",
+  "order": 9,
+  "title": "Core irregular verbs: andare, fare, volere, potere",
+  "summary": "vado, faccio, voglio, posso and the rest; verb + infinitive",
+  "concept": {
+    "id": "irregular-verbs",
+    "title": "Core irregular verbs: andare, fare, volere, potere",
+    "rule": "*Andare* (go), *fare* (do/make), *volere* (want) and *potere* (can) do not follow the regular -are/-ere pattern in **io, tu, lui/lei and loro**. They are irregular because they are among the most-used verbs in the language, and very common words keep their old forms instead of being tidied up. The clue that makes them easier: **noi and voi** stay close to the infinitive (*andiamo, andate*; *vogliamo, volete*; *possiamo, potete*; *facciamo, fate*), so you only need to learn the four odd forms in the singular and the *loro* form. After *volere* and *potere* the second verb stays in the **infinitive**, because only the first verb carries the person; the infinitive just names the action (*voglio mangiare*, *posso aprire*).",
+    "examples": [
+      {
+        "it": "**Vado** a Roma. **Vado** in Italia. **Vado dal** medico.",
+        "en": "I go to Rome. I go to Italy. I go to the doctor (da + il = dal, going to a person)"
+      },
+      {
+        "it": "**Faccio** colazione alle otto.",
+        "en": "I have breakfast at eight."
+      },
+      {
+        "it": "**Facciamo** la spesa. **Faccio** una domanda.",
+        "en": "We do the shopping. I ask a question."
+      },
+      {
+        "it": "**Voglio** mangiare. Non **voglio** bere.",
+        "en": "I want to eat. I don't want to drink."
+      },
+      {
+        "it": "**Posso** aprire la finestra? **Possiamo** andare.",
+        "en": "Can I open the window? We can go."
+      }
+    ],
+    "compare": "English says *I want to eat* and *I can open*. Italian drops the *to*: the infinitive already means 'to eat', so *voglio mangiare* is just 'I want' + 'eat'. English *can* has no infinitive (you cannot say 'to can'), but Italian *potere* does, so it conjugates like any other verb: *posso, puoi, può*. Also, *vado* means both 'I go' and 'I am going'.",
+    "table": {
+      "headers": [
+        "",
+        "andare (go)",
+        "fare (do/make)",
+        "volere (want)",
+        "potere (can)"
+      ],
+      "rows": [
+        [
+          "io",
+          "**vado**",
+          "**faccio**",
+          "**voglio**",
+          "**posso**"
+        ],
+        [
+          "tu",
+          "**vai**",
+          "**fai**",
+          "**vuoi**",
+          "**puoi**"
+        ],
+        [
+          "lui/lei",
+          "**va**",
+          "**fa**",
+          "**vuole**",
+          "**può**"
+        ],
+        [
+          "noi",
+          "andiamo",
+          "**facciamo**",
+          "vogliamo",
+          "possiamo"
+        ],
+        [
+          "voi",
+          "andate",
+          "fate",
+          "volete",
+          "potete"
+        ],
+        [
+          "loro",
+          "**vanno**",
+          "**fanno**",
+          "**vogliono**",
+          "**possono**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u9l1",
+      "title": "Andare and fare",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ a Roma. (I go to Rome.)",
+          "options": [
+            "vado",
+            "vai",
+            "va",
+            "andiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vai": "*vai* is the *tu* form (you go). With *io* the form is *vado*.",
+            "va": "*va* is the *lui/lei* form (he/she goes). With *io* the form is *vado*.",
+            "andiamo": "*andiamo* is the *noi* form (we go). With *io* the form is *vado*."
+          },
+          "explanation": "*Andare* is irregular in the singular and in *loro*: vado, vai, va, vanno. The regular stem *and-* only returns in noi and voi."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ in Italia. (You go to Italy.)",
+          "options": [
+            "vai",
+            "vado",
+            "va",
+            "vanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vado": "*vado* is the *io* form (I go). With *tu* the form is *vai*.",
+            "va": "*va* is the *lui/lei* form. With *tu* the form is *vai*.",
+            "vanno": "*vanno* is the *loro* form (they go). With *tu* the form is *vai*."
+          },
+          "explanation": "Countries take *in*: *in Italia*. Cities take *a*: *a Roma*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Voi ___ colazione. (You all have breakfast.)",
+          "options": [
+            "fate",
+            "fanno",
+            "facciamo",
+            "fai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fanno": "*fanno* is the *loro* form (they do). With *voi* the form is *fate*.",
+            "facciamo": "*facciamo* is the *noi* form (we do). With *voi* the form is *fate*.",
+            "fai": "*fai* is the *tu* form (you, one person). With *voi* (several people) the form is *fate*."
+          },
+          "explanation": "*Fare colazione* literally means 'to make breakfast', but it is simply how Italian says 'to have breakfast'."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I go to Rome",
+          "answers": [
+            "Vado a Roma"
+          ],
+          "bank": [
+            "vado",
+            "a",
+            "Roma",
+            "vai",
+            "in"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vado in Roma",
+              "why": "*in* is used with countries and regions (*in Italia*). Cities take *a*: *a Roma*."
+            },
+            {
+              "wrong": "Vai a Roma",
+              "why": "*vai* is the *tu* form (you go). 'I go' is *vado*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We go to Italy",
+          "answers": [
+            "Andiamo in Italia",
+            "Noi andiamo in Italia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Andiamo a Italia",
+              "why": "Countries take *in*, not *a*: *in Italia*. *a* is for cities (*a Roma*)."
+            },
+            {
+              "wrong": "Vadiamo in Italia",
+              "why": "The *noi* form of *andare* is regular and keeps the stem: *andiamo*, not *vadiamo*. The odd *vad-* stem is only for io (vado)."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Facciamo colazione",
+          "answers": [
+            "We have breakfast"
+          ],
+          "bank": [
+            "we",
+            "have",
+            "breakfast",
+            "they",
+            "do"
+          ],
+          "explanation": "*Fare colazione* means 'to have breakfast', not 'to make breakfast'."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "vado",
+              "en": "I go"
+            },
+            {
+              "it": "vai",
+              "en": "you go"
+            },
+            {
+              "it": "va",
+              "en": "he/she goes"
+            },
+            {
+              "it": "andiamo",
+              "en": "we go"
+            },
+            {
+              "it": "vanno",
+              "en": "they go"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lui ___ la spesa. (He does the shopping.)",
+          "options": [
+            "fa",
+            "faccio",
+            "fai",
+            "fanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "faccio": "*faccio* is the *io* form (I do). With *lui* the form is *fa*.",
+            "fai": "*fai* is the *tu* form (you do). With *lui* the form is *fa*.",
+            "fanno": "*fanno* is the *loro* form (they do). *Lui* is one person, so *fa*."
+          },
+          "explanation": "*Fare la spesa* means 'to do the shopping' (for groceries)."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You do the shopping (one person)",
+          "answers": [
+            "Fai la spesa",
+            "Tu fai la spesa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Fa la spesa",
+              "why": "*fa* is the *lui/lei* form (he/she does). For *tu* the form is *fai*."
+            },
+            {
+              "wrong": "Fate la spesa",
+              "why": "*fate* is the *voi* form (several people). One person, *tu*, takes *fai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Loro vanno a scuola",
+          "answers": [
+            "They go to school",
+            "They are going to school"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the meaning",
+          "question": "Faccio una domanda.",
+          "options": [
+            "I ask a question",
+            "We ask a question",
+            "I do the shopping",
+            "I have breakfast"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "We ask a question": "*faccio* is the *io* form, so the subject is 'I'. 'We' would be *facciamo*.",
+            "I do the shopping": "The shopping is *la spesa*. *Una domanda* is a question.",
+            "I have breakfast": "Breakfast is *colazione*. *Una domanda* is a question."
+          },
+          "explanation": "Like English 'make a decision', Italian uses *fare* with a noun: *fare una domanda* (to ask a question)."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "They do the shopping",
+          "answers": [
+            "Fanno la spesa"
+          ],
+          "bank": [
+            "fanno",
+            "la",
+            "spesa",
+            "fa",
+            "facciamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Fa la spesa",
+              "why": "*fa* is singular (he/she does). 'They' is *loro*, which takes *fanno*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u9l2",
+      "title": "Volere and potere with infinitives",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ mangiare. (I want to eat.)",
+          "options": [
+            "voglio",
+            "vuoi",
+            "vuole",
+            "vogliono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vuoi": "*vuoi* is the *tu* form (you want). With *io* the form is *voglio*.",
+            "vuole": "*vuole* is the *lui/lei* form (he/she wants). With *io* the form is *voglio*.",
+            "vogliono": "*vogliono* is the *loro* form (they want). With *io* the form is *voglio*."
+          },
+          "explanation": "*Volere* is irregular in io, tu, lui/lei and loro. Only noi (*vogliamo*) and voi (*volete*) stay close to the infinitive."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ aprire la finestra? (Can you open the window?)",
+          "options": [
+            "puoi",
+            "posso",
+            "può",
+            "possono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "posso": "*posso* is the *io* form (I can). With *tu* the form is *puoi*.",
+            "può": "*può* is the *lui/lei* form (he/she can). With *tu* the form is *puoi*.",
+            "possono": "*possono* is the *loro* form (they can). With *tu* the form is *puoi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the second verb",
+          "question": "Vogliamo ___ il pane. (We want to eat the bread.)",
+          "options": [
+            "mangiare",
+            "mangiamo",
+            "mangio",
+            "mangia"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangiamo": "*vogliamo* already carries 'we'. The second verb is not conjugated again; it stays in the infinitive: *mangiare*.",
+            "mangio": "*mangio* is the *io* form. After *volere* the second verb stays in the infinitive, whoever the subject is.",
+            "mangia": "*mangia* is a conjugated form (he/she eats). After *volere* use the infinitive: *mangiare*."
+          },
+          "explanation": "Only the first verb changes with the person. The second verb stays as the plain infinitive: *voglio mangiare, vuoi mangiare, vogliamo mangiare*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I want to eat",
+          "answers": [
+            "Voglio mangiare"
+          ],
+          "bank": [
+            "voglio",
+            "mangiare",
+            "vuoi",
+            "mangio",
+            "di"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voglio mangio",
+              "why": "After *volere* the second verb stays in the infinitive: *mangiare*. Only *voglio* carries the person."
+            },
+            {
+              "wrong": "Voglio di mangiare",
+              "why": "*Volere* is followed directly by the infinitive, with no preposition. Italian has no word for the English 'to' here."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Can I open the window?",
+          "answers": [
+            "Posso aprire la finestra",
+            "Io posso aprire la finestra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Posso apro la finestra",
+              "why": "After *potere* the second verb stays in the infinitive: *aprire*. Only *posso* carries the person."
+            },
+            {
+              "wrong": "Puoi aprire la finestra",
+              "why": "*puoi* is the *tu* form (can you?). 'Can I' is *posso*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non voglio bere acqua",
+          "answers": [
+            "I don't want to drink water",
+            "I do not want to drink water",
+            "I don't want to drink any water"
+          ],
+          "explanation": "Negation goes before the first verb: *non voglio bere*."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "voglio",
+              "en": "I want"
+            },
+            {
+              "it": "vuoi",
+              "en": "you want"
+            },
+            {
+              "it": "possiamo",
+              "en": "we can"
+            },
+            {
+              "it": "potete",
+              "en": "you all can"
+            },
+            {
+              "it": "possono",
+              "en": "they can"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Loro ___ mangiare alle otto. (They want to eat at eight.)",
+          "options": [
+            "vogliono",
+            "vuole",
+            "vogliamo",
+            "voglio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vuole": "*vuole* is singular (he/she wants). 'They' is *loro*, which takes *vogliono*.",
+            "vogliamo": "*vogliamo* is the *noi* form (we want). 'They' is *loro*: *vogliono*.",
+            "voglio": "*voglio* is the *io* form (I want). 'They' is *loro*: *vogliono*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Vuoi un caffè?",
+          "answers": [
+            "Do you want a coffee"
+          ],
+          "bank": [
+            "do",
+            "you",
+            "want",
+            "a",
+            "coffee",
+            "can"
+          ],
+          "explanation": "Italian needs no helper word like English 'do': the question is just *vuoi...?* with a rising voice."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We can't go to Rome",
+          "answers": [
+            "Non possiamo andare a Roma",
+            "Noi non possiamo andare a Roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non possiamo andiamo a Roma",
+              "why": "After *potere* the second verb stays in the infinitive: *andare*, not *andiamo*."
+            },
+            {
+              "wrong": "Possiamo non andare a Roma",
+              "why": "That means 'we can choose not to go'. To say 'we cannot go', put *non* before the first verb: *non possiamo andare*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lui non ___ aprire la finestra. (He can't open the window.)",
+          "options": [
+            "può",
+            "posso",
+            "puoi",
+            "possono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "posso": "*posso* is the *io* form (I can). With *lui* the form is *può*.",
+            "puoi": "*puoi* is the *tu* form (you can). With *lui* the form is *può*.",
+            "possono": "*possono* is the *loro* form (they can). *Lui* is one person, so *può*."
+          },
+          "explanation": "*Può* has an accent on the u. It is the only potere form that carries one."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "You all want to go to school",
+          "answers": [
+            "Volete andare a scuola"
+          ],
+          "bank": [
+            "volete",
+            "andare",
+            "a",
+            "scuola",
+            "vogliamo",
+            "vado"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Volete andate a scuola",
+              "why": "After *volere* the second verb stays in the infinitive: *andare*, not *andate*."
+            },
+            {
+              "wrong": "Vogliamo andare a scuola",
+              "why": "*vogliamo* is the *noi* form (we want). 'You all' is *voi*: *volete*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u9l3",
+      "title": "Mixed practice",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Dove ___ tu? (Where are you going?)",
+          "options": [
+            "vai",
+            "va",
+            "andate",
+            "vado"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "va": "*va* is the *lui/lei* form. With *tu* the form is *vai*.",
+            "andate": "*andate* is the *voi* form (you, several people). With *tu* the form is *vai*.",
+            "vado": "*vado* is the *io* form (I go). With *tu* the form is *vai*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Che cosa ___ voi? (What are you all doing?)",
+          "options": [
+            "fate",
+            "fanno",
+            "facciamo",
+            "fai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fanno": "*fanno* is the *loro* form (they do). With *voi* the form is *fate*.",
+            "facciamo": "*facciamo* is the *noi* form (we do). With *voi* the form is *fate*.",
+            "fai": "*fai* is the *tu* form (one person). With *voi* the form is *fate*."
+          },
+          "explanation": "*Fare* is also the verb for 'what are you doing?': *Che cosa fai?*"
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ andare a Roma. (We want to go to Rome.)",
+          "options": [
+            "vogliamo",
+            "possiamo",
+            "vogliono",
+            "voglio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "possiamo": "*possiamo* has the right person (noi) but means 'we can'. 'We want' is *vogliamo*.",
+            "vogliono": "*vogliono* is the *loro* form (they want). 'We' is *noi*: *vogliamo*.",
+            "voglio": "*voglio* is the *io* form (I want). 'We' is *noi*: *vogliamo*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Where are you going?",
+          "answers": [
+            "Dove vai"
+          ],
+          "bank": [
+            "dove",
+            "vai",
+            "va",
+            "vado",
+            "che"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dove va",
+              "why": "*va* is the *lui/lei* form. 'You' (one person) takes *vai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I want to go to the doctor",
+          "answers": [
+            "Voglio andare dal medico",
+            "Io voglio andare dal medico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voglio andare al medico",
+              "why": "*al* is a + il, used for places. To go to a person (the doctor) Italian uses *da*: *da + il = dal*."
+            },
+            {
+              "wrong": "Voglio vado dal medico",
+              "why": "After *volere* the second verb stays in the infinitive: *andare*, not *vado*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Facciamo colazione alle otto",
+          "answers": [
+            "We have breakfast at eight",
+            "We have breakfast at 8",
+            "We are having breakfast at eight",
+            "We are having breakfast at 8",
+            "We have breakfast at eight o'clock",
+            "We eat breakfast at eight",
+            "We eat breakfast at 8"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "fare colazione",
+              "en": "to have breakfast"
+            },
+            {
+              "it": "fare la spesa",
+              "en": "to do the shopping"
+            },
+            {
+              "it": "fare una domanda",
+              "en": "to ask a question"
+            },
+            {
+              "it": "andare dal medico",
+              "en": "to go to the doctor"
+            },
+            {
+              "it": "aprire la finestra",
+              "en": "to open the window"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Sto bene, grazie",
+          "answers": [
+            "I'm fine, thank you",
+            "I am fine, thank you",
+            "I'm well, thank you",
+            "I am well, thank you",
+            "I'm fine, thanks",
+            "I am fine, thanks",
+            "I'm well, thanks",
+            "I am well, thanks"
+          ],
+          "explanation": "*Stare* (to stay, to be in a state) is another irregular verb. For now learn two chunks: *Come stai?* (How are you?) and *Sto bene* (I'm fine)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Loro non ___ fare la spesa. (They don't want to do the shopping.)",
+          "options": [
+            "vogliono",
+            "possono",
+            "vuole",
+            "fanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "possono": "*possono* means 'they can', so this would say 'they can't do the shopping'. The English says 'don't want', which is *vogliono*.",
+            "vuole": "*vuole* is singular (he/she wants). 'They' is *loro*: *vogliono*.",
+            "fanno": "*fanno* means 'they do', but *fare* is already in the sentence as the infinitive. The first verb must be *volere*: *vogliono*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She can't open the window",
+          "answers": [
+            "Non può aprire la finestra",
+            "Lei non può aprire la finestra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non puoi aprire la finestra",
+              "why": "*puoi* is the *tu* form (you can't). 'She' takes *può*."
+            },
+            {
+              "wrong": "Non può apre la finestra",
+              "why": "After *potere* the second verb stays in the infinitive: *aprire*, not *apre*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We do the shopping at eight",
+          "answers": [
+            "Facciamo la spesa alle otto"
+          ],
+          "bank": [
+            "facciamo",
+            "la",
+            "spesa",
+            "alle",
+            "otto",
+            "fanno",
+            "a"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Facciamo la spesa a otto",
+              "why": "Clock times use the articulated form *alle* (a + le, for 'ore'): *alle otto*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Vado ___ medico. (I go to the doctor.)",
+          "options": [
+            "dal",
+            "al",
+            "nel",
+            "del"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "al": "*al* (a + il) is for places. Going to a person, such as the doctor, takes *da*: *da + il = dal*.",
+            "nel": "*nel* is in + il, meaning 'in the'. It does not express going to a person.",
+            "del": "*del* is di + il, meaning 'of the'. Going to a person takes *da*: *dal*."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u9l4",
+      "title": "Everyday situations",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ al ristorante stasera. (We are going to the restaurant tonight.)",
+          "options": [
+            "andiamo",
+            "vado",
+            "vanno",
+            "andate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vado": "*vado* is the *io* form (I go). With *noi* the form is *andiamo*.",
+            "vanno": "*vanno* is the *loro* form (they go). With *noi* the form is *andiamo*.",
+            "andate": "*andate* is the *voi* form (you all go). With *noi* the form is *andiamo*."
+          },
+          "explanation": "*Al ristorante* is a + il. Places take *a* (*a Roma, al ristorante*); only going to a person takes *da* (*dal medico*)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lei ___ la cena stasera. (She is making dinner tonight.)",
+          "options": [
+            "fa",
+            "fai",
+            "faccio",
+            "fanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fai": "*fai* is the *tu* form (you do/make). With *lei* the form is *fa*.",
+            "faccio": "*faccio* is the *io* form (I make). With *lei* the form is *fa*.",
+            "fanno": "*fanno* is the *loro* form (they make). *Lei* is one person, so *fa*."
+          },
+          "explanation": "*Fare la cena* is the everyday way to say you are making dinner. Italian uses *fare* for many tasks where English picks a more specific verb."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the second verb",
+          "question": "Vuoi ___ a casa? (Do you want to go home?)",
+          "options": [
+            "andare",
+            "vai",
+            "vado",
+            "andiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vai": "*vai* is conjugated. *Vuoi* already carries the person (you), so the second verb stays in the infinitive: *andare*.",
+            "vado": "*vado* is the *io* form. After *volere* the second verb stays in the infinitive whoever the subject is: *andare*.",
+            "andiamo": "*andiamo* is the *noi* form. After *volere* the second verb stays in the infinitive: *andare*."
+          },
+          "explanation": "*A casa* means 'home' (going to your home) and takes no article. *In casa* would mean 'inside the house'."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am going home",
+          "answers": [
+            "Vado a casa"
+          ],
+          "bank": [
+            "vado",
+            "a",
+            "casa",
+            "in",
+            "vai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vado in casa",
+              "why": "*in casa* means 'inside the house'. To say you are heading home, Italian uses the fixed phrase *a casa*."
+            },
+            {
+              "wrong": "Vai a casa",
+              "why": "*vai* is the *tu* form (you go). 'I go' is *vado*."
+            }
+          ],
+          "explanation": "*Vado* covers both 'I go' and 'I am going', so no separate continuous form is needed."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We want to eat at the restaurant tonight",
+          "answers": [
+            "Stasera vogliamo mangiare al ristorante",
+            "Vogliamo mangiare al ristorante stasera",
+            "Stasera noi vogliamo mangiare al ristorante",
+            "Noi vogliamo mangiare al ristorante stasera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Stasera vogliamo mangiamo al ristorante",
+              "why": "After *volere* the second verb stays in the infinitive: *mangiare*, not *mangiamo*."
+            },
+            {
+              "wrong": "Stasera vogliamo mangiare nel ristorante",
+              "why": "*nel* (in + il) means 'inside the'. 'At the restaurant' as a place to go takes *a*: *al ristorante*."
+            },
+            {
+              "wrong": "Stasera voglio mangiare al ristorante",
+              "why": "*voglio* is the *io* form (I want). 'We want' is *vogliamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Non possiamo mangiare a casa",
+          "answers": [
+            "We cannot eat at home"
+          ],
+          "bank": [
+            "we",
+            "cannot",
+            "eat",
+            "at",
+            "home",
+            "don't",
+            "go",
+            "want"
+          ],
+          "explanation": "*Non* goes before the first verb (*possiamo*), and *mangiare* stays in the infinitive."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "casa",
+              "en": "home, house"
+            },
+            {
+              "it": "cena",
+              "en": "dinner"
+            },
+            {
+              "it": "ristorante",
+              "en": "restaurant"
+            },
+            {
+              "it": "stasera",
+              "en": "tonight"
+            },
+            {
+              "it": "pagare",
+              "en": "to pay"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the meaning",
+          "question": "Che cosa vuoi fare stasera?",
+          "options": [
+            "What do you want to do tonight?",
+            "What can you do tonight?",
+            "What do they want to do tonight?",
+            "Where do you want to go tonight?"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "What can you do tonight?": "*Vuoi* comes from *volere* (to want), not *potere* (can). 'Can you' would be *puoi*.",
+            "What do they want to do tonight?": "*vuoi* is the *tu* form. 'They want' would be *vogliono*.",
+            "Where do you want to go tonight?": "*Che cosa* means 'what'; 'where' is *dove*. Also *fare* means 'to do', not 'to go'."
+          },
+          "explanation": "*Che cosa* + *volere* + infinitive is a very common question frame. *Fare* stays in the infinitive because *vuoi* carries the person."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Stasera facciamo la cena a casa",
+          "answers": [
+            "Tonight we make dinner at home",
+            "Tonight we are making dinner at home",
+            "Tonight we are making dinner at home",
+            "We make dinner at home tonight",
+            "We are making dinner at home tonight",
+            "Tonight we cook dinner at home",
+            "Tonight we are cooking dinner at home",
+            "This evening we make dinner at home",
+            "This evening we are making dinner at home"
+          ],
+          "explanation": "Time words such as *stasera* usually come first, but they can also go at the end: *Facciamo la cena a casa stasera*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Can you all go to the doctor tonight?",
+          "answers": [
+            "Potete andare dal medico stasera",
+            "Stasera potete andare dal medico",
+            "Voi potete andare dal medico stasera",
+            "Stasera voi potete andare dal medico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Potete andare al medico stasera",
+              "why": "*al* (a + il) is for places. Going to a person, the doctor, takes *da*: *da + il = dal*."
+            },
+            {
+              "wrong": "Potete andate dal medico stasera",
+              "why": "After *potere* the second verb stays in the infinitive: *andare*, not *andate*."
+            },
+            {
+              "wrong": "Puoi andare dal medico stasera",
+              "why": "*puoi* is the *tu* form (one person). 'You all' is *voi*: *potete*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Loro non ___ pagare. (They don't want to pay.)",
+          "options": [
+            "vogliono",
+            "possono",
+            "vuole",
+            "pagano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "possono": "*possono* means 'they can', which would say they are unable to pay. The English says 'don't want', which is *vogliono*.",
+            "vuole": "*vuole* is singular (he/she wants). 'They' is *loro*: *vogliono*.",
+            "pagano": "*pagano* means 'they pay'. But *pagare* is already in the sentence as the infinitive, so the first verb must be *volere*: *vogliono*."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u9l5",
+      "title": "Mixing it with earlier units",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Marta ___ stanca e vuole andare a casa. (Marta is tired and wants to go home.)",
+          "options": [
+            "è",
+            "ha",
+            "sono",
+            "va"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha": "*ha* is *avere* (has). Tiredness is a state, so Italian uses *essere*: *è stanca*.",
+            "sono": "*sono* is the *io* or *loro* form of *essere* (I am / they are). *Marta* is one person, so *è*.",
+            "va": "*va* means 'goes'. The sentence needs 'is' before the adjective *stanca*: *è*."
+          },
+          "explanation": "The adjective *stanca* ends in *-a* because Marta is feminine. With *essere*, the adjective agrees with the subject."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Noi ___ fame e vogliamo mangiare. (We are hungry and want to eat.)",
+          "options": [
+            "abbiamo",
+            "siamo",
+            "hanno",
+            "facciamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "siamo": "*siamo* is *essere* (we are). Italian says 'we have hunger' with *avere*: *abbiamo fame*.",
+            "hanno": "*hanno* is the *loro* form of *avere* (they have). With *noi* the form is *abbiamo*.",
+            "facciamo": "*facciamo* means 'we do/make'. Hunger is expressed with *avere*: *abbiamo fame*."
+          },
+          "explanation": "Hunger is something you *have* in Italian: *ho fame, hai fame, abbiamo fame*. English uses 'to be' here, so this is a classic mistake."
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Facciamo colazione ___ sette. (We have breakfast at seven.)",
+          "options": [
+            "alle",
+            "a",
+            "le",
+            "nelle"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "a": "*a* alone does not work with clock times. Italian uses the articulated form *alle* (a + le, for 'ore').",
+            "le": "*le* is just 'the'. The sentence needs 'at': *alle sette*.",
+            "nelle": "*nelle* is in + le, meaning 'in the'. Clock times take *alle*."
+          },
+          "explanation": "Clock times take *alle* (a + le) because *ore* (hours) is feminine plural: *alle sette, alle otto*. The exception is one o'clock: *all'una*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "She wants to go to school at eight",
+          "answers": [
+            "Vuole andare a scuola alle otto",
+            "Lei vuole andare a scuola alle otto"
+          ],
+          "bank": [
+            "lei",
+            "vuole",
+            "andare",
+            "a",
+            "scuola",
+            "alle",
+            "otto",
+            "vuoi",
+            "vanno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vuole andare a scuola a otto",
+              "why": "Clock times use the articulated form *alle* (a + le): *alle otto*."
+            },
+            {
+              "wrong": "Vuoi andare a scuola alle otto",
+              "why": "*vuoi* is the *tu* form (you want). 'She wants' is *vuole*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Where do they want to go?",
+          "answers": [
+            "Dove vogliono andare",
+            "Dove vogliono andare loro",
+            "Loro dove vogliono andare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dove vogliono vanno",
+              "why": "After *volere* the second verb stays in the infinitive: *andare*, not *vanno*."
+            },
+            {
+              "wrong": "Dove vuole andare",
+              "why": "*vuole* is singular (he/she wants). 'They' is *loro*: *vogliono*."
+            }
+          ],
+          "explanation": "Italian questions need no helper like English 'do': *dove* + the verb is enough."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il medico non può aprire la finestra",
+          "answers": [
+            "The doctor can't open the window",
+            "The doctor cannot open the window",
+            "The doctor is not able to open the window",
+            "The doctor isn't able to open the window"
+          ],
+          "explanation": "*Può* is the *lui/lei* form of *potere*. *Non* goes before it, and *aprire* stays in the infinitive."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ho fame",
+              "en": "I'm hungry"
+            },
+            {
+              "it": "sono stanco",
+              "en": "I'm tired"
+            },
+            {
+              "it": "vado a casa",
+              "en": "I go home"
+            },
+            {
+              "it": "voglio bere",
+              "en": "I want to drink"
+            },
+            {
+              "it": "non posso andare",
+              "en": "I can't go"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I'm not hungry, but I want a coffee",
+          "answers": [
+            "Non ho fame, ma voglio un caffè",
+            "Io non ho fame, ma voglio un caffè",
+            "Non ho fame ma voglio un caffè"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non sono fame, ma voglio un caffè",
+              "why": "Italian uses *avere* for hunger: *non ho fame* ('I don't have hunger'), not *essere*."
+            },
+            {
+              "wrong": "Non ho fame, ma posso un caffè",
+              "why": "*posso* means 'I can'. 'I want' is *voglio*."
+            }
+          ],
+          "explanation": "*Non* goes before *ho*. Note that *un caffè* uses *un* because *caffè* is masculine."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Anna e Luca sono stanchi e ___ andare a casa. (Anna and Luca are tired and want to go home.)",
+          "options": [
+            "vogliono",
+            "vuole",
+            "vogliamo",
+            "vanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vuole": "*vuole* is singular (he/she wants). Two people, *loro*, take *vogliono*.",
+            "vogliamo": "*vogliamo* is the *noi* form (we want). Anna and Luca are 'they': *vogliono*.",
+            "vanno": "*vanno* means 'they go', but *andare* is already the infinitive that follows. The first verb must be *volere*: *vogliono*."
+          },
+          "explanation": "*Stanchi* is masculine plural because the group includes Luca. A mixed group takes the masculine plural."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Dove andate stasera?",
+          "answers": [
+            "Where are you going tonight",
+            "Where do you go tonight"
+          ],
+          "bank": [
+            "where",
+            "are",
+            "you",
+            "going",
+            "tonight",
+            "do",
+            "go",
+            "want"
+          ],
+          "explanation": "*Andate* is the *voi* form, so 'you' is plural here (you all). English has no separate plural 'you', but Italian does."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I ask the doctor two questions",
+          "answers": [
+            "Faccio due domande al medico",
+            "Io faccio due domande al medico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Faccio due domande dal medico",
+              "why": "*dal* (da + il) is for going to a person's place. Asking someone a question uses *a*: *al medico* (to the doctor)."
+            },
+            {
+              "wrong": "Faccio due domanda al medico",
+              "why": "After *due* the noun is plural: *domande*, not *domanda*."
+            }
+          ],
+          "explanation": "*Fare una domanda a qualcuno* is 'to ask someone a question': the person you ask takes *a*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Choose the correct sentence. (I can't go home at seven.)",
+          "options": [
+            "Non posso andare a casa alle sette.",
+            "Non posso vado a casa alle sette.",
+            "Non posso andare a casa a sette.",
+            "Posso non andare a casa alle sette."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Non posso vado a casa alle sette.": "After *potere* the second verb stays in the infinitive: *andare*, not *vado*.",
+            "Non posso andare a casa a sette.": "Clock times take *alle* (a + le), not plain *a*: *alle sette*.",
+            "Posso non andare a casa alle sette.": "With *non* after *posso*, this means 'I can choose not to go'. To say 'I can't', put *non* before the first verb."
+          },
+          "showHint": true
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "andare",
+      "en": "to go"
+    },
+    {
+      "it": "fare",
+      "en": "to do, to make"
+    },
+    {
+      "it": "volere",
+      "en": "to want"
+    },
+    {
+      "it": "potere",
+      "en": "to be able to, can"
+    },
+    {
+      "it": "aprire",
+      "en": "to open"
+    },
+    {
+      "it": "mangiare",
+      "en": "to eat"
+    },
+    {
+      "it": "bere",
+      "en": "to drink"
+    },
+    {
+      "it": "colazione",
+      "en": "breakfast",
+      "gender": "f",
+      "plural": "colazioni"
+    },
+    {
+      "it": "spesa",
+      "en": "shopping (groceries)",
+      "gender": "f",
+      "plural": "spese"
+    },
+    {
+      "it": "domanda",
+      "en": "question",
+      "gender": "f",
+      "plural": "domande"
+    },
+    {
+      "it": "medico",
+      "en": "doctor",
+      "gender": "m",
+      "plural": "medici"
+    },
+    {
+      "it": "finestra",
+      "en": "window",
+      "gender": "f",
+      "plural": "finestre"
+    },
+    {
+      "it": "pane",
+      "en": "bread",
+      "gender": "m"
+    },
+    {
+      "it": "caffè",
+      "en": "coffee",
+      "gender": "m",
+      "plural": "caffè"
+    },
+    {
+      "it": "acqua",
+      "en": "water",
+      "gender": "f"
+    },
+    {
+      "it": "Italia",
+      "en": "Italy",
+      "gender": "f"
+    },
+    {
+      "it": "casa",
+      "en": "home, house",
+      "gender": "f",
+      "plural": "case"
+    },
+    {
+      "it": "cena",
+      "en": "dinner",
+      "gender": "f",
+      "plural": "cene"
+    },
+    {
+      "it": "ristorante",
+      "en": "restaurant",
+      "gender": "m",
+      "plural": "ristoranti"
+    },
+    {
+      "it": "stasera",
+      "en": "tonight, this evening"
+    },
+    {
+      "it": "pagare",
+      "en": "to pay"
+    }
+  ],
+  "glossary": {
+    "andare": "to go",
+    "fare": "to do, to make",
+    "volere": "to want",
+    "potere": "to be able to, can",
+    "vado": "I go",
+    "vai": "you go",
+    "va": "he/she goes",
+    "andiamo": "we go",
+    "andate": "you all go",
+    "vanno": "they go",
+    "vadiamo": "(incorrect form)",
+    "faccio": "I do / make",
+    "fai": "you do / make",
+    "fa": "he/she does / makes",
+    "facciamo": "we do / make",
+    "fate": "you all do / make",
+    "fanno": "they do / make",
+    "voglio": "I want",
+    "vuoi": "you want",
+    "vuole": "he/she wants",
+    "vogliamo": "we want",
+    "volete": "you all want",
+    "vogliono": "they want",
+    "posso": "I can",
+    "puoi": "you can",
+    "può": "he/she can",
+    "possiamo": "we can",
+    "potete": "you all can",
+    "possono": "they can",
+    "mangiare": "to eat",
+    "mangio": "I eat",
+    "mangia": "he/she eats",
+    "mangiamo": "we eat",
+    "bere": "to drink",
+    "aprire": "to open",
+    "apro": "I open",
+    "apre": "he/she opens",
+    "colazione": "breakfast",
+    "spesa": "shopping (groceries)",
+    "domanda": "question",
+    "medico": "doctor",
+    "finestra": "window",
+    "pane": "bread",
+    "caffè": "coffee",
+    "acqua": "water",
+    "italia": "Italy",
+    "roma": "Rome",
+    "scuola": "school",
+    "dal": "to the (da + il)",
+    "al": "to the (a + il)",
+    "nel": "in the (in + il)",
+    "del": "of the (di + il)",
+    "alle": "at (a + le, for clock times)",
+    "otto": "eight",
+    "il": "the (m. sing.)",
+    "la": "the (f. sing.)",
+    "un": "a / an (m.)",
+    "una": "a / an (f.)",
+    "a": "to / at / in",
+    "in": "in / to",
+    "non": "not",
+    "io": "I",
+    "tu": "you (one person)",
+    "lui": "he",
+    "lei": "she",
+    "noi": "we",
+    "voi": "you (several people)",
+    "loro": "they",
+    "dove": "where",
+    "che": "what",
+    "cosa": "thing",
+    "come": "how",
+    "stai": "you are (state), you stay",
+    "sto": "I am (state), I stay",
+    "bene": "well, fine",
+    "grazie": "thank you",
+    "di": "of",
+    "casa": "home, house",
+    "cena": "dinner",
+    "ristorante": "restaurant",
+    "stasera": "tonight, this evening",
+    "pagare": "to pay",
+    "sette": "seven",
+    "due": "two",
+    "domande": "questions",
+    "stanca": "tired (f.)",
+    "stanco": "tired (m.)",
+    "stanchi": "tired (m. pl.)",
+    "è": "is",
+    "ho": "I have",
+    "hai": "you have",
+    "ha": "he/she has",
+    "abbiamo": "we have",
+    "hanno": "they have",
+    "fame": "hunger",
+    "ma": "but",
+    "e": "and",
+    "sono": "I am / they are",
+    "siamo": "we are",
+    "anna": "Anna",
+    "luca": "Luca",
+    "marta": "Marta",
+    "pagano": "they pay"
+  }
+}

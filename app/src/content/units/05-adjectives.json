@@ -1,0 +1,1464 @@
+{
+  "id": "u5",
+  "order": 5,
+  "title": "Adjective agreement",
+  "summary": "alto/alta/alti/alte, grande/grandi, adjectives after the noun",
+  "concept": {
+    "id": "adjective-agreement",
+    "title": "Adjective agreement",
+    "rule": "An Italian adjective is 'tuned' to the noun it describes: it copies the noun's **gender** and **number**, just as articles do. Adjectives ending in **-o** have four forms (*alto, alta, alti, alte*), while adjectives ending in **-e** have only two (*grande, grandi*), because that -e carries number but no gender. Adjectives normally go **after** the noun, and with *essere* they still agree with the subject: *la casa è grande*, *i libri sono nuovi*. The matching endings show which words belong together, so check the noun first and then copy its gender and number.",
+    "examples": [
+      {
+        "it": "il ragazzo **alto**, i ragazzi **alti**",
+        "en": "the tall boy, the tall boys"
+      },
+      {
+        "it": "la ragazza **alta**, le ragazze **alte**",
+        "en": "the tall girl, the tall girls"
+      },
+      {
+        "it": "una casa **grande**, due case **grandi**",
+        "en": "a big house, two big houses (-e adjectives: same for m. and f.)"
+      },
+      {
+        "it": "la casa è **nuova**, i libri sono **nuovi**",
+        "en": "the house is new, the books are new (agrees with essere too)"
+      },
+      {
+        "it": "un amico **stanco**, due amiche **stanche**",
+        "en": "a tired friend, two tired friends (h keeps the c hard)"
+      }
+    ],
+    "compare": "In English the adjective never changes and goes before the noun: *a green house*, *green houses*. In Italian the adjective goes after the noun and changes its ending: *una casa verde*, *case verdi*. (A few common adjectives can also go before the noun, but for now put them after.) Colours and nationalities always go after.",
+    "table": {
+      "headers": [
+        "Type",
+        "Masc. sing.",
+        "Masc. pl.",
+        "Fem. sing.",
+        "Fem. pl."
+      ],
+      "rows": [
+        [
+          "-o adjective",
+          "**alto**",
+          "**alti**",
+          "**alta**",
+          "**alte**"
+        ],
+        [
+          "-e adjective",
+          "**grande**",
+          "**grandi**",
+          "**grande**",
+          "**grandi**"
+        ],
+        [
+          "-co / -ca (add h)",
+          "**stanco**",
+          "**stanchi**",
+          "**stanca**",
+          "**stanche**"
+        ],
+        [
+          "blu (never changes)",
+          "**blu**",
+          "**blu**",
+          "**blu**",
+          "**blu**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u5l1",
+      "title": "Adjectives in -o",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Il ragazzo è ___. (The boy is tall.)",
+          "options": [
+            "alto",
+            "alta",
+            "alti",
+            "alte"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "alta": "*alta* is feminine. *ragazzo* is masculine (-o), so the adjective must be masculine too.",
+            "alti": "*alti* is masculine plural. *il ragazzo* is one boy, so the adjective stays singular.",
+            "alte": "*alte* is feminine plural. The subject is one boy, so both gender and number are wrong."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "La casa è ___. (The house is new.)",
+          "options": [
+            "nuova",
+            "nuovo",
+            "nuovi",
+            "nuove"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "nuovo": "*nuovo* is masculine. *casa* is feminine (-a), so the adjective takes the -a form.",
+            "nuovi": "*nuovi* is masculine plural. *la casa* is one feminine house.",
+            "nuove": "*nuove* is feminine, which is right, but it is plural. *la casa* is singular, so *nuova*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "I libri sono ___. (The books are old.)",
+          "options": [
+            "vecchi",
+            "vecchio",
+            "vecchia",
+            "vecchie"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vecchio": "*vecchio* is singular. *i libri* is plural, so the adjective must be plural too.",
+            "vecchia": "*vecchia* is feminine singular. *libri* is masculine plural.",
+            "vecchie": "*vecchie* is feminine plural. *libro* is masculine, so the plural is *vecchi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Le ragazze sono ___. (The girls are tired.)",
+          "options": [
+            "stanche",
+            "stanchi",
+            "stanca",
+            "stanco"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "stanchi": "*stanchi* is masculine plural. *le ragazze* is feminine, so the ending is -e: *stanche*.",
+            "stanca": "*stanca* is feminine, but singular. *le ragazze* is plural.",
+            "stanco": "*stanco* is masculine singular. The girls are feminine and plural."
+          },
+          "explanation": "Adjectives in -co/-ca add an **h** in the plural (*stanche, stanchi*) to keep the c hard, like a k. Without the h, *stanci* would be pronounced like *stanchee*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The book is new.",
+          "answers": [
+            "il libro è nuovo"
+          ],
+          "bank": [
+            "il",
+            "libro",
+            "è",
+            "nuovo",
+            "nuova",
+            "sono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "il libro è nuova",
+              "why": "*libro* is masculine, so the adjective is *nuovo*. *nuova* is the feminine form."
+            },
+            {
+              "wrong": "il libro sono nuovo",
+              "why": "*sono* is the plural of *essere* (they are, I am). One book takes *è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The girl is tall.",
+          "answers": [
+            "la ragazza è alta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "la ragazza è alto",
+              "why": "*ragazza* is feminine (-a), so the adjective ends in -a: *alta*."
+            },
+            {
+              "wrong": "la ragazza è alte",
+              "why": "*alte* is plural. One girl needs the singular *alta*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "gli zaini sono vecchi",
+          "answers": [
+            "the backpacks are old"
+          ],
+          "bank": [
+            "the",
+            "backpacks",
+            "are",
+            "old",
+            "is",
+            "backpack"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "alto",
+              "en": "tall"
+            },
+            {
+              "it": "piccolo",
+              "en": "small"
+            },
+            {
+              "it": "nuovo",
+              "en": "new"
+            },
+            {
+              "it": "vecchio",
+              "en": "old"
+            },
+            {
+              "it": "stanco",
+              "en": "tired"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am tired. (said by a man)",
+          "answers": [
+            "sono stanco",
+            "io sono stanco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "sono stanca",
+              "why": "*stanca* is feminine. A man describes himself with the masculine form, *stanco*; the adjective agrees with the person it describes."
+            },
+            {
+              "wrong": "sono stanchi",
+              "why": "*stanchi* is plural. One man is singular: *stanco*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho un amico ___. (I have a nice friend.)",
+          "options": [
+            "simpatico",
+            "simpatica",
+            "simpatici",
+            "simpatiche"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "simpatica": "*simpatica* is feminine. *un amico* is masculine.",
+            "simpatici": "*simpatici* is plural. *un amico* is one friend.",
+            "simpatiche": "*simpatiche* is feminine plural. *un amico* is masculine singular."
+          },
+          "explanation": "*simpatico* describes a likeable person. After the noun, it copies the noun's gender and number, just like when it follows *essere*."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "le case sono nuove",
+          "answers": [
+            "the houses are new"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The friends (female) are nice.",
+          "answers": [
+            "le amiche sono simpatiche"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le amiche sono simpatici",
+              "why": "*simpatici* is masculine plural. *amiche* is feminine, so the ending is -e: *simpatiche* (the h keeps the c hard)."
+            },
+            {
+              "wrong": "le amiche sono simpatica",
+              "why": "*simpatica* is singular. *le amiche* is plural, so the adjective is plural too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5l2",
+      "title": "Adjectives in -e and word order",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "La casa è ___. (The house is big.)",
+          "options": [
+            "grande",
+            "grandi",
+            "grando",
+            "granda"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "grandi": "*grandi* is plural. *la casa* is one house, so the singular *grande*.",
+            "grando": "*grande* belongs to the -e group, which never switches to -o. The singular stays *grande* for both genders.",
+            "granda": "*grande* belongs to the -e group, which never switches to -a. The singular stays *grande* for both genders."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "I libri sono ___. (The books are green.)",
+          "options": [
+            "verdi",
+            "verde",
+            "verdo",
+            "verda"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "verde": "*verde* is singular. *i libri* is plural, and -e adjectives make the plural with -i.",
+            "verdo": "*verde* is an -e adjective, so it has no -o form. The plural is *verdi*.",
+            "verda": "*verde* is an -e adjective, so it has no -a form. The plural is *verdi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Il ragazzo è ___. (The boy is happy.)",
+          "options": [
+            "felice",
+            "felici",
+            "felico",
+            "felica"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "felici": "*felici* is plural. One boy is singular: *felice*.",
+            "felico": "*felice* is an -e adjective. It does not change to -o for masculine words.",
+            "felica": "*felice* is an -e adjective. It does not change to -a for feminine words, and *ragazzo* is masculine anyway."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct phrase",
+          "question": "A green book",
+          "options": [
+            "un libro verde",
+            "un verde libro",
+            "un libro verda",
+            "un libri verde"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un verde libro": "That is English word order. Italian puts colours **after** the noun: *un libro verde*.",
+            "un libro verda": "*verde* is an -e adjective and has no -a form; it stays *verde* in the singular.",
+            "un libri verde": "*un* means one, so the noun must be singular: *libro*, not *libri*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "a green house",
+          "answers": [
+            "una casa verde"
+          ],
+          "bank": [
+            "una",
+            "casa",
+            "verde",
+            "verdi",
+            "un"
+          ],
+          "mistakes": [
+            {
+              "wrong": "una verde casa",
+              "why": "Colours go after the noun in Italian: *una casa verde*."
+            },
+            {
+              "wrong": "una casa verdi",
+              "why": "*verdi* is plural. One house takes the singular *verde*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the English girls",
+          "answers": [
+            "le ragazze inglesi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le ragazze inglese",
+              "why": "The noun is plural, so the -e adjective becomes *inglesi*."
+            },
+            {
+              "wrong": "le inglesi ragazze",
+              "why": "Nationalities go after the noun in Italian: *le ragazze inglesi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "il libro è grande",
+          "answers": [
+            "the book is big",
+            "the book is large"
+          ],
+          "bank": [
+            "the",
+            "book",
+            "is",
+            "big",
+            "large",
+            "are"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "grande",
+              "en": "big"
+            },
+            {
+              "it": "felice",
+              "en": "happy"
+            },
+            {
+              "it": "verde",
+              "en": "green"
+            },
+            {
+              "it": "inglese",
+              "en": "English"
+            },
+            {
+              "it": "francese",
+              "en": "French"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "una casa verde",
+          "answers": [
+            "a green house"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The friends (male) are happy.",
+          "answers": [
+            "gli amici sono felici"
+          ],
+          "mistakes": [
+            {
+              "wrong": "gli amici sono felice",
+              "why": "*amici* is plural, so the -e adjective changes to *felici*."
+            },
+            {
+              "wrong": "i amici sono felici",
+              "why": "*amici* starts with a vowel, so its plural article is *gli*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Le amiche sono ___. (The friends are French.)",
+          "options": [
+            "francesi",
+            "francese",
+            "francesa"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "francese": "*francese* is singular. *le amiche* is plural, so the -e becomes -i.",
+            "francesa": "*francese* is an -e adjective, so there is no -a form. Feminine plural is *francesi* too."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The student (male) is happy.",
+          "answers": [
+            "lo studente è felice"
+          ],
+          "bank": [
+            "lo",
+            "studente",
+            "è",
+            "felice",
+            "felici",
+            "il"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lo studente è felici",
+              "why": "*felici* is plural. One student takes the singular *felice*."
+            },
+            {
+              "wrong": "il studente è felice",
+              "why": "*studente* starts with st (s+consonant), so the article is *lo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5l3",
+      "title": "Colours and nationalities",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "La casa è ___. (The house is white.)",
+          "options": [
+            "bianca",
+            "bianco",
+            "bianche",
+            "bianci"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "bianco": "*bianco* is masculine. *casa* is feminine, so the ending is -a.",
+            "bianche": "*bianche* is feminine plural. *la casa* is one house.",
+            "bianci": "*bianci* is not a form. The masculine plural keeps the c hard with an h: *bianchi*. And here the noun is feminine singular anyway."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Le case sono ___. (The houses are blue.)",
+          "options": [
+            "blu",
+            "blui",
+            "blue"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "blui": "*blu* is invariable: it never changes for gender or number, so plural *case* still takes plain *blu*.",
+            "blue": "*blue* is the English spelling. The Italian word is *blu*, and it does not change."
+          },
+          "explanation": "A few colours, like *blu*, are loanwords or newer words that do not follow the -o/-a/-i/-e pattern, so they stay the same."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "I ragazzi sono ___. (The boys are Spanish.)",
+          "options": [
+            "spagnoli",
+            "spagnolo",
+            "spagnole",
+            "spagnola"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "spagnolo": "*spagnolo* is singular. *i ragazzi* is plural.",
+            "spagnole": "*spagnole* is feminine plural. *ragazzi* is masculine.",
+            "spagnola": "*spagnola* is feminine singular. *ragazzi* is masculine plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Gli zaini sono ___. (The backpacks are black.)",
+          "options": [
+            "neri",
+            "nere",
+            "nero",
+            "nera"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "nere": "*nere* is feminine plural. *zaino* is masculine (-o), so the plural is *neri*.",
+            "nero": "*nero* is singular. *gli zaini* is plural.",
+            "nera": "*nera* is feminine singular. *gli zaini* is masculine plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "the red book",
+          "answers": [
+            "il libro rosso"
+          ],
+          "bank": [
+            "il",
+            "libro",
+            "rosso",
+            "rossa",
+            "la"
+          ],
+          "mistakes": [
+            {
+              "wrong": "il rosso libro",
+              "why": "Colours go after the noun in Italian: *il libro rosso*."
+            },
+            {
+              "wrong": "il libro rossa",
+              "why": "*libro* is masculine, so the colour is *rosso*. *rossa* is feminine."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the black backpacks",
+          "answers": [
+            "gli zaini neri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "i zaini neri",
+              "why": "*zaino* starts with z, so its plural article is *gli*."
+            },
+            {
+              "wrong": "gli zaini nere",
+              "why": "*zaini* is masculine, so the adjective is masculine plural: *neri*."
+            },
+            {
+              "wrong": "gli neri zaini",
+              "why": "Colours go after the noun in Italian."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Anna is American.",
+          "answers": [
+            "anna è americana"
+          ],
+          "mistakes": [
+            {
+              "wrong": "anna è americano",
+              "why": "Anna is a woman, so the adjective is feminine: *americana*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "gli amici sono tedeschi",
+          "answers": [
+            "the friends are German"
+          ],
+          "bank": [
+            "the",
+            "friends",
+            "are",
+            "German",
+            "is",
+            "friend"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "rosso",
+              "en": "red"
+            },
+            {
+              "it": "giallo",
+              "en": "yellow"
+            },
+            {
+              "it": "bianco",
+              "en": "white"
+            },
+            {
+              "it": "nero",
+              "en": "black"
+            },
+            {
+              "it": "blu",
+              "en": "blue"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "la casa gialla",
+          "answers": [
+            "the yellow house"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a Spanish friend (female).",
+          "answers": [
+            "ho un'amica spagnola",
+            "io ho un'amica spagnola"
+          ],
+          "mistakes": [
+            {
+              "wrong": "ho un'amica spagnolo",
+              "why": "*amica* is feminine, so the nationality is feminine too: *spagnola*."
+            },
+            {
+              "wrong": "ho un'amica spagnole",
+              "why": "*spagnole* is plural. One friend takes the singular *spagnola*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The houses are white.",
+          "answers": [
+            "le case sono bianche"
+          ],
+          "bank": [
+            "le",
+            "case",
+            "sono",
+            "bianche",
+            "bianchi",
+            "è"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le case sono bianchi",
+              "why": "*case* is feminine, so the adjective ends in -e: *bianche*. *bianchi* is masculine plural."
+            },
+            {
+              "wrong": "le case è bianche",
+              "why": "*le case* is plural, so the verb is *sono*, not *è*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5l4",
+      "title": "Describing people and things",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "La lettera è ___. (The letter is long.)",
+          "options": [
+            "lunga",
+            "lungo",
+            "lunghe",
+            "lungha"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lungo": "*lungo* is masculine. *lettera* is feminine (-a), so the adjective ends in -a.",
+            "lunghe": "*lunghe* is feminine plural. *la lettera* is one letter, so the singular *lunga*.",
+            "lungha": "The h only appears before -e or -i, to keep the g hard. Before -a the g is already hard, so the singular is simply *lunga*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "I treni sono ___. (The trains are long.)",
+          "options": [
+            "lunghi",
+            "lungi",
+            "lunghe",
+            "lungo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lungi": "Without the h, *g* before -i would soften to a \"j\" sound (like *giorno*). The h keeps it hard: *lunghi*.",
+            "lunghe": "*lunghe* is feminine plural. *treno* is masculine, so the plural ends in -i.",
+            "lungo": "*lungo* is singular. *i treni* is plural."
+          },
+          "explanation": "Adjectives in -go/-ga work like -co/-ca: they add **h** before -i or -e (*lunghi, lunghe*) so the g stays hard."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the adjective",
+          "question": "Le canzoni sono ___. (The songs are easy.)",
+          "options": [
+            "facili",
+            "facile",
+            "facilo",
+            "facila"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "facile": "*facile* is singular. *le canzoni* is plural, and -e adjectives make the plural with -i.",
+            "facilo": "*facile* is an -e adjective, so it has no -o form.",
+            "facila": "*facile* is an -e adjective, so it has no -a form, even though *canzone* is feminine."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct phrase",
+          "question": "Choose the correct phrase",
+          "options": [
+            "un'amica giovane",
+            "un'amica giovana",
+            "un'amica giovani",
+            "un'amica giovano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un'amica giovana": "*giovane* is an -e adjective, so it keeps -e for feminine singular nouns.",
+            "un'amica giovani": "*giovani* is plural. *un'amica* is one friend.",
+            "un'amica giovano": "*giovane* is an -e adjective; it never takes -o."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The pizza is good.",
+          "answers": [
+            "la pizza è buona"
+          ],
+          "bank": [
+            "la",
+            "pizza",
+            "è",
+            "buona",
+            "buono",
+            "sono",
+            "il"
+          ],
+          "mistakes": [
+            {
+              "wrong": "la pizza è buono",
+              "why": "*pizza* is feminine (-a), so the adjective is *buona*. *buono* is masculine."
+            },
+            {
+              "wrong": "la pizza sono buona",
+              "why": "*sono* means \"I am\" or \"they are\". One pizza takes *è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The boys are good.",
+          "answers": [
+            "i ragazzi sono bravi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "i ragazzi sono bravo",
+              "why": "*ragazzi* is plural, so the adjective is plural too: *bravi*."
+            },
+            {
+              "wrong": "i ragazzi sono brave",
+              "why": "*brave* is feminine plural. *ragazzi* is masculine, so *bravi*."
+            }
+          ],
+          "explanation": "*bravo* means good at something, skilled or capable. *buono* describes quality or taste (a good pizza)."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "la sorella è giovane",
+          "answers": [
+            "the sister is young"
+          ],
+          "bank": [
+            "the",
+            "sister",
+            "is",
+            "young",
+            "are",
+            "sisters"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "giovane",
+              "en": "young"
+            },
+            {
+              "it": "facile",
+              "en": "easy"
+            },
+            {
+              "it": "difficile",
+              "en": "difficult"
+            },
+            {
+              "it": "lungo",
+              "en": "long"
+            },
+            {
+              "it": "buono",
+              "en": "good"
+            },
+            {
+              "it": "carino",
+              "en": "cute"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the easy songs",
+          "answers": [
+            "le canzoni facili"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le canzoni facile",
+              "why": "The noun is plural, so the -e adjective becomes *facili*."
+            },
+            {
+              "wrong": "le facili canzoni",
+              "why": "Keep the adjective after the noun for now: *le canzoni facili*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "gli amici sono ricchi",
+          "answers": [
+            "the friends are rich",
+            "the friends are wealthy"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho due gatti ___. (I have two cute cats.)",
+          "options": [
+            "carini",
+            "carine",
+            "carino",
+            "carina"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "carine": "*carine* is feminine plural. *gatto* is masculine, so the plural is *carini*.",
+            "carino": "*carino* is singular. *due gatti* is plural.",
+            "carina": "*carina* is feminine singular. *gatti* is masculine plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a long letter.",
+          "answers": [
+            "ho una lettera lunga",
+            "io ho una lettera lunga"
+          ],
+          "mistakes": [
+            {
+              "wrong": "ho una lettera lungo",
+              "why": "*lettera* is feminine, so the adjective ends in -a: *lunga*."
+            },
+            {
+              "wrong": "ho un lettera lunga",
+              "why": "*lettera* is feminine, so the article is *una*, not *un*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5l5",
+      "title": "Adjectives in sentences",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Anna ___ una macchina nuova. (Anna has a new car.)",
+          "options": [
+            "ha",
+            "è",
+            "hanno",
+            "ho"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "è": "*è* is \"is\" (essere). The sentence says Anna *has* a car, so it needs *avere*.",
+            "hanno": "*hanno* is \"they have\". Anna is one person, so *ha*.",
+            "ho": "*ho* is \"I have\". Anna is \"she\", so the form is *ha*."
+          },
+          "showHint": true,
+          "explanation": "*nuova* agrees with *macchina*, not with Anna: the adjective copies the noun it describes, while the verb copies the subject."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Noi ___ stanchi. (We are tired.)",
+          "options": [
+            "siamo",
+            "sono",
+            "siete",
+            "abbiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sono": "*sono* is \"I am\" or \"they are\", not \"we are\".",
+            "siete": "*siete* is \"you (plural) are\". For \"we\", use *siamo*.",
+            "abbiamo": "*abbiamo* is \"we have\". Being tired is a state, so Italian uses *essere*: *siamo stanchi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Anna scrive una lettera ___. (Anna writes a long letter.)",
+          "options": [
+            "lunga",
+            "lungo",
+            "lunghe",
+            "lunghi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lungo": "*lungo* is masculine. *lettera* is feminine.",
+            "lunghe": "*lunghe* is plural. Anna writes one letter.",
+            "lunghi": "*lunghi* is masculine plural. *una lettera* is feminine singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Loro ___ giovani. (They are young.)",
+          "options": [
+            "sono",
+            "hanno",
+            "è",
+            "siamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "hanno": "*hanno* is \"they have\". Age in Italian uses *avere* with *anni*, but here we describe them as young with *essere*.",
+            "è": "*è* is \"is\", for one person. *loro* is plural: *sono*.",
+            "siamo": "*siamo* is \"we are\". *loro* means \"they\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I buy a new car.",
+          "answers": [
+            "compro una macchina nuova"
+          ],
+          "bank": [
+            "compro",
+            "una",
+            "macchina",
+            "nuova",
+            "nuovo",
+            "un",
+            "compra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "compro una macchina nuovo",
+              "why": "*macchina* is feminine, so the adjective is *nuova*."
+            },
+            {
+              "wrong": "compro un macchina nuova",
+              "why": "*macchina* is feminine, so the article is *una*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The tall girls work.",
+          "answers": [
+            "le ragazze alte lavorano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le ragazze alti lavorano",
+              "why": "*ragazze* is feminine, so the adjective is *alte*. *alti* is masculine."
+            },
+            {
+              "wrong": "le ragazze alte lavora",
+              "why": "The subject is plural, so the verb is *lavorano* (-ano for loro)."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "il gatto nero mangia la pasta",
+          "answers": [
+            "the black cat eats the pasta"
+          ],
+          "bank": [
+            "the",
+            "the",
+            "black",
+            "cat",
+            "eats",
+            "pasta",
+            "eat"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "una casa grande",
+              "en": "a big house"
+            },
+            {
+              "it": "le amiche stanche",
+              "en": "the tired friends"
+            },
+            {
+              "it": "gli zaini neri",
+              "en": "the black backpacks"
+            },
+            {
+              "it": "un amico simpatico",
+              "en": "a nice friend"
+            },
+            {
+              "it": "i ragazzi giovani",
+              "en": "the young boys"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "la sorella ha un gatto bianco",
+          "answers": [
+            "the sister has a white cat"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We (female) are happy.",
+          "answers": [
+            "siamo felici",
+            "noi siamo felici"
+          ],
+          "mistakes": [
+            {
+              "wrong": "siamo felice",
+              "why": "*noi* is plural, so the -e adjective becomes *felici*."
+            },
+            {
+              "wrong": "sono felici",
+              "why": "*sono* is \"I am\" or \"they are\". For \"we are\", use *siamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The sisters have a big house.",
+          "answers": [
+            "le sorelle hanno una casa grande"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le sorelle ha una casa grande",
+              "why": "*le sorelle* is plural, so the verb is *hanno*, not *ha*."
+            },
+            {
+              "wrong": "le sorelle hanno una casa grandi",
+              "why": "*casa* is singular, so the adjective stays singular: *grande*. The verb is plural, but the adjective follows the noun."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "leggo una lettera difficile",
+          "answers": [
+            "i read a difficult letter",
+            "i read a hard letter",
+            "i am reading a difficult letter",
+            "i am reading a hard letter"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "grande",
+      "en": "big, large"
+    },
+    {
+      "it": "piccolo",
+      "en": "small"
+    },
+    {
+      "it": "nuovo",
+      "en": "new"
+    },
+    {
+      "it": "vecchio",
+      "en": "old"
+    },
+    {
+      "it": "alto",
+      "en": "tall"
+    },
+    {
+      "it": "basso",
+      "en": "short, low"
+    },
+    {
+      "it": "simpatico",
+      "en": "nice, likeable"
+    },
+    {
+      "it": "stanco",
+      "en": "tired"
+    },
+    {
+      "it": "felice",
+      "en": "happy"
+    },
+    {
+      "it": "rosso",
+      "en": "red"
+    },
+    {
+      "it": "verde",
+      "en": "green"
+    },
+    {
+      "it": "bianco",
+      "en": "white"
+    },
+    {
+      "it": "nero",
+      "en": "black"
+    },
+    {
+      "it": "giallo",
+      "en": "yellow"
+    },
+    {
+      "it": "blu",
+      "en": "blue (never changes)"
+    },
+    {
+      "it": "italiano",
+      "en": "Italian"
+    },
+    {
+      "it": "inglese",
+      "en": "English"
+    },
+    {
+      "it": "americano",
+      "en": "American"
+    },
+    {
+      "it": "francese",
+      "en": "French"
+    },
+    {
+      "it": "spagnolo",
+      "en": "Spanish"
+    },
+    {
+      "it": "giovane",
+      "en": "young"
+    },
+    {
+      "it": "facile",
+      "en": "easy"
+    },
+    {
+      "it": "difficile",
+      "en": "difficult, hard"
+    },
+    {
+      "it": "lungo",
+      "en": "long"
+    },
+    {
+      "it": "buono",
+      "en": "good"
+    },
+    {
+      "it": "bravo",
+      "en": "good at, skilled"
+    },
+    {
+      "it": "carino",
+      "en": "cute, pretty"
+    },
+    {
+      "it": "ricco",
+      "en": "rich"
+    }
+  ],
+  "glossary": {
+    "il": "the (m. sing.)",
+    "lo": "the (m. sing., special start)",
+    "la": "the (f. sing.)",
+    "i": "the (m. pl.)",
+    "gli": "the (m. pl., special start/vowel)",
+    "le": "the (f. pl.)",
+    "un": "a / an (m.)",
+    "un'": "a / an (f., before a vowel)",
+    "una": "a / an (f.)",
+    "è": "is",
+    "sono": "I am / they are",
+    "ho": "I have",
+    "io": "I",
+    "libro": "book",
+    "libri": "books",
+    "zaino": "backpack",
+    "zaini": "backpacks",
+    "casa": "house",
+    "case": "houses",
+    "amico": "friend (m.)",
+    "amici": "friends (m.)",
+    "amica": "friend (f.)",
+    "amiche": "friends (f.)",
+    "ragazzo": "boy",
+    "ragazzi": "boys",
+    "ragazza": "girl",
+    "ragazze": "girls",
+    "studente": "student (m.)",
+    "anna": "Anna",
+    "alto": "tall",
+    "alta": "tall (f.)",
+    "alti": "tall (m. pl.)",
+    "alte": "tall (f. pl.)",
+    "piccolo": "small",
+    "piccola": "small (f.)",
+    "nuovo": "new",
+    "nuova": "new (f.)",
+    "nuovi": "new (m. pl.)",
+    "nuove": "new (f. pl.)",
+    "vecchio": "old",
+    "vecchia": "old (f.)",
+    "vecchi": "old (m. pl.)",
+    "vecchie": "old (f. pl.)",
+    "basso": "short, low",
+    "stanco": "tired",
+    "stanca": "tired (f.)",
+    "stanchi": "tired (m. pl.)",
+    "stanche": "tired (f. pl.)",
+    "simpatico": "nice, likeable",
+    "simpatica": "nice (f.)",
+    "simpatici": "nice (m. pl.)",
+    "simpatiche": "nice (f. pl.)",
+    "grande": "big, large",
+    "grandi": "big (pl.)",
+    "felice": "happy",
+    "felici": "happy (pl.)",
+    "verde": "green",
+    "verdi": "green (pl.)",
+    "inglese": "English",
+    "inglesi": "English (pl.)",
+    "francese": "French",
+    "francesi": "French (pl.)",
+    "rosso": "red",
+    "rossa": "red (f.)",
+    "bianco": "white",
+    "bianca": "white (f.)",
+    "bianchi": "white (m. pl.)",
+    "bianche": "white (f. pl.)",
+    "nero": "black",
+    "nera": "black (f.)",
+    "neri": "black (m. pl.)",
+    "nere": "black (f. pl.)",
+    "giallo": "yellow",
+    "gialla": "yellow (f.)",
+    "blu": "blue (never changes)",
+    "italiano": "Italian",
+    "italiana": "Italian (f.)",
+    "americano": "American",
+    "americana": "American (f.)",
+    "spagnolo": "Spanish",
+    "spagnola": "Spanish (f.)",
+    "spagnoli": "Spanish (m. pl.)",
+    "spagnole": "Spanish (f. pl.)",
+    "tedeschi": "German (m. pl.)",
+    "due": "two",
+    "canzoni": "songs",
+    "giovane": "young",
+    "giovani": "young (pl.)",
+    "facile": "easy",
+    "facili": "easy (pl.)",
+    "difficile": "difficult, hard",
+    "difficili": "difficult (pl.)",
+    "lungo": "long",
+    "lunga": "long (f.)",
+    "lunghi": "long (m. pl.)",
+    "lunghe": "long (f. pl.)",
+    "buono": "good",
+    "buona": "good (f.)",
+    "buoni": "good (m. pl.)",
+    "bravo": "good at, skilled",
+    "brava": "good at (f.)",
+    "bravi": "good at (m. pl.)",
+    "brave": "good at (f. pl.)",
+    "carino": "cute, pretty",
+    "carina": "cute (f.)",
+    "carini": "cute (m. pl.)",
+    "carine": "cute (f. pl.)",
+    "ricco": "rich",
+    "ricchi": "rich (m. pl.)",
+    "ricca": "rich (f.)",
+    "ricche": "rich (f. pl.)"
+  }
+}

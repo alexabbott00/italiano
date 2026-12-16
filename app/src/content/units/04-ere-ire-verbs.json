@@ -1,0 +1,1605 @@
+{
+  "id": "u4",
+  "order": 4,
+  "title": "-ere and -ire verbs in the present",
+  "summary": "leggere, dormire, finire: -o -i -e -iamo -ete/-ite -ono, and -isc- verbs",
+  "concept": {
+    "id": "ere-ire-verbs",
+    "title": "-ere and -ire verbs in the present",
+    "rule": "Italian verbs come in three families, named by the infinitive ending: **-are**, **-ere** and **-ire**. Each family has its own set of endings, and the ending tells you who is doing the action, which is why the subject pronoun can be dropped. The families share most endings, so *-ere* and *-ire* differ only in **voi** (*-ete* vs *-ite*). Only **noi** is identical in all three (*-iamo*). A second kind of *-ire* verb adds *-isc-* in io, tu, lui/lei and loro (*finisco*, *capisco*, *preferisco*); this is just a different pattern that is memorised verb by verb, so learn *dormire, partire, aprire, sentire* as the plain group and *finire, capire, preferire* as the *-isc-* group.",
+    "examples": [
+      {
+        "it": "**Leggo** un libro. **Leggi** il giornale.",
+        "en": "I read a book. You read the newspaper. (-ere: -o, -i)"
+      },
+      {
+        "it": "Anna **scrive** una lettera. Voi **scrivete** una lettera.",
+        "en": "Anna writes a letter. You (pl.) write a letter. (-ere: -e, -ete)"
+      },
+      {
+        "it": "**Dormo.** Il treno **parte.** Loro **dormono.**",
+        "en": "I sleep. The train leaves. They sleep. (-ire: -o, -e, -ono)"
+      },
+      {
+        "it": "**Finisco** il film. Loro **preferiscono** il caffè.",
+        "en": "I finish the film. They prefer the coffee. (-ire with -isc-)"
+      },
+      {
+        "it": "Noi **leggiamo**, noi **dormiamo**, noi **finiamo**.",
+        "en": "We read, we sleep, we finish. (noi is always -iamo, no -isc-)"
+      },
+      {
+        "it": "**Vivo** a Roma. **Prendo** un caffè. **Chiediamo** un caffè. **Metto** il libro.",
+        "en": "I live in Rome. I take a coffee. We ask for a coffee. I put the book. (more -ere verbs)"
+      }
+    ],
+    "compare": "English barely changes its verb: *I read, you read, we read*, with only *he reads* different. Italian changes the ending for every person, and the ending depends on the infinitive family. A handy contrast with the *-are* verbs from Unit 3: for lui/lei, *-are* uses **-a** (*parla*), while *-ere* and *-ire* use **-e** (*legge*, *dorme*).",
+    "table": {
+      "headers": [
+        "",
+        "leggere (-ere)",
+        "dormire (-ire)",
+        "finire (-ire, -isc-)"
+      ],
+      "rows": [
+        [
+          "io",
+          "legg**o**",
+          "dorm**o**",
+          "fin**isco**"
+        ],
+        [
+          "tu",
+          "legg**i**",
+          "dorm**i**",
+          "fin**isci**"
+        ],
+        [
+          "lui/lei",
+          "legg**e**",
+          "dorm**e**",
+          "fin**isce**"
+        ],
+        [
+          "noi",
+          "legg**iamo**",
+          "dorm**iamo**",
+          "fin**iamo**"
+        ],
+        [
+          "voi",
+          "legg**ete**",
+          "dorm**ite**",
+          "fin**ite**"
+        ],
+        [
+          "loro",
+          "legg**ono**",
+          "dorm**ono**",
+          "fin**iscono**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u4l1",
+      "title": "-ere verbs",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ un libro. (leggere)",
+          "options": [
+            "leggo",
+            "leggi",
+            "legge",
+            "leggono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "leggi": "*-i* is the tu ending. For io, every regular verb ends in **-o**: *leggo*.",
+            "legge": "*-e* is the lui/lei ending. For io it is *-o*.",
+            "leggono": "*-ono* is for loro (they). io is a single person, so *-o*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Anna ___ una lettera. (scrivere)",
+          "options": [
+            "scrive",
+            "scrivi",
+            "scriva",
+            "scrivono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "scrivi": "*-i* is the tu ending. Anna is lei (she), so an *-ere* verb ends in **-e**.",
+            "scriva": "*-a* is the lui/lei ending for *-are* verbs (*parla*). *scrivere* is an *-ere* verb, so it uses *-e*.",
+            "scrivono": "*-ono* is for loro (they). Anna is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ un film. (vedere)",
+          "options": [
+            "vediamo",
+            "vedete",
+            "vedono",
+            "vedo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vedete": "*-ete* is the voi ending (you all). noi (we) is always **-iamo**.",
+            "vedono": "*-ono* is for loro (they), not for noi.",
+            "vedo": "*-o* is for io (I). noi needs **-iamo**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Voi ___ la lettera. (scrivere)",
+          "options": [
+            "scrivete",
+            "scrivate",
+            "scriviamo",
+            "scrivono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "scrivate": "*-ate* is the voi ending for *-are* verbs. *scrivere* is an *-ere* verb, so voi ends in **-ete**.",
+            "scriviamo": "*-iamo* is noi (we). voi (you all) uses *-ete* with *-ere* verbs.",
+            "scrivono": "*-ono* is for loro (they), not for voi."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I read a book.",
+          "answers": [
+            "Io leggo un libro",
+            "Leggo un libro"
+          ],
+          "bank": [
+            "Io",
+            "leggo",
+            "un",
+            "libro",
+            "leggi",
+            "legge"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Io legge un libro",
+              "why": "*legge* is the lui/lei form. io takes **-o**: *leggo*."
+            }
+          ],
+          "explanation": "The pronoun *io* can be dropped, because the ending *-o* already says \"I\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The boys see a film.",
+          "answers": [
+            "I ragazzi vedono un film"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I ragazzi vedano un film",
+              "why": "*-ano* is the loro ending for *-are* verbs. *vedere* is an *-ere* verb, so loro ends in **-ono**: *vedono*."
+            },
+            {
+              "wrong": "I ragazzi vede un film",
+              "why": "*vede* is singular (lui/lei). \"The boys\" is plural (loro), so *vedono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Prendo un caffè.",
+          "answers": [
+            "I take a coffee",
+            "I am taking a coffee"
+          ],
+          "bank": [
+            "I",
+            "take",
+            "a",
+            "coffee",
+            "am",
+            "taking",
+            "read"
+          ],
+          "explanation": "Italian has one present tense, so *prendo* covers both \"I take\" and \"I am taking\". *Prendere* is also the natural verb for having a coffee or a snack."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "leggo",
+              "en": "I read"
+            },
+            {
+              "it": "scrive",
+              "en": "he/she writes"
+            },
+            {
+              "it": "vediamo",
+              "en": "we see"
+            },
+            {
+              "it": "prendete",
+              "en": "you (pl.) take"
+            },
+            {
+              "it": "vivono",
+              "en": "they live"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ il pane. (prendere)",
+          "options": [
+            "prendi",
+            "prende",
+            "prendo",
+            "prendiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "prende": "*-e* is the lui/lei ending. tu (you, one person) ends in **-i**.",
+            "prendo": "*-o* is the io ending, not tu.",
+            "prendiamo": "*-iamo* is for noi (we), not tu."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Viviamo a Roma.",
+          "answers": [
+            "We live in Rome",
+            "We are living in Rome",
+            "We're living in Rome"
+          ],
+          "explanation": "*-iamo* marks noi, so *viviamo* is \"we live\". *a Roma* is a small chunk meaning \"in Rome\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You (one person) read the newspaper.",
+          "answers": [
+            "Tu leggi il giornale",
+            "Leggi il giornale"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Tu legge il giornale",
+              "why": "*legge* goes with lui/lei. tu always ends in **-i**: *leggi*."
+            },
+            {
+              "wrong": "Tu leggo il giornale",
+              "why": "*leggo* is the io form. tu ends in **-i**: *leggi*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Which sentence is correct? (They take the bread.)",
+          "options": [
+            "Loro prendono il pane",
+            "Loro prendano il pane",
+            "Loro prende il pane",
+            "Loro prendete il pane"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Loro prendano il pane": "*-ano* is the loro ending for *-are* verbs. *prendere* is *-ere*, so loro ends in **-ono**.",
+            "Loro prende il pane": "*prende* is singular (lui/lei). loro (they) needs **-ono**.",
+            "Loro prendete il pane": "*-ete* is the voi ending (you all), not loro (they)."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u4l2",
+      "title": "-ire verbs, plain and -isc-",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___. (dormire)",
+          "options": [
+            "dormo",
+            "dormi",
+            "dorme",
+            "dormono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "dormi": "*-i* is the tu ending. io always ends in **-o**.",
+            "dorme": "*-e* is the lui/lei ending. io ends in **-o**.",
+            "dormono": "*-ono* is for loro (they), not io."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Anna ___. (partire)",
+          "options": [
+            "parte",
+            "parta",
+            "parti",
+            "partono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "parta": "*-a* is the lui/lei ending for *-are* verbs. *partire* is an *-ire* verb, so lui/lei ends in **-e**.",
+            "parti": "*-i* is the tu ending. Anna is lei (she), so **-e**.",
+            "partono": "*-ono* is for loro (they). Anna is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Anna ___ la porta. (aprire)",
+          "options": [
+            "apre",
+            "apri",
+            "apro",
+            "apra"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "apri": "*-i* is the tu ending. Anna is lei (she), so **-e**.",
+            "apro": "*-o* is the io ending. Anna is lei (she), so **-e**.",
+            "apra": "*-a* is the lui/lei ending for *-are* verbs. *aprire* is an *-ire* verb, so lui/lei ends in **-e**."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Il treno parte.",
+          "answers": [
+            "The train leaves",
+            "The train is leaving"
+          ],
+          "bank": [
+            "The",
+            "train",
+            "leaves",
+            "is",
+            "leaving",
+            "sleeps"
+          ],
+          "explanation": "*partire* means to leave or depart. *Il treno* is singular, so the verb ends in **-e**."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ il libro. (finire)",
+          "options": [
+            "finisco",
+            "fino",
+            "finio",
+            "finisci"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fino": "It looks like *dormo*, but *finire* belongs to the *-isc-* group: io, tu, lui/lei and loro all add *-isc-* between stem and ending. It is *finisco*.",
+            "finio": "*finire* is an *-isc-* verb, so io is *finisco*. *finio* does not exist.",
+            "finisci": "*finisci* is the tu form. io ends in **-o**: *finisco*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Loro ___ il caffè. (preferire)",
+          "options": [
+            "preferiscono",
+            "preferono",
+            "preferisce",
+            "preferite"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "preferono": "*preferire* is an *-isc-* verb, so loro keeps *-isc-*: *preferiscono*. Without *-isc-* the form is not a real word.",
+            "preferisce": "*preferisce* is singular (lui/lei). loro needs **-iscono**.",
+            "preferite": "*preferite* is the voi form (you all). loro is *preferiscono*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ il film. (finire)",
+          "options": [
+            "finiamo",
+            "finisciamo",
+            "finite",
+            "finiscono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "finisciamo": "noi and voi never take *-isc-*: the stress falls on the ending, so the stem stays plain. It is *finiamo*.",
+            "finite": "*finite* is the voi form (you all). noi ends in **-iamo**.",
+            "finiscono": "*finiscono* is the loro form (they). noi is *finiamo*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We leave.",
+          "answers": [
+            "Partiamo",
+            "Noi partiamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Partite",
+              "why": "*partite* is the voi form (you all). noi (we) is **-iamo**: *partiamo*."
+            },
+            {
+              "wrong": "Partisciamo",
+              "why": "*partire* is a plain *-ire* verb, and noi never takes *-isc-* in any case. It is *partiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Capisco la lettera.",
+          "answers": [
+            "I understand the letter",
+            "I understand the letters"
+          ],
+          "explanation": "*capire* is an *-isc-* verb: *capisco, capisci, capisce, capiamo, capite, capiscono*."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "dormo",
+              "en": "I sleep"
+            },
+            {
+              "it": "apre",
+              "en": "he/she opens"
+            },
+            {
+              "it": "partiamo",
+              "en": "we leave"
+            },
+            {
+              "it": "finite",
+              "en": "you (pl.) finish"
+            },
+            {
+              "it": "capiscono",
+              "en": "they understand"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I prefer the coffee.",
+          "answers": [
+            "Preferisco il caffè",
+            "Io preferisco il caffè"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Io prefero il caffè",
+              "why": "*preferire* is an *-isc-* verb, so io is *preferisco*. Plain *-o* is not enough."
+            },
+            {
+              "wrong": "Preferisci il caffè",
+              "why": "*preferisci* is the tu form. io ends in **-isco**."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lui ___ la musica. (sentire)",
+          "options": [
+            "sente",
+            "sentisce",
+            "senta",
+            "sentono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sentisce": "*sentire* is a plain *-ire* verb, not an *-isc-* one, so there is no *-isc-*. Like *dormire*: *sente*.",
+            "senta": "*-a* is the lui/lei ending for *-are* verbs. *sentire* uses **-e**.",
+            "sentono": "*-ono* is for loro (they). lui is one person."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4l3",
+      "title": "All three families mixed",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ il giornale. (comprare)",
+          "options": [
+            "compri",
+            "compra",
+            "compro",
+            "comprate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "compra": "*-a* is the lui/lei ending. tu ends in **-i** in all three families.",
+            "compro": "*-o* is io. tu ends in **-i**.",
+            "comprate": "*-ate* is voi (you all). tu is one person: *-i*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lui ___ il giornale. (leggere)",
+          "options": [
+            "legge",
+            "legga",
+            "leggi",
+            "leggono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "legga": "*-a* is the lui/lei ending for *-are* verbs only. *leggere* is an *-ere* verb, so **-e**.",
+            "leggi": "*-i* is tu. lui ends in *-e* for *-ere* verbs.",
+            "leggono": "*-ono* is for loro (they). lui is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lei ___ la musica. (ascoltare)",
+          "options": [
+            "ascolta",
+            "ascolte",
+            "ascolti",
+            "ascoltano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ascolte": "*-e* is the lui/lei ending for *-ere* and *-ire* verbs. *ascoltare* is an *-are* verb, so lui/lei ends in **-a**.",
+            "ascolti": "*-i* is the tu ending. Lei is one person (she), so **-a**.",
+            "ascoltano": "*-ano* is for loro (they). Lei is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Voi ___ la porta. (aprire)",
+          "options": [
+            "aprite",
+            "aprete",
+            "aprate",
+            "aprono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "aprete": "*-ete* is the voi ending for *-ere* verbs. *aprire* is an *-ire* verb, so voi ends in **-ite**.",
+            "aprate": "*-ate* is the voi ending for *-are* verbs. *aprire* is *-ire*, so **-ite**.",
+            "aprono": "*-ono* is the loro ending (they), not voi."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Loro ___ la lettera. (finire)",
+          "options": [
+            "finiscono",
+            "finiscano",
+            "finiono",
+            "finite"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "finiscano": "*-ano* belongs to *-are* verbs. An *-ire* verb ends in **-ono**, with *-isc-* for *finire*: *finiscono*.",
+            "finiono": "*finire* is an *-isc-* verb, so loro is *finiscono*. *finiono* does not exist.",
+            "finite": "*finite* is voi (you all). loro is *finiscono*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We eat the pizza.",
+          "answers": [
+            "Noi mangiamo la pizza",
+            "Mangiamo la pizza"
+          ],
+          "bank": [
+            "Noi",
+            "mangiamo",
+            "la",
+            "pizza",
+            "mangiate",
+            "mangiano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Noi mangiate la pizza",
+              "why": "*mangiate* is the voi form (you all). noi ends in **-iamo**."
+            }
+          ],
+          "explanation": "*-iamo* is the one ending shared by all three families, so noi is the easy person."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You (pl.) write a letter.",
+          "answers": [
+            "Voi scrivete una lettera",
+            "Scrivete una lettera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voi scrivate una lettera",
+              "why": "*-ate* is the voi ending for *-are* verbs. *scrivere* is *-ere*, so **-ete**."
+            },
+            {
+              "wrong": "Voi scrivite una lettera",
+              "why": "*-ite* is the voi ending for *-ire* verbs. *scrivere* is *-ere*, so **-ete**."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Gli studenti capiscono.",
+          "answers": [
+            "The students understand",
+            "The students are understanding"
+          ],
+          "explanation": "*capire* is an *-isc-* verb, so loro is *capiscono*. The verb ends in *-ono*, the loro ending of *-ere* and *-ire* verbs."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "parlo",
+              "en": "I speak"
+            },
+            {
+              "it": "scrivi",
+              "en": "you (sing.) write"
+            },
+            {
+              "it": "apriamo",
+              "en": "we open"
+            },
+            {
+              "it": "preferite",
+              "en": "you (pl.) prefer"
+            },
+            {
+              "it": "mangiano",
+              "en": "they eat"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "She opens the window.",
+          "answers": [
+            "Lei apre la finestra",
+            "Apre la finestra"
+          ],
+          "bank": [
+            "Lei",
+            "apre",
+            "la",
+            "finestra",
+            "apra",
+            "aprono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Lei apra la finestra",
+              "why": "*apra* is the *-are* lui/lei ending. *aprire* is an *-ire* verb, so lui/lei ends in **-e**: *apre*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I live in Rome.",
+          "answers": [
+            "Vivo a Roma",
+            "Io vivo a Roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Io vivi a Roma",
+              "why": "*vivi* is the tu form. io ends in **-o**: *vivo*."
+            },
+            {
+              "wrong": "Io viva a Roma",
+              "why": "*-a* is a lui/lei ending for *-are* verbs. *vivere* is an *-ere* verb, so io ends in **-o**."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Which sentence is correct? (We finish the film.)",
+          "options": [
+            "Noi finiamo il film",
+            "Noi finisciamo il film",
+            "Noi finite il film",
+            "Noi finiscono il film"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Noi finisciamo il film": "noi never takes *-isc-*. Only io, tu, lui/lei and loro do: *finiamo*.",
+            "Noi finite il film": "*finite* is the voi form (you all). noi ends in **-iamo**.",
+            "Noi finiscono il film": "*finiscono* is the loro form (they). noi is *finiamo*."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u4l4",
+      "title": "-ere and -ire in everyday situations",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ un messaggio. (ricevere)",
+          "options": [
+            "ricevo",
+            "ricevi",
+            "riceve",
+            "ricevono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ricevi": "*-i* is the tu ending. io always ends in **-o**.",
+            "riceve": "*-e* is the lui/lei ending. io ends in **-o**.",
+            "ricevono": "*-ono* is for loro (they), not io."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Lui ___ la casa. (vendere)",
+          "options": [
+            "vende",
+            "venda",
+            "vendi",
+            "vendono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "venda": "*-a* is the lui/lei ending for *-are* verbs only. *vendere* is an *-ere* verb, so **-e**.",
+            "vendi": "*-i* is the tu ending. lui is one person, so **-e**.",
+            "vendono": "*-ono* is for loro (they). lui is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Voi ___ una lettera. (ricevere)",
+          "options": [
+            "ricevete",
+            "ricevite",
+            "ricevate",
+            "ricevono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ricevite": "*-ite* is the voi ending for *-ire* verbs. *ricevere* is *-ere*, so voi ends in **-ete**.",
+            "ricevate": "*-ate* is the voi ending for *-are* verbs. *ricevere* is *-ere*, so **-ete**.",
+            "ricevono": "*-ono* is loro (they), not voi."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ la casa. (pulire)",
+          "options": [
+            "pulisco",
+            "pulo",
+            "pulio",
+            "pulisci"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "pulo": "It looks like *dormo*, but *pulire* is an *-isc-* verb: io, tu, lui/lei and loro add *-isc-*. It is *pulisco*.",
+            "pulio": "*pulire* is an *-isc-* verb, so io is *pulisco*. *pulio* does not exist.",
+            "pulisci": "*pulisci* is the tu form. io ends in **-o**: *pulisco*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Loro ___ la finestra. (pulire)",
+          "options": [
+            "puliscono",
+            "pulono",
+            "pulisce",
+            "pulite"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "pulono": "*pulire* keeps *-isc-* for loro: *puliscono*. Without *-isc-* the form is not a real word.",
+            "pulisce": "*pulisce* is singular (lui/lei). loro needs **-iscono**.",
+            "pulite": "*pulite* is the voi form (you all). loro is *puliscono*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ a Anna. (rispondere)",
+          "options": [
+            "rispondi",
+            "risponde",
+            "rispondo",
+            "rispondete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "risponde": "*-e* is the lui/lei ending. tu (you, one person) ends in **-i**.",
+            "rispondo": "*-o* is the io ending, not tu.",
+            "rispondete": "*-ete* is the voi ending (you all). tu is one person: **-i**."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I sell the house.",
+          "answers": [
+            "Io vendo la casa",
+            "Vendo la casa"
+          ],
+          "bank": [
+            "Io",
+            "vendo",
+            "la",
+            "casa",
+            "vende",
+            "vendi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Io vende la casa",
+              "why": "*vende* is the lui/lei form. io takes **-o**: *vendo*."
+            }
+          ],
+          "explanation": "*vendere* is a regular *-ere* verb, so it follows *leggere*: *vendo, vendi, vende*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They clean the window.",
+          "answers": [
+            "Loro puliscono la finestra",
+            "Puliscono la finestra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Loro pulono la finestra",
+              "why": "*pulire* is an *-isc-* verb, so loro keeps *-isc-*: *puliscono*."
+            },
+            {
+              "wrong": "Loro pulisce la finestra",
+              "why": "*pulisce* is singular (lui/lei). \"They\" is loro, so *puliscono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Ricevi un messaggio.",
+          "answers": [
+            "You receive a message",
+            "You are receiving a message",
+            "You get a message"
+          ],
+          "bank": [
+            "You",
+            "receive",
+            "a",
+            "message",
+            "get",
+            "are",
+            "receiving",
+            "sell"
+          ],
+          "explanation": "*ricevi* ends in **-i**, so the subject is tu. English \"you\" is the same for one or many, but Italian marks it in the ending."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "vendo",
+              "en": "I sell"
+            },
+            {
+              "it": "riceve",
+              "en": "he/she receives"
+            },
+            {
+              "it": "rispondiamo",
+              "en": "we answer"
+            },
+            {
+              "it": "pulite",
+              "en": "you (pl.) clean"
+            },
+            {
+              "it": "puliscono",
+              "en": "they clean"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Anna risponde a Luca.",
+          "answers": [
+            "Anna answers Luca",
+            "Anna replies to Luca",
+            "Anna answers to Luca",
+            "Anna is answering Luca",
+            "Anna is replying to Luca"
+          ],
+          "explanation": "*rispondere* takes *a* before the person: *risponde a Luca*. English \"answers Luca\" has no preposition, but Italian needs *a*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We receive a letter.",
+          "answers": [
+            "Noi riceviamo una lettera",
+            "Riceviamo una lettera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Noi ricevete una lettera",
+              "why": "*ricevete* is the voi form (you all). noi ends in **-iamo**: *riceviamo*."
+            },
+            {
+              "wrong": "Noi riceviscamo una lettera",
+              "why": "noi never takes *-isc-*, and *ricevere* is a plain *-ere* verb anyway. It is *riceviamo*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Which sentence is correct? (You (pl.) clean the house.)",
+          "options": [
+            "Voi pulite la casa",
+            "Voi pulisite la casa",
+            "Voi puliscono la casa",
+            "Voi pulete la casa"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Voi pulisite la casa": "voi never takes *-isc-*: the stress falls on the ending, so the stem stays plain. It is *pulite*.",
+            "Voi puliscono la casa": "*puliscono* is the loro form (they). voi is *pulite*.",
+            "Voi pulete la casa": "*-ete* is the voi ending for *-ere* verbs. *pulire* is an *-ire* verb, so voi ends in **-ite**."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u4l5",
+      "title": "Mixed sentences with earlier verbs",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ un libro e leggo il giornale. (avere)",
+          "options": [
+            "ho",
+            "sono",
+            "hai",
+            "hanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sono": "*sono* means \"I am\" (essere). To say \"I have\" you need *avere*: *ho*.",
+            "hai": "*hai* is the tu form of avere. io is *ho*.",
+            "hanno": "*hanno* is the loro form of avere (they have). io is *ho*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Gli studenti ___ il giornale. (leggere)",
+          "options": [
+            "leggono",
+            "legge",
+            "leggano",
+            "leggete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "legge": "*legge* is singular (lui/lei). \"Gli studenti\" is plural (loro), so **-ono**.",
+            "leggano": "*-ano* is the loro ending for *-are* verbs. *leggere* is *-ere*, so **-ono**.",
+            "leggete": "*-ete* is the voi ending (you all), not loro (they)."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Which sentence is correct? (We have a letter and we read the newspaper.)",
+          "options": [
+            "Noi abbiamo una lettera e leggiamo il giornale",
+            "Noi abbiamo una lettera e leggono il giornale",
+            "Noi siamo una lettera e leggiamo il giornale",
+            "Noi abbiamo una lettera e leggete il giornale"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Noi abbiamo una lettera e leggono il giornale": "*leggono* is loro (they). Both verbs must agree with noi, so *leggiamo*.",
+            "Noi siamo una lettera e leggiamo il giornale": "*siamo* is \"we are\" (essere). \"We have\" is *abbiamo* (avere).",
+            "Noi abbiamo una lettera e leggete il giornale": "*leggete* is voi (you all). The subject is noi, so *leggiamo*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "I ragazzi ___ la pizza. (mangiare)",
+          "options": [
+            "mangiano",
+            "mangiono",
+            "mangia",
+            "mangiate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangiono": "*-ono* belongs to *-ere* and *-ire* verbs. *mangiare* is an *-are* verb, so loro ends in **-ano**.",
+            "mangia": "*mangia* is singular (lui/lei). \"I ragazzi\" is plural, so *mangiano*.",
+            "mangiate": "*mangiate* is the voi form (you all), not loro (they)."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Il film ___. (finire)",
+          "options": [
+            "finisce",
+            "finise",
+            "finiscono",
+            "finisci"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "finise": "*finire* is an *-isc-* verb, so lui/lei is *finisce*. *finise* does not exist.",
+            "finiscono": "*finiscono* is the loro form (they). *Il film* is one thing, so *finisce*.",
+            "finisci": "*finisci* is the tu form. *Il film* is singular third person: *finisce*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have a book and I read the newspaper.",
+          "answers": [
+            "Ho un libro e leggo il giornale",
+            "Io ho un libro e leggo il giornale"
+          ],
+          "bank": [
+            "Io",
+            "ho",
+            "un",
+            "libro",
+            "e",
+            "leggo",
+            "il",
+            "giornale",
+            "ha",
+            "legge",
+            "leggi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho un libro e legge il giornale",
+              "why": "*legge* is the lui/lei form. The subject is still io, so **-o**: *leggo*."
+            }
+          ],
+          "explanation": "Both verbs agree with the same subject, so each takes the io ending: *ho* (avere) and *leggo* (leggere)."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The students write a letter and open the door.",
+          "answers": [
+            "Gli studenti scrivono una lettera e aprono la porta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Gli studenti scrivano una lettera e aprono la porta",
+              "why": "*-ano* is the loro ending for *-are* verbs. *scrivere* is *-ere*, so **-ono**: *scrivono*."
+            },
+            {
+              "wrong": "Gli studenti scrive una lettera e apre la porta",
+              "why": "*scrive* and *apre* are singular. \"The students\" is plural (loro), so *scrivono* and *aprono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Voi avete il giornale e leggete.",
+          "answers": [
+            "You have the newspaper and you read",
+            "You have the newspaper and read"
+          ],
+          "bank": [
+            "You",
+            "have",
+            "the",
+            "newspaper",
+            "and",
+            "read",
+            "you",
+            "has",
+            "reads"
+          ],
+          "explanation": "*avete* is the voi form of avere, and *leggete* is voi too. English \"you\" hides the difference between one person and several, but the endings show it is plural."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "abbiamo",
+              "en": "we have"
+            },
+            {
+              "it": "legge",
+              "en": "he/she reads"
+            },
+            {
+              "it": "sono",
+              "en": "I am"
+            },
+            {
+              "it": "capite",
+              "en": "you (pl.) understand"
+            },
+            {
+              "it": "parlano",
+              "en": "they speak"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Anna è a Roma e dorme.",
+          "answers": [
+            "Anna is in Rome and sleeps",
+            "Anna is in Rome and she sleeps",
+            "Anna is in Rome and is sleeping",
+            "Anna is in Rome and she is sleeping",
+            "Anna's in Rome and sleeps"
+          ],
+          "explanation": "*è* is essere (is), *dorme* is *dormire* with the lui/lei ending **-e**. Both verbs share the subject Anna."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You (one person) take a coffee and read the newspaper.",
+          "answers": [
+            "Prendi un caffè e leggi il giornale",
+            "Tu prendi un caffè e leggi il giornale",
+            "Tu prendi un caffè e tu leggi il giornale"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Prendi un caffè e legge il giornale",
+              "why": "*legge* is the lui/lei form. The subject is still tu, so **-i**: *leggi*."
+            },
+            {
+              "wrong": "Prende un caffè e leggi il giornale",
+              "why": "*prende* is the lui/lei form. tu ends in **-i**: *prendi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We are students and we read.",
+          "answers": [
+            "Siamo studenti e leggiamo",
+            "Noi siamo studenti e leggiamo",
+            "Noi siamo studenti e noi leggiamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Siamo studenti e leggete",
+              "why": "*leggete* is the voi form. The subject is noi, so *leggiamo*."
+            },
+            {
+              "wrong": "Abbiamo studenti e leggiamo",
+              "why": "*abbiamo* is \"we have\". \"We are\" uses essere: *siamo*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "leggere",
+      "en": "to read"
+    },
+    {
+      "it": "scrivere",
+      "en": "to write"
+    },
+    {
+      "it": "vedere",
+      "en": "to see"
+    },
+    {
+      "it": "prendere",
+      "en": "to take, to have (food or drink)"
+    },
+    {
+      "it": "chiedere",
+      "en": "to ask (for)"
+    },
+    {
+      "it": "vivere",
+      "en": "to live"
+    },
+    {
+      "it": "mettere",
+      "en": "to put"
+    },
+    {
+      "it": "dormire",
+      "en": "to sleep"
+    },
+    {
+      "it": "partire",
+      "en": "to leave, to depart"
+    },
+    {
+      "it": "aprire",
+      "en": "to open"
+    },
+    {
+      "it": "sentire",
+      "en": "to hear, to feel"
+    },
+    {
+      "it": "finire",
+      "en": "to finish"
+    },
+    {
+      "it": "capire",
+      "en": "to understand"
+    },
+    {
+      "it": "preferire",
+      "en": "to prefer"
+    },
+    {
+      "it": "lettera",
+      "en": "letter",
+      "gender": "f",
+      "plural": "lettere"
+    },
+    {
+      "it": "giornale",
+      "en": "newspaper",
+      "gender": "m",
+      "plural": "giornali"
+    },
+    {
+      "it": "porta",
+      "en": "door",
+      "gender": "f",
+      "plural": "porte"
+    },
+    {
+      "it": "finestra",
+      "en": "window",
+      "gender": "f",
+      "plural": "finestre"
+    },
+    {
+      "it": "treno",
+      "en": "train",
+      "gender": "m",
+      "plural": "treni"
+    },
+    {
+      "it": "film",
+      "en": "film",
+      "gender": "m",
+      "plural": "film"
+    },
+    {
+      "it": "vendere",
+      "en": "to sell"
+    },
+    {
+      "it": "ricevere",
+      "en": "to receive"
+    },
+    {
+      "it": "rispondere",
+      "en": "to answer"
+    },
+    {
+      "it": "pulire",
+      "en": "to clean"
+    },
+    {
+      "it": "casa",
+      "en": "house, home",
+      "gender": "f",
+      "plural": "case"
+    },
+    {
+      "it": "messaggio",
+      "en": "message",
+      "gender": "m",
+      "plural": "messaggi"
+    }
+  ],
+  "glossary": {
+    "io": "I",
+    "tu": "you (sing.)",
+    "lui": "he",
+    "lei": "she",
+    "noi": "we",
+    "voi": "you (pl.)",
+    "loro": "they",
+    "il": "the (m. sing.)",
+    "la": "the (f. sing.)",
+    "i": "the (m. pl.)",
+    "gli": "the (m. pl., special start/vowel)",
+    "un": "a / an (m.)",
+    "una": "a / an (f.)",
+    "un'": "a / an (f., before a vowel)",
+    "a": "in / at / to",
+    "roma": "Rome",
+    "anna": "Anna",
+    "libro": "book",
+    "giornale": "newspaper",
+    "lettera": "letter",
+    "pane": "bread",
+    "film": "film",
+    "caffè": "coffee",
+    "caffe": "coffee",
+    "tè": "tea",
+    "te": "tea",
+    "pizza": "pizza",
+    "porta": "door",
+    "finestra": "window",
+    "treno": "train",
+    "musica": "music",
+    "ragazzi": "boys",
+    "studenti": "students (m.)",
+    "leggere": "to read",
+    "leggo": "I read",
+    "leggi": "you read",
+    "legge": "he/she reads",
+    "leggiamo": "we read",
+    "leggete": "you (pl.) read",
+    "leggono": "they read",
+    "legga": "he/she reads (-are ending)",
+    "leggate": "you (pl.) read (-are ending)",
+    "scrivere": "to write",
+    "scrivo": "I write",
+    "scrivi": "you write",
+    "scrive": "he/she writes",
+    "scriviamo": "we write",
+    "scrivete": "you (pl.) write",
+    "scrivono": "they write",
+    "scriva": "he/she writes (-are ending)",
+    "scrivate": "you (pl.) write (-are ending)",
+    "scrivite": "you (pl.) write (-ire ending)",
+    "vedere": "to see",
+    "vedo": "I see",
+    "vedi": "you see",
+    "vede": "he/she sees",
+    "vediamo": "we see",
+    "vedete": "you (pl.) see",
+    "vedono": "they see",
+    "vedano": "they see (-are ending)",
+    "prendere": "to take",
+    "prendo": "I take",
+    "prendi": "you take",
+    "prende": "he/she takes",
+    "prendiamo": "we take",
+    "prendete": "you (pl.) take",
+    "prendono": "they take",
+    "prendano": "they take (-are ending)",
+    "chiedere": "to ask (for)",
+    "chiedo": "I ask for",
+    "chiediamo": "we ask for",
+    "vivere": "to live",
+    "vivo": "I live",
+    "vivi": "you live",
+    "viva": "he/she lives (-are ending)",
+    "viviamo": "we live",
+    "vivono": "they live",
+    "mettere": "to put",
+    "metto": "I put",
+    "dormire": "to sleep",
+    "dormo": "I sleep",
+    "dormi": "you sleep",
+    "dorme": "he/she sleeps",
+    "dormiamo": "we sleep",
+    "dormite": "you (pl.) sleep",
+    "dormono": "they sleep",
+    "partire": "to leave",
+    "parto": "I leave",
+    "parti": "you leave",
+    "parte": "he/she/it leaves",
+    "parta": "he/she leaves (-are ending)",
+    "partiamo": "we leave",
+    "partite": "you (pl.) leave",
+    "partono": "they leave",
+    "partisciamo": "we leave (wrong -isc-)",
+    "aprire": "to open",
+    "apro": "I open",
+    "apri": "you open",
+    "apre": "he/she opens",
+    "apra": "he/she opens (-are ending)",
+    "apriamo": "we open",
+    "aprite": "you (pl.) open",
+    "aprete": "you (pl.) open (-ere ending)",
+    "aprate": "you (pl.) open (-are ending)",
+    "aprono": "they open",
+    "sentire": "to hear",
+    "sento": "I hear",
+    "sente": "he/she hears",
+    "senta": "he/she hears (-are ending)",
+    "sentiamo": "we hear",
+    "sentite": "you (pl.) hear",
+    "sentono": "they hear",
+    "sentisce": "he/she hears (wrong -isc-)",
+    "finire": "to finish",
+    "finisco": "I finish",
+    "finisci": "you finish",
+    "finisce": "he/she/it finishes",
+    "finiamo": "we finish",
+    "finite": "you (pl.) finish",
+    "finiscono": "they finish",
+    "finiscano": "they finish (-are ending)",
+    "fino": "I finish (wrong form)",
+    "finio": "I finish (wrong form)",
+    "finiono": "they finish (wrong form)",
+    "finisciamo": "we finish (wrong -isc-)",
+    "capire": "to understand",
+    "capisco": "I understand",
+    "capisci": "you understand",
+    "capisce": "he/she understands",
+    "capiamo": "we understand",
+    "capite": "you (pl.) understand",
+    "capiscono": "they understand",
+    "preferire": "to prefer",
+    "preferisco": "I prefer",
+    "preferisci": "you prefer",
+    "preferisce": "he/she prefers",
+    "preferiamo": "we prefer",
+    "preferite": "you (pl.) prefer",
+    "preferiscono": "they prefer",
+    "preferono": "they prefer (wrong form)",
+    "prefero": "I prefer (wrong form)",
+    "parlo": "I speak",
+    "mangiare": "to eat",
+    "mangio": "I eat",
+    "mangiamo": "we eat",
+    "mangiate": "you (pl.) eat",
+    "mangiano": "they eat",
+    "comprare": "to buy",
+    "compro": "I buy",
+    "compri": "you buy",
+    "compra": "he/she buys",
+    "comprate": "you (pl.) buy",
+    "ascoltare": "to listen to",
+    "ascolta": "he/she listens to",
+    "ascolte": "he/she listens to (-ere ending)",
+    "ascolti": "you listen to",
+    "ascoltano": "they listen to",
+    "quale": "which",
+    "vendere": "to sell",
+    "vendo": "I sell",
+    "vende": "he/she sells",
+    "vendi": "you sell",
+    "vendono": "they sell",
+    "venda": "he/she sells (-are ending)",
+    "ricevere": "to receive",
+    "ricevo": "I receive",
+    "ricevi": "you receive",
+    "riceve": "he/she receives",
+    "riceviamo": "we receive",
+    "ricevete": "you (pl.) receive",
+    "ricevono": "they receive",
+    "ricevite": "you (pl.) receive (-ire ending)",
+    "ricevate": "you (pl.) receive (-are ending)",
+    "riceviscamo": "we receive (wrong -isc-)",
+    "rispondere": "to answer",
+    "rispondo": "I answer",
+    "rispondi": "you answer",
+    "risponde": "he/she answers",
+    "rispondiamo": "we answer",
+    "rispondete": "you (pl.) answer",
+    "pulire": "to clean",
+    "pulisco": "I clean",
+    "pulisci": "you clean",
+    "pulisce": "he/she cleans",
+    "pulite": "you (pl.) clean",
+    "puliscono": "they clean",
+    "pulo": "I clean (wrong form)",
+    "pulio": "I clean (wrong form)",
+    "pulono": "they clean (wrong form)",
+    "pulisite": "you (pl.) clean (wrong -isc-)",
+    "pulete": "you (pl.) clean (-ere ending)",
+    "casa": "house, home",
+    "messaggio": "message",
+    "luca": "Luca",
+    "ho": "I have",
+    "hai": "you have",
+    "ha": "he/she has",
+    "abbiamo": "we have",
+    "avete": "you (pl.) have",
+    "hanno": "they have",
+    "sono": "I am / they are",
+    "siamo": "we are",
+    "è": "is",
+    "e": "and",
+    "parlano": "they speak",
+    "scrivano": "they write (-are ending)",
+    "leggano": "they read (-are ending)",
+    "mangia": "he/she eats",
+    "mangiono": "they eat (-ere/-ire ending)",
+    "finise": "he/she finishes (wrong form)"
+  }
+}

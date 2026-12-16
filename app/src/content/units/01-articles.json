@@ -1,0 +1,1296 @@
+{
+  "id": "u1",
+  "order": 1,
+  "title": "Articles: the and a",
+  "summary": "il, lo, la, l', i, gli, le, un, uno, una, un'",
+  "concept": {
+    "id": "articles",
+    "title": "Articles: the and a",
+    "rule": "Italian articles change to match the noun's **gender** (masculine or feminine), its **number** (one or many) and its **first sound**. The sound rule exists for ease of speech: plain *il* is awkward before clusters like *z* or *st*, and a vowel next to a vowel clashes, so *lo*, *gli* and *l'* smooth the join. Spot the gender and number first, then check the opening sound.",
+    "examples": [
+      {
+        "it": "**il** libro, **i** libri",
+        "en": "the book, the books"
+      },
+      {
+        "it": "**lo** zaino, **gli** zaini",
+        "en": "the backpack, the backpacks (z is a special start)"
+      },
+      {
+        "it": "**la** casa, **le** case",
+        "en": "the house, the houses"
+      },
+      {
+        "it": "**l'**amica, **le** amiche",
+        "en": "the (female) friend, the friends (vowel start)"
+      },
+      {
+        "it": "**un** libro, **uno** zaino, **una** casa, **un'**amica",
+        "en": "a book, a backpack, a house, a (female) friend"
+      }
+    ],
+    "compare": "English has one *the* for everything. Italian has several, but you already do a version of the sound rule in English: *a* becomes *an* before a vowel (a book, an orange). *l'* and *un'* do the same job.",
+    "table": {
+      "headers": [
+        "The",
+        "Masc. sing.",
+        "Masc. pl.",
+        "Fem. sing.",
+        "Fem. pl."
+      ],
+      "rows": [
+        [
+          "Normal start",
+          "**il**",
+          "**i**",
+          "**la**",
+          "**le**"
+        ],
+        [
+          "Vowel start",
+          "**l'**",
+          "**gli**",
+          "**l'**",
+          "**le**"
+        ],
+        [
+          "s+consonant, z, gn, ps",
+          "**lo**",
+          "**gli**",
+          "(n/a)",
+          "(n/a)"
+        ],
+        [
+          "A / an",
+          "**un** (**uno** before s+cons., z, gn, ps)",
+          "(none)",
+          "**una** (**un'** before a vowel)",
+          "(none)"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u1l1",
+      "title": "The (singular)",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ libro",
+          "options": [
+            "il",
+            "lo",
+            "la",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lo": "*lo* is for masculine words starting with s+consonant, z, gn or ps. *libro* starts with a plain l, so it takes *il*.",
+            "la": "*la* is feminine. *libro* ends in -o and is masculine.",
+            "l'": "*l'* is only used before a vowel. *libro* starts with a consonant."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ zaino",
+          "options": [
+            "lo",
+            "il",
+            "la",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il": "*il* is the default for masculine consonants, but a word starting with **z** is a special case. *il zaino* is hard to say, so Italian uses *lo*.",
+            "la": "*zaino* is masculine (it ends in -o), so not *la*.",
+            "l'": "*l'* is for vowel starts. *zaino* starts with z, a consonant."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ amica",
+          "options": [
+            "l'",
+            "la",
+            "il",
+            "lo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "la": "*amica* is feminine, so *la* looks right, but before a vowel *la* drops its a to avoid two vowel sounds meeting: *l'amica*.",
+            "il": "*amica* is feminine (-a ending), so not masculine *il*.",
+            "lo": "*lo* is masculine. *amica* is feminine."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "the house",
+          "answers": [
+            "la casa"
+          ],
+          "bank": [
+            "la",
+            "il",
+            "casa",
+            "lo",
+            "l'"
+          ],
+          "mistakes": [
+            {
+              "wrong": "il casa",
+              "why": "*casa* is feminine (-a ending), so it takes *la*, not *il*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the student (male)",
+          "answers": [
+            "lo studente"
+          ],
+          "mistakes": [
+            {
+              "wrong": "il studente",
+              "why": "*studente* starts with **st** (s+consonant), a special start, so it takes *lo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "la scuola",
+          "answers": [
+            "the school"
+          ],
+          "bank": [
+            "the",
+            "school",
+            "a",
+            "house"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il libro",
+              "en": "the book"
+            },
+            {
+              "it": "lo zaino",
+              "en": "the backpack"
+            },
+            {
+              "it": "la casa",
+              "en": "the house"
+            },
+            {
+              "it": "l'amico",
+              "en": "the (male) friend"
+            },
+            {
+              "it": "l'isola",
+              "en": "the island"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ isola",
+          "options": [
+            "l'",
+            "la",
+            "lo",
+            "il"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "la": "*isola* is feminine, but it starts with a vowel, so *la* shortens to *l'*.",
+            "lo": "*lo* is masculine, and *isola* is feminine.",
+            "il": "*il* is masculine, and *isola* is feminine."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ gnocco",
+          "options": [
+            "lo",
+            "il",
+            "l'",
+            "la"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il": "Words starting with **gn** are one of the special starts and take *lo*.",
+            "l'": "*gnocco* starts with g, a consonant, so no apostrophe.",
+            "la": "*gnocco* ends in -o and is masculine."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the island",
+          "answers": [
+            "l'isola"
+          ],
+          "mistakes": [
+            {
+              "wrong": "la isola",
+              "why": "Before a vowel *la* becomes *l'*: two vowel sounds in a row (a-i) don't flow, so Italian joins them."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "the boy",
+          "answers": [
+            "il ragazzo"
+          ],
+          "bank": [
+            "il",
+            "lo",
+            "ragazzo",
+            "la"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lo ragazzo",
+              "why": "*ragazzo* starts with r, a plain consonant, so it takes *il*. *lo* is only for s+consonant, z, gn, ps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1l2",
+      "title": "The (plural)",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ libri",
+          "options": [
+            "i",
+            "gli",
+            "le",
+            "il"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "gli": "*gli* is the plural of *lo* and *l'*. The singular is *il libro*, so the plural is *i libri*.",
+            "le": "*le* is feminine. *libri* is masculine plural.",
+            "il": "*il* is singular. *libri* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ zaini",
+          "options": [
+            "gli",
+            "i",
+            "le",
+            "lo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "i": "The singular is *lo zaino*, and the plural of *lo* is *gli*, not *i*.",
+            "le": "*zaini* is masculine plural, so not feminine *le*.",
+            "lo": "*lo* is singular. *zaini* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ amiche",
+          "options": [
+            "le",
+            "gli",
+            "i",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "gli": "*amiche* is feminine plural. *gli* is masculine only.",
+            "i": "*i* is masculine. *amiche* is feminine.",
+            "l'": "*l'* is singular. For feminine plural, *le* never changes, even before a vowel."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ amici (male friends)",
+          "options": [
+            "gli",
+            "i",
+            "le",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "i": "*l'amico* is the singular, and its plural is *gli amici*. Vowel starts take *gli* in the masculine plural.",
+            "le": "*amici* is masculine (a group of male friends), so not *le*.",
+            "l'": "*l'* is singular. The plural is *gli amici*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "the houses",
+          "answers": [
+            "le case"
+          ],
+          "bank": [
+            "le",
+            "la",
+            "case",
+            "i",
+            "gli"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the students (male)",
+          "answers": [
+            "gli studenti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "i studenti",
+              "why": "The singular is *lo studente* (st = s+consonant), so the plural is *gli studenti*, not *i*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "i libri",
+              "en": "the books"
+            },
+            {
+              "it": "gli zaini",
+              "en": "the backpacks"
+            },
+            {
+              "it": "le case",
+              "en": "the houses"
+            },
+            {
+              "it": "gli amici",
+              "en": "the (male) friends"
+            },
+            {
+              "it": "le amiche",
+              "en": "the (female) friends"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "le ragazze",
+          "answers": [
+            "the girls"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ alberghi (hotels)",
+          "options": [
+            "gli",
+            "i",
+            "le",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "i": "*l'albergo* starts with a vowel in the singular, so its plural article is *gli*: *gli alberghi*.",
+            "le": "*albergo* is masculine (-o), so not *le*.",
+            "l'": "*l'* is singular only. The plural is *gli alberghi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the boys",
+          "answers": [
+            "i ragazzi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "gli ragazzi",
+              "why": "*il ragazzo* takes a plain *il*, so its plural is *i ragazzi*. *gli* is only for the special starts and vowels."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "the girls",
+          "answers": [
+            "le ragazze"
+          ],
+          "bank": [
+            "le",
+            "i",
+            "ragazze",
+            "gli"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1l3",
+      "title": "A / an",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ libro",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "uno": "*uno* is for special starts (s+consonant, z, gn, ps). *libro* starts with a plain l.",
+            "una": "*una* is feminine. *libro* is masculine.",
+            "un'": "*un'* is only used with feminine words that start with a vowel."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ zaino",
+          "options": [
+            "uno",
+            "un",
+            "una",
+            "un'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un": "*zaino* starts with **z**, a special start, so it takes *uno*, just as it takes *lo* for \"the\".",
+            "una": "*zaino* is masculine (-o), so not *una*.",
+            "un'": "*un'* is only for feminine nouns before a vowel."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ casa",
+          "options": [
+            "una",
+            "un",
+            "uno",
+            "un'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un": "*casa* is feminine (-a), so it needs *una*.",
+            "uno": "*uno* is masculine. *casa* is feminine.",
+            "un'": "*un'* is only for feminine nouns that start with a vowel. *casa* starts with c."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ amica",
+          "options": [
+            "un'",
+            "un",
+            "uno",
+            "il"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un": "*amica* is feminine, so plain *un* (masculine) is wrong. Feminine *una* shortens to *un'* before a vowel.",
+            "uno": "*uno* is masculine, and *amica* is feminine.",
+            "il": "*il* means \"the\", but the question asks for \"a\"."
+          },
+          "explanation": "*una amica* is also heard, but *un'amica* is the standard form taught here."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ amico",
+          "options": [
+            "un",
+            "un'",
+            "uno",
+            "una"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un'": "Only feminine *una* shortens to *un'*. Masculine *un* never takes an apostrophe: *un amico*.",
+            "uno": "*uno* is only for s+consonant, z, gn, ps. *amico* starts with a vowel.",
+            "una": "*amico* is masculine (-o), so not *una*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "a house",
+          "answers": [
+            "una casa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "un casa",
+              "why": "*casa* is feminine (-a), so \"a\" is *una*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "a student (male)",
+          "answers": [
+            "uno studente"
+          ],
+          "mistakes": [
+            {
+              "wrong": "un studente",
+              "why": "*studente* starts with st (s+consonant), so \"a\" is *uno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "an orange",
+          "answers": [
+            "un'arancia"
+          ],
+          "bank": [
+            "un'",
+            "una",
+            "arancia",
+            "un"
+          ],
+          "mistakes": [
+            {
+              "wrong": "una arancia",
+              "why": "*una arancia* is understood, but the standard form drops the a before a vowel: *un'arancia*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "un libro",
+              "en": "a book"
+            },
+            {
+              "it": "uno zaino",
+              "en": "a backpack"
+            },
+            {
+              "it": "una casa",
+              "en": "a house"
+            },
+            {
+              "it": "un'amica",
+              "en": "a (female) friend"
+            },
+            {
+              "it": "un amico",
+              "en": "a (male) friend"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "uno zio",
+          "answers": [
+            "an uncle",
+            "a uncle"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho ___ amica a Roma. (I have a friend in Rome.)",
+          "options": [
+            "un'",
+            "un",
+            "uno",
+            "lo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un": "*amica* is feminine. Plain *un* is masculine.",
+            "uno": "*uno* is masculine and only for special starts.",
+            "lo": "*lo* means \"the\", but the sentence needs \"a\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u1l4",
+      "title": "Special starts in daily life",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ zucchero",
+          "options": [
+            "lo",
+            "il",
+            "la",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il": "*zucchero* starts with **z**, a special start, so it takes *lo*, like *lo zaino*.",
+            "la": "*zucchero* ends in -o and is masculine.",
+            "l'": "*l'* is for vowel starts. *zucchero* starts with z, a consonant."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ specchio (mirror)",
+          "options": [
+            "lo",
+            "il",
+            "la",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il": "*specchio* starts with **sp**, which is s+consonant. That is a special start, so *lo*, not *il*.",
+            "la": "*specchio* ends in -o and is masculine.",
+            "l'": "*specchio* starts with s, a consonant, so no apostrophe."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ sport",
+          "options": [
+            "lo",
+            "il",
+            "l'",
+            "la"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il": "*sport* starts with **sp** (s+consonant), so it takes *lo*. Words borrowed from English follow the same sound rule.",
+            "l'": "*sport* starts with s, a consonant, so *l'* is wrong.",
+            "la": "*sport* is masculine, so not *la*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ studentessa",
+          "options": [
+            "la",
+            "lo",
+            "l'",
+            "il"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lo": "*studentessa* starts with st, but it is feminine (-a). The special *lo* only exists for masculine words; feminine words keep *la* whatever the first sound.",
+            "l'": "*studentessa* starts with s, a consonant, so *la* does not shorten.",
+            "il": "*il* is masculine. *studentessa* is feminine."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ esami (exams)",
+          "options": [
+            "gli",
+            "i",
+            "le",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "i": "*l'esame* starts with a vowel, so its masculine plural takes *gli*: *gli esami*.",
+            "le": "*esame* is masculine (-e but masculine), so not *le*.",
+            "l'": "*l'* is singular. The plural is *gli esami*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ scarpe (shoes)",
+          "options": [
+            "le",
+            "gli",
+            "i",
+            "la"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "gli": "*scarpe* is feminine plural, and *gli* is masculine only.",
+            "i": "*i* is masculine plural. *scarpa* is feminine, so its plural article is *le*.",
+            "la": "*la* is singular. *scarpe* is plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the uncle",
+          "answers": [
+            "lo zio"
+          ],
+          "mistakes": [
+            {
+              "wrong": "il zio",
+              "why": "*zio* starts with **z**, a special start, so it takes *lo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the stations",
+          "answers": [
+            "le stazioni"
+          ],
+          "mistakes": [
+            {
+              "wrong": "i stazioni",
+              "why": "*stazione* is feminine, so its plural article is *le*, even though the word ends in -e."
+            },
+            {
+              "wrong": "gli stazioni",
+              "why": "*stazione* is feminine, so its plural article is *le*. *gli* is masculine only."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "lo zucchero",
+              "en": "the sugar"
+            },
+            {
+              "it": "lo specchio",
+              "en": "the mirror"
+            },
+            {
+              "it": "la zia",
+              "en": "the aunt"
+            },
+            {
+              "it": "l'esame",
+              "en": "the exam"
+            },
+            {
+              "it": "la scarpa",
+              "en": "the shoe"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "gli sport",
+          "answers": [
+            "the sports"
+          ],
+          "bank": [
+            "the",
+            "sports",
+            "a",
+            "shoes"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ uomo (man)",
+          "options": [
+            "l'",
+            "il",
+            "lo",
+            "la"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il": "*uomo* starts with a vowel, so *il* shortens to *l'*: *l'uomo*.",
+            "lo": "*lo* is for special consonant starts. Before a vowel the masculine singular is *l'*.",
+            "la": "*uomo* is masculine, so not *la*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "a mirror",
+          "answers": [
+            "uno specchio"
+          ],
+          "mistakes": [
+            {
+              "wrong": "un specchio",
+              "why": "*specchio* starts with sp (s+consonant), so \"a\" is *uno*, matching *lo specchio*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1l5",
+      "title": "Sentences with articles",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho ___ zaino a Roma. (I have a backpack in Rome.)",
+          "options": [
+            "uno",
+            "un",
+            "una",
+            "un'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "un": "*zaino* starts with z, so \"a\" is *uno*, not plain *un*.",
+            "una": "*zaino* is masculine, so not *una*.",
+            "un'": "*un'* is only for feminine nouns before a vowel."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho ___ scarpe. (I have the shoes.)",
+          "options": [
+            "le",
+            "gli",
+            "i",
+            "la"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "gli": "*scarpe* is feminine plural; *gli* is masculine only.",
+            "i": "*i* is masculine plural. *scarpe* is feminine.",
+            "la": "*la* is singular. *scarpe* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho ___ zia a Roma. (I have an aunt in Rome.)",
+          "options": [
+            "una",
+            "la",
+            "un",
+            "uno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "la": "*la* means \"the\". The sentence says \"an aunt\", so it needs *una*.",
+            "un": "*zia* is feminine (-a), so \"a\" is *una*.",
+            "uno": "*uno* is masculine. *zia* is feminine."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho ___ esame a Roma. (I have an exam in Rome.)",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "uno": "*uno* is only for s+consonant, z, gn, ps. *esame* starts with a vowel, so plain *un*.",
+            "una": "*esame* is masculine, so not *una*.",
+            "un'": "Only feminine *una* shortens to *un'*. Masculine *un* keeps no apostrophe."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a friend (female) in Rome.",
+          "answers": [
+            "Ho un'amica a Roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho un amica a Roma",
+              "why": "*amica* is feminine, so \"a\" is *una*, which shortens to *un'* before a vowel."
+            },
+            {
+              "wrong": "Ho una amica a Roma",
+              "why": "This is understood, but the standard form drops the a before a vowel: *un'amica*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have the books.",
+          "answers": [
+            "Ho i libri"
+          ],
+          "bank": [
+            "Ho",
+            "i",
+            "libri",
+            "gli",
+            "le",
+            "il"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho gli libri",
+              "why": "*il libro* takes plain *il*, so its plural is *i libri*. *gli* is for special starts and vowels."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a backpack.",
+          "answers": [
+            "Ho uno zaino"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho un zaino",
+              "why": "*zaino* starts with z, a special start, so \"a\" is *uno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho gli zaini a Roma.",
+          "answers": [
+            "I have the backpacks in Rome",
+            "I have the backpacks at Rome"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "Ho un libro",
+              "en": "I have a book"
+            },
+            {
+              "it": "Ho uno zio",
+              "en": "I have an uncle"
+            },
+            {
+              "it": "Ho una zia",
+              "en": "I have an aunt"
+            },
+            {
+              "it": "Ho le scarpe",
+              "en": "I have the shoes"
+            },
+            {
+              "it": "Ho gli amici",
+              "en": "I have the (male) friends"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have the exams.",
+          "answers": [
+            "Ho gli esami"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho i esami",
+              "why": "*l'esame* starts with a vowel, so its plural article is *gli*: *gli esami*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Ho un'arancia.",
+          "answers": [
+            "I have an orange",
+            "I have a orange"
+          ],
+          "bank": [
+            "I",
+            "have",
+            "an",
+            "orange",
+            "a",
+            "the"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Ho ___ amici a Roma. (I have the (male) friends in Rome.)",
+          "options": [
+            "gli",
+            "i",
+            "le",
+            "l'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "i": "*l'amico* starts with a vowel, so the plural article is *gli*: *gli amici*.",
+            "le": "*amici* is masculine, so not *le*.",
+            "l'": "*l'* is singular. The plural is *gli amici*."
+          }
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "libro",
+      "en": "book",
+      "gender": "m",
+      "plural": "libri"
+    },
+    {
+      "it": "zaino",
+      "en": "backpack",
+      "gender": "m",
+      "plural": "zaini"
+    },
+    {
+      "it": "casa",
+      "en": "house",
+      "gender": "f",
+      "plural": "case"
+    },
+    {
+      "it": "scuola",
+      "en": "school",
+      "gender": "f",
+      "plural": "scuole"
+    },
+    {
+      "it": "amico",
+      "en": "friend (male)",
+      "gender": "m",
+      "plural": "amici"
+    },
+    {
+      "it": "amica",
+      "en": "friend (female)",
+      "gender": "f",
+      "plural": "amiche"
+    },
+    {
+      "it": "isola",
+      "en": "island",
+      "gender": "f",
+      "plural": "isole"
+    },
+    {
+      "it": "ragazzo",
+      "en": "boy",
+      "gender": "m",
+      "plural": "ragazzi"
+    },
+    {
+      "it": "ragazza",
+      "en": "girl",
+      "gender": "f",
+      "plural": "ragazze"
+    },
+    {
+      "it": "studente",
+      "en": "student (male)",
+      "gender": "m",
+      "plural": "studenti"
+    },
+    {
+      "it": "gnocco",
+      "en": "gnocco (dumpling)",
+      "gender": "m",
+      "plural": "gnocchi"
+    },
+    {
+      "it": "albergo",
+      "en": "hotel",
+      "gender": "m",
+      "plural": "alberghi"
+    },
+    {
+      "it": "arancia",
+      "en": "orange",
+      "gender": "f",
+      "plural": "arance"
+    },
+    {
+      "it": "zio",
+      "en": "uncle",
+      "gender": "m",
+      "plural": "zii"
+    },
+    {
+      "it": "zucchero",
+      "en": "sugar",
+      "gender": "m",
+      "plural": "zuccheri"
+    },
+    {
+      "it": "specchio",
+      "en": "mirror",
+      "gender": "m",
+      "plural": "specchi"
+    },
+    {
+      "it": "sport",
+      "en": "sport",
+      "gender": "m",
+      "plural": "sport"
+    },
+    {
+      "it": "studentessa",
+      "en": "student (female)",
+      "gender": "f",
+      "plural": "studentesse"
+    },
+    {
+      "it": "esame",
+      "en": "exam",
+      "gender": "m",
+      "plural": "esami"
+    },
+    {
+      "it": "scarpa",
+      "en": "shoe",
+      "gender": "f",
+      "plural": "scarpe"
+    },
+    {
+      "it": "stazione",
+      "en": "station",
+      "gender": "f",
+      "plural": "stazioni"
+    },
+    {
+      "it": "zia",
+      "en": "aunt",
+      "gender": "f",
+      "plural": "zie"
+    },
+    {
+      "it": "uomo",
+      "en": "man",
+      "gender": "m",
+      "plural": "uomini"
+    }
+  ],
+  "glossary": {
+    "il": "the (m. sing.)",
+    "lo": "the (m. sing., special start)",
+    "la": "the (f. sing.)",
+    "l'": "the (before a vowel)",
+    "i": "the (m. pl.)",
+    "gli": "the (m. pl., special start/vowel)",
+    "le": "the (f. pl.)",
+    "un": "a / an (m.)",
+    "uno": "a / an (m., special start)",
+    "una": "a / an (f.)",
+    "un'": "a / an (f., before a vowel)",
+    "libro": "book",
+    "libri": "books",
+    "zaino": "backpack",
+    "zaini": "backpacks",
+    "casa": "house",
+    "case": "houses",
+    "scuola": "school",
+    "scuole": "schools",
+    "amico": "friend (m.)",
+    "amici": "friends (m.)",
+    "amica": "friend (f.)",
+    "amiche": "friends (f.)",
+    "isola": "island",
+    "isole": "islands",
+    "ragazzo": "boy",
+    "ragazzi": "boys",
+    "ragazza": "girl",
+    "ragazze": "girls",
+    "studente": "student (m.)",
+    "studenti": "students (m.)",
+    "gnocco": "dumpling",
+    "gnocchi": "dumplings",
+    "albergo": "hotel",
+    "alberghi": "hotels",
+    "arancia": "orange",
+    "arance": "oranges",
+    "zio": "uncle",
+    "zii": "uncles",
+    "ho": "I have",
+    "a": "in / at / to",
+    "roma": "Rome",
+    "zucchero": "sugar",
+    "specchio": "mirror",
+    "specchi": "mirrors",
+    "sport": "sport / sports",
+    "studentessa": "student (f.)",
+    "studentesse": "students (f.)",
+    "esame": "exam",
+    "esami": "exams",
+    "scarpa": "shoe",
+    "scarpe": "shoes",
+    "stazione": "station",
+    "stazioni": "stations",
+    "zia": "aunt",
+    "zie": "aunts",
+    "uomo": "man",
+    "uomini": "men"
+  }
+}

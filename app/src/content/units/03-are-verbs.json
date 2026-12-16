@@ -1,0 +1,1544 @@
+{
+  "id": "u3",
+  "order": 3,
+  "title": "Regular -are verbs",
+  "summary": "parlare, abitare, lavorare and friends: -o, -i, -a, -iamo, -ate, -ano",
+  "concept": {
+    "id": "are-verbs",
+    "title": "Regular -are verbs in the present",
+    "rule": "An Italian verb in its dictionary form ends in **-are** (*parlare*, to speak). Drop *-are* to get the **stem** (*parl-*) and add an ending for the person: **-o, -i, -a, -iamo, -ate, -ano**. Every person has its own ending, so the verb already tells you who is acting, which is why Italian usually drops *io, tu, noi*... (*parlo* = I speak). One present form also covers both \"I speak\" and \"I am speaking\": there is no separate \"-ing\" tense to choose.",
+    "examples": [
+      {
+        "it": "(Io) parl**o**",
+        "en": "I speak / I am speaking"
+      },
+      {
+        "it": "(Tu) lavor**i**",
+        "en": "You work / you are working"
+      },
+      {
+        "it": "Marco mang**ia** la pizza",
+        "en": "Marco eats the pizza / Marco is eating the pizza"
+      },
+      {
+        "it": "(Noi) abit**iamo** a Roma",
+        "en": "We live in Rome / we are living in Rome"
+      },
+      {
+        "it": "(Loro) ascolt**ano** la musica",
+        "en": "They listen to the music / they are listening to the music"
+      }
+    ],
+    "compare": "English verbs hardly change (*I speak, you speak, we speak*, only *he speaks*), so you must say the pronoun, and you must choose between *I speak* and *I am speaking*. Italian changes the verb six ways, so the pronoun is optional, and the one form *parlo* means both. Note: verbs like *studiare* and *mangiare* already end in -i in the stem, so *tu studi* and *noi studiamo* do not double the i.",
+    "table": {
+      "headers": [
+        "Person",
+        "parlare (to speak)",
+        "Ending"
+      ],
+      "rows": [
+        [
+          "io (I)",
+          "parl**o**",
+          "-o"
+        ],
+        [
+          "tu (you, one person)",
+          "parl**i**",
+          "-i"
+        ],
+        [
+          "lui / lei (he / she)",
+          "parl**a**",
+          "-a"
+        ],
+        [
+          "noi (we)",
+          "parl**iamo**",
+          "-iamo"
+        ],
+        [
+          "voi (you, several people)",
+          "parl**ate**",
+          "-ate"
+        ],
+        [
+          "loro (they)",
+          "parl**ano**",
+          "-ano"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u3l1",
+      "title": "I, you, he/she: -o, -i, -a",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Io ___ la musica. (I listen to the music.)",
+          "options": [
+            "ascolto",
+            "ascolti",
+            "ascolta",
+            "ascoltiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ascolti": "*-i* is the ending for *tu* (you). For *io* (I) the ending is **-o**.",
+            "ascolta": "*-a* is the ending for he/she. *Io* needs **-o**.",
+            "ascoltiamo": "*-iamo* is the ending for *noi* (we). *Io* is one person, so **-o**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ la pizza. (You eat the pizza.)",
+          "options": [
+            "mangi",
+            "mangio",
+            "mangia",
+            "mangiate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangio": "*-o* is the ending for *io* (I). *Tu* takes **-i**.",
+            "mangia": "*-a* is for he/she. *Tu* takes **-i**.",
+            "mangiate": "*-ate* is for *voi* (you, several people). *Tu* is one person, so **-i**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Marco ___ a Roma. (Marco lives in Rome.)",
+          "options": [
+            "abita",
+            "abito",
+            "abiti",
+            "abitano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "abito": "*-o* means *io* (I). Marco is a \"he\", so the ending is **-a**.",
+            "abiti": "*-i* means *tu* (you). Marco is a \"he\", so **-a**.",
+            "abitano": "*-ano* is for *loro* (they), more than one person. Marco is one person."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I speak",
+          "answers": [
+            "parlo",
+            "io parlo"
+          ],
+          "bank": [
+            "parlo",
+            "io",
+            "parli",
+            "parla"
+          ],
+          "mistakes": [
+            {
+              "wrong": "parli",
+              "why": "*parli* ends in **-i**, which means *tu* (you). \"I\" needs **-o**."
+            },
+            {
+              "wrong": "parla",
+              "why": "*parla* ends in **-a**, which means he/she. \"I\" needs **-o**."
+            }
+          ],
+          "explanation": "*Io* is optional: the ending *-o* already says \"I\", so plain *parlo* is the usual way to say it."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You sing (one person, informal)",
+          "answers": [
+            "canti",
+            "tu canti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "canto",
+              "why": "*canto* ends in **-o**, which means \"I sing\". \"You\" (*tu*) takes **-i**."
+            },
+            {
+              "wrong": "canta",
+              "why": "*canta* ends in **-a**, which means he/she sings. *Tu* takes **-i**."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Lei mangia la pizza",
+          "answers": [
+            "she eats the pizza",
+            "she is eating the pizza"
+          ],
+          "bank": [
+            "she",
+            "eats",
+            "is",
+            "eating",
+            "the",
+            "pizza",
+            "he"
+          ],
+          "explanation": "Italian has one present, so *mangia* can be \"eats\" or \"is eating\". Both are right."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the verb form to its meaning",
+          "pairs": [
+            {
+              "it": "parlo",
+              "en": "I speak"
+            },
+            {
+              "it": "canti",
+              "en": "you sing"
+            },
+            {
+              "it": "abita",
+              "en": "he/she lives"
+            },
+            {
+              "it": "lavoro",
+              "en": "I work"
+            },
+            {
+              "it": "compra",
+              "en": "he/she buys"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Luca buys a book",
+          "answers": [
+            "Luca compra un libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Luca compro un libro",
+              "why": "*-o* is the ending for *io* (I). Luca is a \"he\", so the verb ends in **-a**: *compra*."
+            },
+            {
+              "wrong": "Luca compri un libro",
+              "why": "*-i* is the ending for *tu* (you). Luca is a \"he\", so **-a**."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Giulia ___ la pasta. (Giulia cooks the pasta.)",
+          "options": [
+            "cucina",
+            "cucino",
+            "cucini",
+            "cucinano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "cucino": "*-o* means \"I cook\". Giulia is a \"she\", so **-a**.",
+            "cucini": "*-i* means \"you cook\". Giulia is a \"she\", so **-a**.",
+            "cucinano": "*-ano* means \"they cook\", for several people. Giulia is one person."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Tu studi",
+          "answers": [
+            "you study",
+            "you are studying"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I study",
+              "why": "*studi* ends in **-i**, which means *tu* (you). \"I study\" is *studio*."
+            }
+          ],
+          "explanation": "*Studiare* already has an i before the ending, so *tu* gives *studi*, not *studii*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I buy the book",
+          "answers": [
+            "compro il libro",
+            "io compro il libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "compro lo libro",
+              "why": "*libro* starts with a plain l, so \"the\" is *il*. *Lo* is only for s+consonant, z, gn, ps."
+            },
+            {
+              "wrong": "compra il libro",
+              "why": "*compra* (-a) means he/she buys. \"I buy\" is *compro* (-o)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3l2",
+      "title": "We, you all, they: -iamo, -ate, -ano",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ la pizza. (We eat the pizza.)",
+          "options": [
+            "mangiamo",
+            "mangiate",
+            "mangiano",
+            "mangio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangiate": "*-ate* is for *voi* (you, several people). *Noi* (we) takes **-iamo**.",
+            "mangiano": "*-ano* is for *loro* (they). *Noi* (we) takes **-iamo**.",
+            "mangio": "*-o* is for *io* (I), one person. *Noi* is plural, so **-iamo**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Voi ___ a Roma. (You all live in Rome.)",
+          "options": [
+            "abitate",
+            "abitiamo",
+            "abitano",
+            "abita"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "abitiamo": "*-iamo* is for *noi* (we). *Voi* (you, several people) takes **-ate**.",
+            "abitano": "*-ano* is for *loro* (they). *Voi* takes **-ate**.",
+            "abita": "*-a* is for one person (he/she). *Voi* is plural, so **-ate**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Anna e Marco ___ la musica. (Anna and Marco listen to the music.)",
+          "options": [
+            "ascoltano",
+            "ascolta",
+            "ascoltiamo",
+            "ascoltate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ascolta": "*-a* is for one person. Anna and Marco are two people, which is \"they\" (*loro*): **-ano**.",
+            "ascoltiamo": "*-iamo* is for *noi* (we). Anna and Marco are \"they\", not \"we\".",
+            "ascoltate": "*-ate* is for *voi*, people you are talking to. Anna and Marco are talked about, so \"they\": **-ano**."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We speak",
+          "answers": [
+            "parliamo",
+            "noi parliamo"
+          ],
+          "bank": [
+            "parliamo",
+            "noi",
+            "parlate",
+            "parlano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "parlamo",
+              "why": "The *noi* ending is **-iamo**, with the i. Stem *parl-* + *iamo* = *parliamo*."
+            },
+            {
+              "wrong": "parlate",
+              "why": "*-ate* is for *voi* (you, several people). \"We\" takes **-iamo**."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They sing",
+          "answers": [
+            "cantano",
+            "loro cantano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "cantate",
+              "why": "*-ate* is for *voi* (you, several people). \"They\" (*loro*) takes **-ano**."
+            },
+            {
+              "wrong": "cantiamo",
+              "why": "*-iamo* is for *noi* (we). \"They\" takes **-ano**."
+            },
+            {
+              "wrong": "cantono",
+              "why": "For -are verbs the *loro* ending is **-ano**. *-ono* belongs to other verb families you will meet later."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Voi cucinate",
+          "answers": [
+            "you cook",
+            "you are cooking"
+          ],
+          "bank": [
+            "you",
+            "cook",
+            "are",
+            "cooking",
+            "we",
+            "cooks"
+          ],
+          "explanation": "*Voi* means you, several people. English uses \"you\" for one or many, but Italian marks the difference with *tu* (-i) and *voi* (-ate)."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the verb form to its meaning",
+          "pairs": [
+            {
+              "it": "parliamo",
+              "en": "we speak"
+            },
+            {
+              "it": "abitate",
+              "en": "you (all) live"
+            },
+            {
+              "it": "cantano",
+              "en": "they sing"
+            },
+            {
+              "it": "compriamo",
+              "en": "we buy"
+            },
+            {
+              "it": "lavorano",
+              "en": "they work"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You (several people) work",
+          "answers": [
+            "lavorate",
+            "voi lavorate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lavori",
+              "why": "*-i* is for *tu*, one person. \"You\" to several people takes **-ate**."
+            },
+            {
+              "wrong": "lavorano",
+              "why": "*-ano* is for *loro* (they), people you talk about. People you talk to take **-ate**."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ la mela. (We eat the apple.)",
+          "options": [
+            "mangiamo",
+            "mangiiamo",
+            "mangiano",
+            "mangiate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangiiamo": "The stem of *mangiare* already ends in i (*mangi-*), and the i of *-iamo* merges with it. Italian does not write two i's: *mangiamo*.",
+            "mangiano": "*-ano* is for *loro* (they). *Noi* (we) takes **-iamo**.",
+            "mangiate": "*-ate* is for *voi* (you, several people). *Noi* (we) takes **-iamo**."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Loro ascoltano la musica",
+          "answers": [
+            "they listen to the music",
+            "they are listening to the music",
+            "they listen to music",
+            "they are listening to music"
+          ],
+          "mistakes": [
+            {
+              "wrong": "we listen to the music",
+              "why": "*ascoltano* ends in **-ano**, which means *loro* (they). \"We listen\" is *ascoltiamo*."
+            }
+          ],
+          "explanation": "*Ascoltare* already means \"to listen to\", so there is no extra word for \"to\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We buy the apples",
+          "answers": [
+            "compriamo le mele",
+            "noi compriamo le mele"
+          ],
+          "bank": [
+            "compriamo",
+            "le",
+            "mele",
+            "noi",
+            "i",
+            "comprate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "compriamo i mele",
+              "why": "*mela* is feminine (-a), so its plural *mele* takes *le*, not *i*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3l3",
+      "title": "Whole sentences",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the translation",
+          "question": "Marco mangia la pizza.",
+          "options": [
+            "Marco is eating the pizza.",
+            "Marco and Anna are eating the pizza.",
+            "We are eating the pizza.",
+            "I am eating the pizza."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Marco and Anna are eating the pizza.": "Two people would need *-ano*: *mangiano*. *Mangia* (-a) is one person.",
+            "We are eating the pizza.": "\"We\" is *mangiamo*. The subject here is Marco, one person.",
+            "I am eating the pizza.": "\"I\" is *mangio* (-o). *Mangia* (-a) is he/she, here Marco."
+          },
+          "explanation": "\"Marco eats the pizza\" is equally correct: Italian does not distinguish \"eats\" from \"is eating\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the translation",
+          "question": "How do you say \"I am listening\" in Italian?",
+          "options": [
+            "Ascolto",
+            "Sono ascolto",
+            "Ho ascolto",
+            "Io ascoltare"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Sono ascolto": "Italian does not build \"I am listening\" with *essere*. The simple present *ascolto* already covers it.",
+            "Ho ascolto": "*Avere* does not make a present action either. Use the present ending **-o** on the stem: *ascolto*.",
+            "Io ascoltare": "*Ascoltare* is the infinitive (dictionary form). You must replace *-are* with the ending for the person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the reason",
+          "question": "Why can you say just \"Parlo\" without \"io\"?",
+          "options": [
+            "The ending -o already shows that the speaker is \"I\".",
+            "Italian verbs have no endings.",
+            "Pronouns are only used in questions.",
+            "The ending -o shows the verb is the infinitive."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Italian verbs have no endings.": "They do: six of them (*-o, -i, -a, -iamo, -ate, -ano*). That is what makes the pronoun unnecessary.",
+            "Pronouns are only used in questions.": "Pronouns appear in statements too, for example for contrast or emphasis. They are simply optional when the ending is clear.",
+            "The ending -o shows the verb is the infinitive.": "The infinitive ends in **-are**. The ending *-o* marks \"I\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am a student (male) and I study",
+          "answers": [
+            "sono uno studente e studio",
+            "io sono uno studente e studio",
+            "sono uno studente e io studio",
+            "io sono uno studente e io studio"
+          ],
+          "bank": [
+            "sono",
+            "uno",
+            "studente",
+            "e",
+            "studio",
+            "io",
+            "io",
+            "studi",
+            "ho"
+          ],
+          "mistakes": [
+            {
+              "wrong": "sono uno studente e studi",
+              "why": "*studi* (-i) means \"you study\". \"I study\" is *studio*."
+            },
+            {
+              "wrong": "ho uno studente e studio",
+              "why": "*Ho* means \"I have\". \"I am\" is *sono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We buy a house",
+          "answers": [
+            "compriamo una casa",
+            "noi compriamo una casa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "compriamo un casa",
+              "why": "*casa* is feminine (-a), so \"a\" is *una*."
+            },
+            {
+              "wrong": "comprano una casa",
+              "why": "*comprano* (-ano) means \"they buy\". \"We buy\" is *compriamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Giulia e Anna cucinano",
+          "answers": [
+            "Giulia and Anna cook",
+            "Giulia and Anna are cooking"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Giulia cooks",
+              "why": "*Giulia e Anna* is two people joined by *e* (and), so the verb takes **-ano**, \"they\"."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the verb to its meaning",
+          "pairs": [
+            {
+              "it": "parlare",
+              "en": "to speak"
+            },
+            {
+              "it": "abitare",
+              "en": "to live"
+            },
+            {
+              "it": "lavorare",
+              "en": "to work"
+            },
+            {
+              "it": "cucinare",
+              "en": "to cook"
+            },
+            {
+              "it": "aspettare",
+              "en": "to wait for"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am eating the apple",
+          "answers": [
+            "mangio la mela",
+            "io mangio la mela"
+          ],
+          "bank": [
+            "mangio",
+            "la",
+            "mela",
+            "io",
+            "il",
+            "mangiamo",
+            "mangia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "mangio il mela",
+              "why": "*mela* is feminine (-a), so \"the\" is *la*."
+            }
+          ],
+          "explanation": "Italian has no separate \"I am eating\" form. *Mangio* covers both \"I eat\" and \"I am eating\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Luca is waiting for a friend (male)",
+          "answers": [
+            "Luca aspetta un amico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Luca aspetta un'amico",
+              "why": "*un'* is only for feminine nouns before a vowel. *Amico* is masculine, so *un amico*."
+            },
+            {
+              "wrong": "Luca aspetto un amico",
+              "why": "*-o* means *io* (I). Luca is a \"he\", so **-a**: *aspetta*."
+            }
+          ],
+          "explanation": "*Aspettare* already means \"to wait for\", so no extra word for \"for\" is needed."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Tu ___ e lavori. (You study and you work.)",
+          "options": [
+            "studi",
+            "studii",
+            "studia",
+            "studio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "studii": "The stem of *studiare* already ends in i (*studi-*), and the *tu* ending **-i** merges with it. Italian does not write two i's.",
+            "studia": "*-a* is for he/she. *Tu* takes **-i**.",
+            "studio": "*-o* is for *io* (I). *Tu* takes **-i**."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Voi studiate e noi lavoriamo",
+          "answers": [
+            "you study and we work",
+            "you are studying and we are working",
+            "you study and we are working",
+            "you are studying and we work"
+          ],
+          "mistakes": [
+            {
+              "wrong": "we study and you work",
+              "why": "*studiate* (-ate) is *voi* (you), and *lavoriamo* (-iamo) is *noi* (we). The subjects are swapped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3l4",
+      "title": "Everyday actions: watch, dance, learn, arrive",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Noi ___ il film. (We watch the film.)",
+          "options": [
+            "guardiamo",
+            "guardate",
+            "guardano",
+            "guardo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "guardate": "*-ate* is for *voi* (you, several people). *Noi* (we) takes **-iamo**.",
+            "guardano": "*-ano* is for *loro* (they). *Noi* (we) takes **-iamo**.",
+            "guardo": "*-o* is for *io* (I), one person. *Noi* is plural, so **-iamo**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Luca e Giulia ___ a Roma. (Luca and Giulia arrive in Rome.)",
+          "options": [
+            "arrivano",
+            "arriva",
+            "arriviamo",
+            "arrivate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "arriva": "*-a* is for one person. Luca and Giulia are two people joined by *e*, so \"they\": **-ano**.",
+            "arriviamo": "*-iamo* is for *noi* (we). Luca and Giulia are \"they\", not \"we\".",
+            "arrivate": "*-ate* is for *voi*, people you are talking to. Luca and Giulia are talked about, so **-ano**."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the translation",
+          "question": "Imparate la canzone.",
+          "options": [
+            "You (all) learn the song.",
+            "We learn the song.",
+            "They learn the song.",
+            "You (one person) learn the song."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "We learn the song.": "\"We\" would be *impariamo*. *Imparate* ends in **-ate**, which is *voi*.",
+            "They learn the song.": "\"They\" would be *imparano*. *Imparate* ends in **-ate**, which is *voi*.",
+            "You (one person) learn the song.": "One person (*tu*) would be *impari* (-i). The ending **-ate** means you are talking to several people."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We watch the film",
+          "answers": [
+            "guardiamo il film",
+            "noi guardiamo il film"
+          ],
+          "bank": [
+            "guardiamo",
+            "il",
+            "film",
+            "noi",
+            "guardate",
+            "lo",
+            "la",
+            "guardano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "guardiamo lo film",
+              "why": "*film* starts with f, a plain consonant, so \"the\" is *il*. *Lo* is only for s+consonant, z, gn, ps."
+            },
+            {
+              "wrong": "guardamo il film",
+              "why": "The *noi* ending is **-iamo**, with the i. Stem *guard-* + *iamo* = *guardiamo*."
+            }
+          ],
+          "explanation": "*Guardare* means \"to watch\" and \"to look at\" in one word, so there is no extra word for \"at\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You (several people) dance",
+          "answers": [
+            "ballate",
+            "voi ballate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "balli",
+              "why": "*-i* is for *tu*, one person. \"You\" to several people takes **-ate**."
+            },
+            {
+              "wrong": "ballano",
+              "why": "*-ano* is for *loro* (they), people you talk about. People you talk to take **-ate**."
+            },
+            {
+              "wrong": "balliamo",
+              "why": "*-iamo* is for *noi* (we). \"You\" (several people) takes **-ate**."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Loro tornano a casa",
+          "answers": [
+            "they return home",
+            "they are returning home"
+          ],
+          "bank": [
+            "they",
+            "return",
+            "are",
+            "returning",
+            "home",
+            "we",
+            "returns"
+          ],
+          "explanation": "*A casa* means \"home\" with no article: Italian says \"at/to house\" where English says \"home\". *Tornano* (-ano) is *loro*, so \"they\"."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the verb form to its meaning",
+          "pairs": [
+            {
+              "it": "guardo",
+              "en": "I watch"
+            },
+            {
+              "it": "balli",
+              "en": "you dance"
+            },
+            {
+              "it": "impara",
+              "en": "he/she learns"
+            },
+            {
+              "it": "arriviamo",
+              "en": "we arrive"
+            },
+            {
+              "it": "tornate",
+              "en": "you (all) return"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Anna cooks dinner",
+          "answers": [
+            "Anna cucina la cena"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Anna cucinano la cena",
+              "why": "*-ano* means \"they\", for several people. Anna is one person, so **-a**: *cucina*."
+            },
+            {
+              "wrong": "Anna cucina il cena",
+              "why": "*cena* is feminine (-a), so \"the\" is *la*."
+            },
+            {
+              "wrong": "Anna cucino la cena",
+              "why": "*-o* means *io* (I). Anna is a \"she\", so **-a**."
+            }
+          ],
+          "explanation": "Italian usually keeps the article here (*la cena*) where English can say just \"dinner\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the translation",
+          "question": "How do you say \"I watch the film\" in Italian?",
+          "options": [
+            "Guardo il film.",
+            "Guardo la film.",
+            "Guardare il film.",
+            "Sono guardo il film."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Guardo la film.": "*Film* is masculine in Italian, so \"the\" is *il*, not *la*.",
+            "Guardare il film.": "*Guardare* is the infinitive (dictionary form). Replace *-are* with the ending for the person: **-o** for \"I\".",
+            "Sono guardo il film.": "Italian does not build \"I am watching\" with *essere*. The simple present *guardo* already covers it."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Tu arrivi e noi torniamo",
+          "answers": [
+            "you arrive and we return",
+            "you are arriving and we are returning",
+            "you arrive and we are returning",
+            "you are arriving and we return"
+          ],
+          "mistakes": [
+            {
+              "wrong": "we arrive and you return",
+              "why": "*arrivi* (-i) is *tu* (you) and *torniamo* (-iamo) is *noi* (we). The subjects are swapped."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I learn and you work",
+          "answers": [
+            "imparo e lavori",
+            "io imparo e tu lavori",
+            "imparo e tu lavori",
+            "io imparo e lavori"
+          ],
+          "mistakes": [
+            {
+              "wrong": "imparo e lavoro",
+              "why": "*lavoro* (-o) means \"I work\". \"You work\" is *lavori* (-i)."
+            },
+            {
+              "wrong": "impari e lavori",
+              "why": "*impari* (-i) means \"you learn\". \"I learn\" is *imparo* (-o)."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb form",
+          "question": "Marco e io ___ la musica. (Marco and I listen to the music.)",
+          "options": [
+            "ascoltiamo",
+            "ascoltano",
+            "ascolta",
+            "ascoltate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ascoltano": "*-ano* is \"they\". Marco and *I* together include the speaker, so it is \"we\".",
+            "ascolta": "*-a* is one person. Marco and I are two people, including the speaker: **-iamo**.",
+            "ascoltate": "*-ate* is *voi*, people you are talking to. The speaker (I) is part of the group, so \"we\": **-iamo**."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u3l5",
+      "title": "Mixed sentences: -are verbs with essere, avere and articles",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Marco ___ uno studente. (Marco is a student.)",
+          "options": [
+            "è",
+            "ha",
+            "sono",
+            "siamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha": "*Ha* is from *avere* (to have): \"he/she has\". \"Is\" needs *essere*: *è*.",
+            "sono": "*Sono* is \"I am\" (or \"they are\"). Marco is one \"he\", so *è*.",
+            "siamo": "*Siamo* is \"we are\". Marco is one person, so *è*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Noi ___ una casa a Roma. (We have a house in Rome.)",
+          "options": [
+            "abbiamo",
+            "siamo",
+            "abitiamo",
+            "ho"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "siamo": "*Siamo* is \"we are\", from *essere*. \"We have\" needs *avere*: *abbiamo*.",
+            "abitiamo": "*Abitiamo* is an -are verb meaning \"we live\". \"We have\" is *avere*: *abbiamo*.",
+            "ho": "*Ho* is \"I have\", one person. *Noi* (we) needs **abbiamo**."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Tu ___ un amico a Roma. (You have a friend in Rome.)",
+          "options": [
+            "hai",
+            "sei",
+            "ha",
+            "ho"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sei": "*Sei* is \"you are\", from *essere*. \"You have\" needs *avere*: *hai*.",
+            "ha": "*Ha* is \"he/she has\". *Tu* (you) takes *hai*.",
+            "ho": "*Ho* is \"I have\". *Tu* (you) takes *hai*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We are students (male) and we study",
+          "answers": [
+            "siamo studenti e studiamo",
+            "noi siamo studenti e studiamo",
+            "siamo studenti e noi studiamo",
+            "noi siamo studenti e noi studiamo"
+          ],
+          "bank": [
+            "siamo",
+            "studenti",
+            "e",
+            "studiamo",
+            "noi",
+            "noi",
+            "sono",
+            "studente",
+            "studiano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "sono studenti e studiamo",
+              "why": "*Sono* is \"I am\" or \"they are\". \"We are\" is *siamo*."
+            },
+            {
+              "wrong": "siamo studente e studiamo",
+              "why": "\"Students\" is plural, so *studenti* (-e becomes -i). *Studente* is one student."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Giulia has a house and cooks the pasta",
+          "answers": [
+            "Giulia ha una casa e cucina la pasta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Giulia ha un casa",
+              "why": "*casa* is feminine (-a), so \"a\" is *una*."
+            },
+            {
+              "wrong": "Giulia è una casa e cucina la pasta",
+              "why": "*È* is \"is\", from *essere*. \"Has\" is *ha*, from *avere*."
+            },
+            {
+              "wrong": "Giulia ha una casa e cucino la pasta",
+              "why": "*cucino* (-o) means \"I cook\". Giulia is a \"she\", so **-a**: *cucina*."
+            }
+          ],
+          "explanation": "Only the second verb is an -are verb. *Ha* comes from *avere*, which is irregular and does not follow the -o, -i, -a pattern."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Siamo a Roma e mangiamo la pizza",
+          "answers": [
+            "we are in Rome and we eat the pizza",
+            "we are in Rome and we are eating the pizza",
+            "we are in Rome and eat the pizza",
+            "we are in Rome and are eating the pizza"
+          ],
+          "bank": [
+            "we",
+            "we",
+            "are",
+            "are",
+            "in",
+            "Rome",
+            "and",
+            "eat",
+            "eating",
+            "the",
+            "pizza",
+            "have"
+          ],
+          "explanation": "*Siamo* is *essere* (we are) and *mangiamo* is an -are verb (we eat). Both end in -amo/-iamo because both have *noi* as the subject, which is why *noi* can be left out."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the verb form to its meaning",
+          "pairs": [
+            {
+              "it": "siamo",
+              "en": "we are"
+            },
+            {
+              "it": "ha",
+              "en": "he/she has"
+            },
+            {
+              "it": "ascolti",
+              "en": "you listen to"
+            },
+            {
+              "it": "cantano",
+              "en": "they sing"
+            },
+            {
+              "it": "compriamo",
+              "en": "we buy"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Marco è uno studente e studia",
+          "answers": [
+            "Marco is a student and studies",
+            "Marco is a student and he studies",
+            "Marco is a student and is studying",
+            "Marco is a student and he is studying"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Marco has a student and studies",
+              "why": "*È* is \"is\", from *essere*. \"Has\" would be *ha*."
+            },
+            {
+              "wrong": "Marco is a student and I study",
+              "why": "*studia* ends in **-a**, which is he/she. \"I study\" is *studio*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The friends (male) listen to the songs",
+          "answers": [
+            "Gli amici ascoltano le canzoni"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I amici ascoltano le canzoni",
+              "why": "*Amici* starts with a vowel, so the masculine plural \"the\" is *gli*, not *i*."
+            },
+            {
+              "wrong": "Gli amici ascolta le canzoni",
+              "why": "The friends are several people, so the verb takes **-ano**: *ascoltano*."
+            },
+            {
+              "wrong": "Gli amici ascoltano i canzoni",
+              "why": "*canzone* is feminine, so its plural *canzoni* takes *le*, not *i*."
+            }
+          ],
+          "explanation": "Plural nouns need a plural verb: *amici* is \"they\", so *ascoltano* (-ano)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ studenti studiano a Roma. (The students study in Rome.)",
+          "options": [
+            "Gli",
+            "I",
+            "Le",
+            "Lo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "I": "*Studenti* starts with s+consonant (*st-*), so the masculine plural \"the\" is *gli*, not *i*.",
+            "Le": "*Le* is for feminine plurals. *Studenti* (-i) is masculine plural.",
+            "Lo": "*Lo* is singular. *Studenti* is plural, so *gli*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You (one person) have a friend (male) and you wait for Luca",
+          "answers": [
+            "hai un amico e aspetti Luca",
+            "tu hai un amico e aspetti Luca",
+            "hai un amico e tu aspetti Luca",
+            "tu hai un amico e tu aspetti Luca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "hai un'amico e aspetti Luca",
+              "why": "*un'* is only for feminine nouns before a vowel. *Amico* is masculine, so *un amico*."
+            },
+            {
+              "wrong": "sei un amico e aspetti Luca",
+              "why": "*Sei* is \"you are\". \"You have\" is *hai*."
+            },
+            {
+              "wrong": "hai un amico e aspetta Luca",
+              "why": "*aspetta* (-a) is he/she. \"You\" (*tu*) takes **-i**: *aspetti*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the translation",
+          "question": "They are students and they study.",
+          "options": [
+            "Sono studenti e studiano.",
+            "Sono studenti e studia.",
+            "Siamo studenti e studiamo.",
+            "Sono studenti e studiate."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Sono studenti e studia.": "*studia* (-a) is one person. \"They study\" needs **-ano**: *studiano*.",
+            "Siamo studenti e studiamo.": "*Siamo* and *studiamo* both mean \"we\". The sentence is about \"they\".",
+            "Sono studenti e studiate.": "*studiate* (-ate) is *voi* (you, several people). \"They\" takes **-ano**."
+          }
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "parlare",
+      "en": "to speak, to talk"
+    },
+    {
+      "it": "abitare",
+      "en": "to live (in a place)"
+    },
+    {
+      "it": "lavorare",
+      "en": "to work"
+    },
+    {
+      "it": "studiare",
+      "en": "to study"
+    },
+    {
+      "it": "comprare",
+      "en": "to buy"
+    },
+    {
+      "it": "ascoltare",
+      "en": "to listen (to)"
+    },
+    {
+      "it": "cantare",
+      "en": "to sing"
+    },
+    {
+      "it": "mangiare",
+      "en": "to eat"
+    },
+    {
+      "it": "cucinare",
+      "en": "to cook"
+    },
+    {
+      "it": "aspettare",
+      "en": "to wait (for)"
+    },
+    {
+      "it": "musica",
+      "en": "music",
+      "gender": "f"
+    },
+    {
+      "it": "pizza",
+      "en": "pizza",
+      "gender": "f",
+      "plural": "pizze"
+    },
+    {
+      "it": "pasta",
+      "en": "pasta",
+      "gender": "f"
+    },
+    {
+      "it": "canzone",
+      "en": "song",
+      "gender": "f",
+      "plural": "canzoni"
+    },
+    {
+      "it": "mela",
+      "en": "apple",
+      "gender": "f",
+      "plural": "mele"
+    },
+    {
+      "it": "guardare",
+      "en": "to watch, to look at"
+    },
+    {
+      "it": "ballare",
+      "en": "to dance"
+    },
+    {
+      "it": "imparare",
+      "en": "to learn"
+    },
+    {
+      "it": "arrivare",
+      "en": "to arrive"
+    },
+    {
+      "it": "tornare",
+      "en": "to return, to come back"
+    },
+    {
+      "it": "film",
+      "en": "film, movie",
+      "gender": "m"
+    },
+    {
+      "it": "cena",
+      "en": "dinner",
+      "gender": "f",
+      "plural": "cene"
+    }
+  ],
+  "glossary": {
+    "io": "I",
+    "tu": "you (one person, informal)",
+    "lui": "he",
+    "lei": "she",
+    "noi": "we",
+    "voi": "you (several people)",
+    "loro": "they",
+    "parlare": "to speak",
+    "parlo": "I speak",
+    "parli": "you speak",
+    "parla": "he/she speaks",
+    "parliamo": "we speak",
+    "parlate": "you (all) speak",
+    "parlano": "they speak",
+    "abitare": "to live",
+    "abito": "I live",
+    "abiti": "you live",
+    "abita": "he/she lives",
+    "abitiamo": "we live",
+    "abitate": "you (all) live",
+    "abitano": "they live",
+    "lavorare": "to work",
+    "lavoro": "I work",
+    "lavori": "you work",
+    "lavora": "he/she works",
+    "lavoriamo": "we work",
+    "lavorate": "you (all) work",
+    "lavorano": "they work",
+    "studiare": "to study",
+    "studio": "I study",
+    "studi": "you study",
+    "studia": "he/she studies",
+    "studiamo": "we study",
+    "studiate": "you (all) study",
+    "studiano": "they study",
+    "comprare": "to buy",
+    "compro": "I buy",
+    "compri": "you buy",
+    "compra": "he/she buys",
+    "compriamo": "we buy",
+    "comprate": "you (all) buy",
+    "comprano": "they buy",
+    "ascoltare": "to listen to",
+    "ascolto": "I listen to",
+    "ascolti": "you listen to",
+    "ascolta": "he/she listens to",
+    "ascoltiamo": "we listen to",
+    "ascoltate": "you (all) listen to",
+    "ascoltano": "they listen to",
+    "cantare": "to sing",
+    "canto": "I sing",
+    "canti": "you sing",
+    "canta": "he/she sings",
+    "cantiamo": "we sing",
+    "cantate": "you (all) sing",
+    "cantano": "they sing",
+    "mangiare": "to eat",
+    "mangio": "I eat",
+    "mangi": "you eat",
+    "mangia": "he/she eats",
+    "mangiamo": "we eat",
+    "mangiate": "you (all) eat",
+    "mangiano": "they eat",
+    "cucinare": "to cook",
+    "cucino": "I cook",
+    "cucini": "you cook",
+    "cucina": "he/she cooks",
+    "cucinate": "you (all) cook",
+    "cucinano": "they cook",
+    "aspettare": "to wait for",
+    "aspetta": "he/she waits for",
+    "musica": "music",
+    "pizza": "pizza",
+    "pasta": "pasta",
+    "canzone": "song",
+    "mela": "apple",
+    "mele": "apples",
+    "libro": "book",
+    "casa": "house",
+    "amico": "friend (m.)",
+    "studente": "student (m.)",
+    "il": "the (m. sing.)",
+    "la": "the (f. sing.)",
+    "le": "the (f. pl.)",
+    "i": "the (m. pl.)",
+    "lo": "the (m. sing., special start)",
+    "un": "a / an (m.)",
+    "una": "a / an (f.)",
+    "uno": "a / an (m., special start)",
+    "un'": "a / an (f., before a vowel)",
+    "e": "and",
+    "a": "in / at / to",
+    "roma": "Rome",
+    "sono": "I am",
+    "ho": "I have",
+    "marco": "Marco (name)",
+    "anna": "Anna (name)",
+    "luca": "Luca (name)",
+    "giulia": "Giulia (name)",
+    "guardare": "to watch",
+    "guardo": "I watch",
+    "guardi": "you watch",
+    "guarda": "he/she watches",
+    "guardiamo": "we watch",
+    "guardate": "you (all) watch",
+    "guardano": "they watch",
+    "ballare": "to dance",
+    "ballo": "I dance",
+    "balli": "you dance",
+    "balla": "he/she dances",
+    "balliamo": "we dance",
+    "ballate": "you (all) dance",
+    "ballano": "they dance",
+    "imparare": "to learn",
+    "imparo": "I learn",
+    "impari": "you learn",
+    "impara": "he/she learns",
+    "impariamo": "we learn",
+    "imparate": "you (all) learn",
+    "imparano": "they learn",
+    "arrivare": "to arrive",
+    "arrivo": "I arrive",
+    "arrivi": "you arrive",
+    "arriva": "he/she arrives",
+    "arriviamo": "we arrive",
+    "arrivate": "you (all) arrive",
+    "arrivano": "they arrive",
+    "tornare": "to return",
+    "torno": "I return",
+    "torni": "you return",
+    "torna": "he/she returns",
+    "torniamo": "we return",
+    "tornate": "you (all) return",
+    "tornano": "they return",
+    "aspetti": "you wait for",
+    "film": "film, movie",
+    "cena": "dinner",
+    "è": "he/she is",
+    "hai": "you have",
+    "ha": "he/she has",
+    "sei": "you are",
+    "abbiamo": "we have",
+    "siamo": "we are",
+    "studenti": "students (m.)",
+    "amici": "friends (m.)",
+    "gli": "the (m. pl., before vowel or s+consonant)",
+    "canzoni": "songs"
+  }
+}

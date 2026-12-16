@@ -1,0 +1,1511 @@
+{
+  "id": "u6",
+  "order": 6,
+  "title": "Prepositions: a, di, in, da, con, su, per",
+  "summary": "a, di, in, da, con, su, per, and the merged forms del, alla, nello, sui ...",
+  "concept": {
+    "id": "prepositions",
+    "title": "Prepositions and their merged forms",
+    "rule": "Prepositions are the small linking words: **a** (to/at a city or a person), **di** (of, possession, origin), **in** (in a country, inside), **da** (from, at someone's place, since), **con** (with), **su** (on), **per** (for). When **a, di, da, in, su** meet an article they fuse into one word: *di + il = **del***, *a + la = **alla***, *in + lo = **nello***, *su + i = **sui***. This is the same smoothing you met in unit 1: two small sounds in a row (*di il*) are awkward to say, so Italian welds them into one easy word. *con* and *per* do not fuse, and before a vowel the fused feminine/vowel form keeps the apostrophe: *a + l' = **all'***.",
+    "examples": [
+      {
+        "it": "Abito **a** Roma. Vivo **in** Italia.",
+        "en": "I live in Rome. I live in Italy. (a for a city, in for a country)"
+      },
+      {
+        "it": "Il libro **di** Marco. Il libro **del** ragazzo.",
+        "en": "Marco's book. The boy's book. (di = of; di + il = del)"
+      },
+      {
+        "it": "Il libro è **sul** tavolo.",
+        "en": "The book is on the table. (su + il = sul)"
+      },
+      {
+        "it": "Parto **da** Milano. Dormo **dall'**amica.",
+        "en": "I leave from Milan. I sleep at the (female) friend's place. (da + l' = dall')"
+      },
+      {
+        "it": "Parlo **con** l'amico. Studio **per** l'esame.",
+        "en": "I talk with the friend. I study for the exam. (con and per never merge)"
+      }
+    ],
+    "compare": "English says *of the*, *to the*, *in the* as two words, and picks *in*, *at* or *to* by feel. Italian often uses one little word for all of them: *a* covers \"in Rome\" and \"to Rome\". English also does some merging (*don't*, *I'm*); Italian merging is just compulsory: you never say *di il* or *a la*.",
+    "table": {
+      "headers": [
+        "+ the",
+        "il",
+        "lo",
+        "la",
+        "l'",
+        "i",
+        "gli",
+        "le"
+      ],
+      "rows": [
+        [
+          "**a**",
+          "**al**",
+          "**allo**",
+          "**alla**",
+          "**all'**",
+          "**ai**",
+          "**agli**",
+          "**alle**"
+        ],
+        [
+          "**di**",
+          "**del**",
+          "**dello**",
+          "**della**",
+          "**dell'**",
+          "**dei**",
+          "**degli**",
+          "**delle**"
+        ],
+        [
+          "**da**",
+          "**dal**",
+          "**dallo**",
+          "**dalla**",
+          "**dall'**",
+          "**dai**",
+          "**dagli**",
+          "**dalle**"
+        ],
+        [
+          "**in**",
+          "**nel**",
+          "**nello**",
+          "**nella**",
+          "**nell'**",
+          "**nei**",
+          "**negli**",
+          "**nelle**"
+        ],
+        [
+          "**su**",
+          "**sul**",
+          "**sullo**",
+          "**sulla**",
+          "**sull'**",
+          "**sui**",
+          "**sugli**",
+          "**sulle**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u6l1",
+      "title": "Simple prepositions",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the preposition",
+          "question": "Abito ___ Roma. (I live in Rome.)",
+          "options": [
+            "a",
+            "in",
+            "di",
+            "da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "in": "*in* is used with countries and regions (*in Italia*). A city takes *a*.",
+            "di": "*di* means \"of\" or \"from (origin)\". It does not say where you live.",
+            "da": "*da* means \"from\" or \"at someone's place\". It does not fit a city you live in."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the preposition",
+          "question": "Vivo ___ Italia. (I live in Italy.)",
+          "options": [
+            "in",
+            "a",
+            "con",
+            "da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "a": "*a* is for cities (*a Roma*). A country takes *in*.",
+            "con": "*con* means \"with\", not \"in\".",
+            "da": "*da* means \"from\" or \"at someone's place\". For living in a country, use *in*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the preposition",
+          "question": "Il libro ___ Marco. (Marco's book.)",
+          "options": [
+            "di",
+            "a",
+            "con",
+            "su"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "a": "*a* means \"to\" or \"at\". It does not show who owns something.",
+            "con": "*il libro con Marco* would mean \"the book with Marco\". Possession uses *di*.",
+            "su": "*su* means \"on\". Italian shows the owner with *di*, never *su*."
+          },
+          "explanation": "Italian puts the owner after the thing with *di*: *il libro di Marco* is literally \"the book of Marco\".",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the preposition",
+          "question": "Parlo ___ l'amico. (I talk with the friend.)",
+          "options": [
+            "con",
+            "per",
+            "su",
+            "di"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "per": "*per* means \"for\". It would say you talk on behalf of the friend, not with him.",
+            "su": "*su* means \"on\", not \"with\".",
+            "di": "*di* here would mean \"about\" (and would fuse into *dell'amico*), not \"with\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I live in Rome",
+          "answers": [
+            "Abito a Roma",
+            "Vivo a Roma"
+          ],
+          "bank": [
+            "Abito",
+            "a",
+            "Roma",
+            "Vivo",
+            "in",
+            "di"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Abito in Roma",
+              "why": "*in* is for countries and regions. For a city, Italian uses *a*: *a Roma*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am from Milan",
+          "answers": [
+            "Sono di Milano",
+            "Io sono di Milano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono da Milano",
+              "why": "For where you are from (your origin), Italian uses *di*: *sono di Milano*. *da* is for a starting point, like *parto da Milano*."
+            },
+            {
+              "wrong": "Sono a Milano",
+              "why": "*sono a Milano* means \"I am in Milan\" (where you are now), not where you come from."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Studio per l'esame",
+          "answers": [
+            "I study for the exam",
+            "I am studying for the exam"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "a Roma",
+              "en": "in Rome"
+            },
+            {
+              "it": "in Italia",
+              "en": "in Italy"
+            },
+            {
+              "it": "con l'amico",
+              "en": "with the friend"
+            },
+            {
+              "it": "per l'esame",
+              "en": "for the exam"
+            },
+            {
+              "it": "da Milano",
+              "en": "from Milan"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the preposition",
+          "question": "Dormo ___ un amico. (I sleep at a friend's place.)",
+          "options": [
+            "da",
+            "a",
+            "con",
+            "in"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "a": "*a* goes with a city or a place. For a person's home, Italian uses *da*.",
+            "con": "*dormo con un amico* means \"I sleep with a friend\", which is a different meaning.",
+            "in": "*in* is for countries and for being inside something, not for a person's home."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I live in Italy",
+          "answers": [
+            "Vivo in Italia",
+            "Abito in Italia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vivo a Italia",
+              "why": "*a* is for cities. A country takes *in*: *in Italia*."
+            },
+            {
+              "wrong": "Abito a Italia",
+              "why": "*a* is for cities. A country takes *in*: *in Italia*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the preposition",
+          "question": "Compro un libro ___ l'amico. (I buy a book for the friend.)",
+          "options": [
+            "per",
+            "con",
+            "da",
+            "su"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "con": "*con l'amico* means \"with the friend\". \"For\" is *per*.",
+            "da": "*da* means \"from\": *dall'amico* would be \"from the friend\".",
+            "su": "*su* means \"on\", not \"for\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Mangio con un amico",
+          "answers": [
+            "I eat with a friend"
+          ],
+          "bank": [
+            "I",
+            "eat",
+            "with",
+            "a",
+            "friend",
+            "for",
+            "the"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6l2",
+      "title": "di and a with the article",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il libro ___ ragazzo. (The boy's book.)",
+          "options": [
+            "del",
+            "di il",
+            "dal",
+            "nel"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "di il": "*di* and *il* never stand apart. They fuse into one word, *del*, because *di il* is awkward to say.",
+            "dal": "*dal* is *da + il* (\"from the\"). The book belongs to the boy, so it needs *di + il*.",
+            "nel": "*nel* is *in + il* (\"in the\"). Possession needs *di*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La casa ___ amica. (The friend's house, female friend.)",
+          "options": [
+            "dell'",
+            "della",
+            "di la",
+            "dello"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "della": "*di + la* is *della*, but *la* first shortens to *l'* before a vowel. So *amica* takes *dell'*.",
+            "di la": "*di* and *la* always fuse. The form would be *della*, and before a vowel *dell'*.",
+            "dello": "*dello* is masculine. *amica* is feminine."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Scrivo ___ amica. (I write to the friend, female.)",
+          "options": [
+            "all'",
+            "alla",
+            "a l'",
+            "dall'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "alla": "*a + la* is *alla*, but before a vowel *la* shortens to *l'*, so it becomes *all'*.",
+            "a l'": "*a* fuses with the article: *a + l'* is written *all'amica*.",
+            "dall'": "*dall'* is *da + l'* (\"from the\"). \"To the\" needs *a*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Scrivo ___ ragazzi. (I write to the boys.)",
+          "options": [
+            "ai",
+            "agli",
+            "alle",
+            "a i"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "agli": "*agli* is *a + gli*. *ragazzi* takes plain *i* (*i ragazzi*), so it is *a + i = ai*.",
+            "alle": "*alle* is feminine plural. *ragazzi* is masculine.",
+            "a i": "*a* and *i* fuse into one word: *ai*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il libro ___ studente. (The student's book.)",
+          "options": [
+            "dello",
+            "del",
+            "della",
+            "dell'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "del": "*studente* starts with st, a special start, so the article is *lo*. *di + lo* is *dello*.",
+            "della": "*della* is feminine. *studente* here is a male student, so the article is masculine.",
+            "dell'": "*dell'* is for words that start with a vowel. *studente* starts with st."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I write to the friend (male)",
+          "answers": [
+            "Scrivo all'amico"
+          ],
+          "bank": [
+            "Scrivo",
+            "all'",
+            "amico",
+            "al",
+            "alla",
+            "dell'"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Scrivo alla amico",
+              "why": "*amico* is masculine, so *alla* (feminine) is wrong. Also, before a vowel the article shortens: *all'amico*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the boy's house",
+          "answers": [
+            "la casa del ragazzo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "la casa di il ragazzo",
+              "why": "*di* and *il* fuse into *del*. Italian never writes *di il*."
+            },
+            {
+              "wrong": "la casa dello ragazzo",
+              "why": "*ragazzo* starts with a plain r, so its article is *il* and the merged form is *del*. *dello* is only for special starts (s+consonant, z, gn, ps)."
+            },
+            {
+              "wrong": "la casa della ragazzo",
+              "why": "*della* is feminine. *ragazzo* is masculine, so *di + il = del*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "the books of the students",
+          "answers": [
+            "i libri degli studenti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "i libri dei studenti",
+              "why": "The singular is *lo studente*, so the plural article is *gli*, and *di + gli = degli*. *dei* is for plain *i* words like *i libri*."
+            },
+            {
+              "wrong": "i libri di gli studenti",
+              "why": "*di* and *gli* fuse into *degli*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "del libro",
+              "en": "of the book"
+            },
+            {
+              "it": "della banca",
+              "en": "of the bank"
+            },
+            {
+              "it": "al ragazzo",
+              "en": "to the boy"
+            },
+            {
+              "it": "alla scuola",
+              "en": "at the school"
+            },
+            {
+              "it": "agli amici",
+              "en": "to the friends"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Scrivo alla ragazza",
+          "answers": [
+            "I write to the girl",
+            "I am writing to the girl"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "I libri ___ ragazze. (The girls' books.)",
+          "options": [
+            "delle",
+            "dei",
+            "degli",
+            "della"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "dei": "*dei* is *di + i* and is masculine. *ragazze* is feminine plural, so it is *di + le = delle*.",
+            "degli": "*degli* is masculine plural. *ragazze* is feminine.",
+            "della": "*della* is singular. *ragazze* is plural, so the form is *delle*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "La casa dell'amico è a Roma",
+          "answers": [
+            "The house of the friend is in Rome"
+          ],
+          "bank": [
+            "the",
+            "the",
+            "house",
+            "of",
+            "friend",
+            "is",
+            "in",
+            "Rome",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6l3",
+      "title": "da, in and su with the article",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il libro è ___ tavolo. (The book is on the table.)",
+          "options": [
+            "sul",
+            "nel",
+            "dal",
+            "del"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "nel": "*nel* is *in + il* and would put the book inside the table. \"On\" is *su + il = sul*.",
+            "dal": "*dal* is *da + il* (\"from the\"), not \"on the\".",
+            "del": "*del* is *di + il* (\"of the\"), not \"on the\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La ragazza è ___ parco. (The girl is in the park.)",
+          "options": [
+            "nel",
+            "sul",
+            "dal",
+            "del"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sul": "*sul* is *su + il* (\"on the\"). She is inside the park, so *in + il = nel*.",
+            "dal": "*dal* is *da + il* (\"from the\"), not \"in the\".",
+            "del": "*del* is *di + il* (\"of the\"), not \"in the\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Parto ___ stazione. (I leave from the station.)",
+          "options": [
+            "dalla",
+            "nella",
+            "sulla",
+            "della"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "nella": "*nella* is *in + la* (\"in the\"). A starting point needs *da*.",
+            "sulla": "*sulla* is *su + la* (\"on the\"), not \"from the\".",
+            "della": "*della* is *di + la* (\"of the\"). \"From\" as a starting point is *da + la = dalla*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Dormo ___ amici. (I sleep at my friends' place.)",
+          "options": [
+            "dagli",
+            "dai",
+            "negli",
+            "agli"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "dai": "*amici* starts with a vowel, so the plural article is *gli*, and *da + gli = dagli*. *dai* is for plain *i* words.",
+            "negli": "*negli* is *in + gli* (\"in the\"). For someone's home, use *da*.",
+            "agli": "*agli* is *a + gli* (\"to the\"). For being at people's place, Italian uses *da*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "I libri sono ___ tavoli. (The books are on the tables.)",
+          "options": [
+            "sui",
+            "sugli",
+            "nei",
+            "dai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sugli": "*tavoli* takes plain *i* (*i tavoli*), so it is *su + i = sui*. *sugli* is for vowels and special starts.",
+            "nei": "*nei* is *in + i* (\"in the\"), which would put the books inside the tables.",
+            "dai": "*dai* is *da + i* (\"from the\"), not \"on the\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The book is on the table",
+          "answers": [
+            "Il libro è sul tavolo"
+          ],
+          "bank": [
+            "Il",
+            "libro",
+            "è",
+            "sul",
+            "tavolo",
+            "nel",
+            "dal"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il libro è su il tavolo",
+              "why": "*su* and *il* fuse into *sul*. Italian never leaves them apart."
+            },
+            {
+              "wrong": "Il libro è nel tavolo",
+              "why": "*nel* means \"in the\", so the book would be inside the table. \"On\" is *su*: *sul tavolo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I read in the garden",
+          "answers": [
+            "Leggo nel giardino",
+            "Leggo in giardino"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Leggo in il giardino",
+              "why": "*in* and *il* fuse into *nel*: *nel giardino*."
+            },
+            {
+              "wrong": "Leggo nello giardino",
+              "why": "*giardino* starts with a plain g, so its article is *il* and the fused form is *nel*. *nello* is only for special starts."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I leave from the station",
+          "answers": [
+            "Parto dalla stazione"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Parto da la stazione",
+              "why": "*da* and *la* fuse into *dalla*."
+            },
+            {
+              "wrong": "Parto della stazione",
+              "why": "*della* is *di + la* (\"of the\"). A starting point takes *da*: *dalla stazione*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I sleep at the friend's place (female friend)",
+          "answers": [
+            "Dormo dall'amica"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dormo all'amica",
+              "why": "*all'amica* means \"to the friend\". For someone's home, Italian uses *da*: *dall'amica*."
+            },
+            {
+              "wrong": "Dormo dalla amica",
+              "why": "*amica* starts with a vowel, so *la* shortens to *l'*: *da + l' = dall'amica*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "sul tavolo",
+              "en": "on the table"
+            },
+            {
+              "it": "nella scuola",
+              "en": "in the school"
+            },
+            {
+              "it": "dal mercato",
+              "en": "from the market"
+            },
+            {
+              "it": "negli uffici",
+              "en": "in the offices"
+            },
+            {
+              "it": "sugli zaini",
+              "en": "on the backpacks"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Compro un libro per l'amico",
+          "answers": [
+            "I buy a book for the friend"
+          ],
+          "bank": [
+            "I",
+            "buy",
+            "a",
+            "book",
+            "for",
+            "the",
+            "friend",
+            "with"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il libro ___ ragazza è sul tavolo. (The girl's book is on the table.)",
+          "options": [
+            "della",
+            "dalla",
+            "nella",
+            "sulla"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "dalla": "*dalla* is *da + la* (\"from the\"). A book that belongs to the girl needs *di + la = della*.",
+            "nella": "*nella* is *in + la* (\"in the\"), not possession.",
+            "sulla": "*sulla* is *su + la* (\"on the\"), not possession."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u6l4",
+      "title": "Places in everyday life",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangio ___ ristorante. (I eat at the restaurant.)",
+          "options": [
+            "al",
+            "dal",
+            "del",
+            "sul"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "dal": "*dal* is *da + il* (\"from the\" or \"at someone's place\"). A restaurant is a place, not a person, so it takes *a*.",
+            "del": "*del* is *di + il* (\"of the\"). It does not say where you eat.",
+            "sul": "*sul* is *su + il* (\"on the\"), not \"at the\"."
+          },
+          "showHint": true,
+          "explanation": "For a place you go to or are at (a restaurant, the cinema, the pharmacy), Italian uses *a*: *a + il = al*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Studio ___ biblioteca. (I study in the library.)",
+          "options": [
+            "in",
+            "di",
+            "con",
+            "da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "di": "*di* means \"of\", so it would not say where you study.",
+            "con": "*con* means \"with\", not \"in\".",
+            "da": "*da* is for someone's place (*da un amico*) or a starting point, not a building like a library."
+          },
+          "showHint": true,
+          "explanation": "Some everyday places drop the article after *in*: *in biblioteca*, *in ufficio*, *in farmacia*. *nella biblioteca* is also fine, but the short form is the natural one."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Compro un libro ___ amica. (I buy a book from the friend, female.)",
+          "options": [
+            "dall'",
+            "all'",
+            "dell'",
+            "nell'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "all'": "*all'* is *a + l'* (\"to the\"). The book comes from her, so you need *da* (\"from\").",
+            "dell'": "*dell'* is *di + l'* (\"of the\"). \"From a person\" is *da*.",
+            "nell'": "*nell'* is *in + l'* (\"in the\"), which makes no sense with a person."
+          },
+          "showHint": true,
+          "explanation": "*da* also means \"from a person\": *dall'amica*. Before a vowel, *la* shortens to *l'*, so *da + l'* is *dall'*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La farmacia è ___ stazione. (The pharmacy is at the station.)",
+          "options": [
+            "alla",
+            "della",
+            "dalla",
+            "sulla"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "della": "*della* is *di + la* (\"of the\"): it would mean \"the station's pharmacy\" and would not say where it is.",
+            "dalla": "*dalla* is *da + la* (\"from the\"). It does not say where the pharmacy is.",
+            "sulla": "*sulla* is *su + la* (\"on the\"). The pharmacy is at the station, not on it."
+          },
+          "showHint": true,
+          "explanation": "*stazione* is feminine, so the article is *la* and *a + la = alla*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Compro un libro ___ mercato. (I buy a book at the market.)",
+          "options": [
+            "al",
+            "del",
+            "dal",
+            "sul"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "del": "*del* is *di + il* (\"of the\"), which does not say where you buy it.",
+            "dal": "*dal* is *da + il* (\"from the\"). The clue says \"at the\", the place where you buy, so use *a*.",
+            "sul": "*sul* is *su + il* (\"on the\"), not \"at the\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I eat at the restaurant",
+          "answers": [
+            "Mangio al ristorante"
+          ],
+          "bank": [
+            "Mangio",
+            "al",
+            "ristorante",
+            "nel",
+            "dal",
+            "del"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangio a il ristorante",
+              "why": "*a* and *il* fuse into *al*. Italian never leaves them apart."
+            },
+            {
+              "wrong": "Mangio dal ristorante",
+              "why": "*dal* is *da + il* (\"from the\"). For a place, use *a*: *al ristorante*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I study in the library",
+          "answers": [
+            "Studio in biblioteca",
+            "Studio nella biblioteca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Studio a biblioteca",
+              "why": "*a* is for cities and for places you go to, but with *biblioteca* the usual short form is *in biblioteca* (inside a building)."
+            },
+            {
+              "wrong": "Studio in la biblioteca",
+              "why": "*in* and *la* fuse into *nella*: *nella biblioteca*. Or drop the article: *in biblioteca*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am at the doctor's",
+          "answers": [
+            "Sono dal medico",
+            "Io sono dal medico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono al medico",
+              "why": "*al medico* means \"to the doctor\". To be at a person's place, Italian uses *da*: *dal medico*."
+            },
+            {
+              "wrong": "Sono da il medico",
+              "why": "*da* and *il* fuse into *dal*: *dal medico*."
+            }
+          ],
+          "explanation": "A doctor is a person, so \"at the doctor's\" works like \"at a friend's place\": *da + il = dal*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I work in the office",
+          "answers": [
+            "Lavoro in ufficio",
+            "Lavoro nell'ufficio"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Lavoro nel ufficio",
+              "why": "*ufficio* starts with a vowel, so the article is *l'* and *in + l'* is *nell'ufficio*."
+            },
+            {
+              "wrong": "Lavoro a ufficio",
+              "why": "Being inside a place is *in*: *in ufficio*. *a* would be for a city."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il medico è alla farmacia",
+          "answers": [
+            "The doctor is at the pharmacy",
+            "The doctor is in the pharmacy"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Leggo un libro al parco",
+          "answers": [
+            "I read a book at the park",
+            "I read a book in the park"
+          ],
+          "bank": [
+            "I",
+            "read",
+            "a",
+            "book",
+            "at",
+            "the",
+            "park",
+            "in",
+            "with"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "al cinema",
+              "en": "at the cinema"
+            },
+            {
+              "it": "in biblioteca",
+              "en": "in the library"
+            },
+            {
+              "it": "dal medico",
+              "en": "at the doctor's"
+            },
+            {
+              "it": "alla farmacia",
+              "en": "at the pharmacy"
+            },
+            {
+              "it": "al ristorante",
+              "en": "at the restaurant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6l5",
+      "title": "Prepositions in full sentences",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La casa ___ ragazzo è grande. (The boy's house is big.)",
+          "options": [
+            "del",
+            "nel",
+            "dal",
+            "sul"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "nel": "*nel* is *in + il* (\"in the\"). Possession needs *di*: *di + il = del*.",
+            "dal": "*dal* is *da + il* (\"from the\"), not possession.",
+            "sul": "*sul* is *su + il* (\"on the\"), not possession."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La sorella ___ Marco è italiana. (Marco's sister is Italian.)",
+          "options": [
+            "di",
+            "del",
+            "a",
+            "da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "del": "Names do not take an article in Italian, so there is no *il* to fuse with. It stays plain *di*.",
+            "a": "*a* means \"to\" or \"at\". It does not show who a sister belongs to.",
+            "da": "*da* means \"from\" or \"at someone's place\", not possession."
+          },
+          "showHint": true,
+          "explanation": "You met the article rule in unit 1: names like *Marco* have no article, so *di* stays *di*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il treno parte ___ stazione. (The train leaves from the station.)",
+          "options": [
+            "dalla",
+            "alla",
+            "nella",
+            "della"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "alla": "*alla* is *a + la* (\"to the\"), which would mean it leaves *to* the station. A starting point is *da*.",
+            "nella": "*nella* is *in + la* (\"in the\"), not a starting point.",
+            "della": "*della* is *di + la* (\"of the\"). \"From\" as a starting point is *da + la = dalla*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Scrivo una lettera ___ amici. (I write a letter to the friends, male.)",
+          "options": [
+            "agli",
+            "ai",
+            "alle",
+            "dagli"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ai": "*ai* is *a + i*. *amici* starts with a vowel, so its plural article is *gli*: *a + gli = agli*.",
+            "alle": "*alle* is feminine plural. *amici* is masculine.",
+            "dagli": "*dagli* is *da + gli* (\"from the\"). \"To\" the friends is *a*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The girl's cat is white",
+          "answers": [
+            "Il gatto della ragazza è bianco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il gatto della ragazza è bianca",
+              "why": "*bianco* describes *il gatto*, which is masculine, so the adjective stays masculine even though *ragazza* is feminine."
+            },
+            {
+              "wrong": "Il gatto di la ragazza è bianco",
+              "why": "*di* and *la* fuse into *della*."
+            },
+            {
+              "wrong": "La gatto della ragazza è bianco",
+              "why": "*gatto* is masculine, so its article is *il*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I write a letter to the friend (female)",
+          "answers": [
+            "Scrivo una lettera all'amica"
+          ],
+          "bank": [
+            "Scrivo",
+            "una",
+            "lettera",
+            "all'",
+            "amica",
+            "alla",
+            "un",
+            "dell'"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Scrivo una lettera alla amica",
+              "why": "Before a vowel *la* shortens to *l'*, so *a + l'* is *all'amica*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The student's dog is in the garden",
+          "answers": [
+            "Il cane dello studente è nel giardino",
+            "Il cane dello studente è in giardino"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il cane del studente è nel giardino",
+              "why": "*studente* starts with st, so its article is *lo* and *di + lo* is *dello*."
+            },
+            {
+              "wrong": "Il cane dello studente è sul giardino",
+              "why": "*sul* means \"on the\". Being inside the garden is *in + il = nel*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The books are on the red table",
+          "answers": [
+            "I libri sono sul tavolo rosso"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I libri sono sul tavolo rossi",
+              "why": "*rosso* describes *tavolo*, which is singular, so it stays *rosso*, not plural."
+            },
+            {
+              "wrong": "I libri sono nel tavolo rosso",
+              "why": "*nel* means \"in the\", which would put the books inside the table. \"On\" is *su + il = sul*."
+            },
+            {
+              "wrong": "I libri sono sul rosso tavolo",
+              "why": "Colours come after the noun in Italian: *tavolo rosso*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il treno dell'amico parte dalla stazione",
+          "answers": [
+            "The friend's train leaves from the station",
+            "The train of the friend leaves from the station",
+            "The friend's train is leaving from the station",
+            "The friend's train departs from the station"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Marco è a Roma con la sorella",
+          "answers": [
+            "Marco is in Rome with the sister"
+          ],
+          "bank": [
+            "Marco",
+            "is",
+            "in",
+            "Rome",
+            "with",
+            "the",
+            "sister",
+            "from"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il cane del ragazzo",
+              "en": "the boy's dog"
+            },
+            {
+              "it": "lo zaino dello studente",
+              "en": "the student's backpack"
+            },
+            {
+              "it": "la lettera all'amica",
+              "en": "the letter to the friend"
+            },
+            {
+              "it": "la sorella di Marco",
+              "en": "Marco's sister"
+            },
+            {
+              "it": "il treno dalla stazione",
+              "en": "the train from the station"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "a",
+      "en": "to, at, in (a city)"
+    },
+    {
+      "it": "di",
+      "en": "of, 's (possession), from (origin)"
+    },
+    {
+      "it": "in",
+      "en": "in (a country), inside"
+    },
+    {
+      "it": "da",
+      "en": "from, at someone's place"
+    },
+    {
+      "it": "con",
+      "en": "with"
+    },
+    {
+      "it": "su",
+      "en": "on"
+    },
+    {
+      "it": "per",
+      "en": "for"
+    },
+    {
+      "it": "tavolo",
+      "en": "table",
+      "gender": "m",
+      "plural": "tavoli"
+    },
+    {
+      "it": "banca",
+      "en": "bank",
+      "gender": "f",
+      "plural": "banche"
+    },
+    {
+      "it": "ufficio",
+      "en": "office",
+      "gender": "m",
+      "plural": "uffici"
+    },
+    {
+      "it": "parco",
+      "en": "park",
+      "gender": "m",
+      "plural": "parchi"
+    },
+    {
+      "it": "giardino",
+      "en": "garden",
+      "gender": "m",
+      "plural": "giardini"
+    },
+    {
+      "it": "mercato",
+      "en": "market",
+      "gender": "m",
+      "plural": "mercati"
+    },
+    {
+      "it": "stazione",
+      "en": "station",
+      "gender": "f",
+      "plural": "stazioni"
+    },
+    {
+      "it": "esame",
+      "en": "exam",
+      "gender": "m",
+      "plural": "esami"
+    },
+    {
+      "it": "città",
+      "en": "city, town",
+      "gender": "f",
+      "plural": "città"
+    },
+    {
+      "it": "Italia",
+      "en": "Italy",
+      "gender": "f"
+    },
+    {
+      "it": "biblioteca",
+      "en": "library",
+      "gender": "f",
+      "plural": "biblioteche"
+    },
+    {
+      "it": "ristorante",
+      "en": "restaurant",
+      "gender": "m",
+      "plural": "ristoranti"
+    },
+    {
+      "it": "farmacia",
+      "en": "pharmacy",
+      "gender": "f",
+      "plural": "farmacie"
+    },
+    {
+      "it": "cinema",
+      "en": "cinema",
+      "gender": "m",
+      "plural": "cinema"
+    }
+  ],
+  "glossary": {
+    "a": "to / at / in (a city)",
+    "di": "of / from (origin)",
+    "in": "in / inside",
+    "da": "from / at someone's place",
+    "con": "with",
+    "su": "on",
+    "per": "for",
+    "al": "to the / at the (a + il)",
+    "allo": "to the (a + lo)",
+    "alla": "to the / at the (a + la)",
+    "all'": "to the (a + l')",
+    "ai": "to the (a + i)",
+    "agli": "to the (a + gli)",
+    "alle": "to the (a + le)",
+    "del": "of the (di + il)",
+    "dello": "of the (di + lo)",
+    "della": "of the (di + la)",
+    "dell'": "of the (di + l')",
+    "dei": "of the (di + i)",
+    "degli": "of the (di + gli)",
+    "delle": "of the (di + le)",
+    "dal": "from the (da + il)",
+    "dallo": "from the (da + lo)",
+    "dalla": "from the (da + la)",
+    "dall'": "from the / at the place of (da + l')",
+    "dai": "from the (da + i)",
+    "dagli": "from the / at the place of (da + gli)",
+    "dalle": "from the (da + le)",
+    "nel": "in the (in + il)",
+    "nello": "in the (in + lo)",
+    "nella": "in the (in + la)",
+    "nell'": "in the (in + l')",
+    "nei": "in the (in + i)",
+    "negli": "in the (in + gli)",
+    "nelle": "in the (in + le)",
+    "sul": "on the (su + il)",
+    "sullo": "on the (su + lo)",
+    "sulla": "on the (su + la)",
+    "sull'": "on the (su + l')",
+    "sui": "on the (su + i)",
+    "sugli": "on the (su + gli)",
+    "sulle": "on the (su + le)",
+    "il": "the (m. sing.)",
+    "lo": "the (m. sing., special start)",
+    "la": "the (f. sing.)",
+    "l'": "the (before a vowel)",
+    "i": "the (m. pl.)",
+    "gli": "the (m. pl., special start/vowel)",
+    "le": "the (f. pl.)",
+    "un": "a / an (m.)",
+    "uno": "a / an (m., special start)",
+    "una": "a / an (f.)",
+    "un'": "a / an (f., before a vowel)",
+    "abito": "I live",
+    "vivo": "I live",
+    "sono": "I am / are",
+    "è": "is",
+    "parlo": "I talk",
+    "studio": "I study",
+    "parto": "I leave",
+    "dormo": "I sleep",
+    "mangio": "I eat",
+    "compro": "I buy",
+    "leggo": "I read",
+    "scrivo": "I write",
+    "libro": "book",
+    "libri": "books",
+    "tavolo": "table",
+    "tavoli": "tables",
+    "banca": "bank",
+    "ufficio": "office",
+    "uffici": "offices",
+    "parco": "park",
+    "giardino": "garden",
+    "mercato": "market",
+    "stazione": "station",
+    "esame": "exam",
+    "città": "city",
+    "italia": "Italy",
+    "roma": "Rome",
+    "milano": "Milan",
+    "marco": "Marco (a name)",
+    "casa": "house",
+    "scuola": "school",
+    "zaini": "backpacks",
+    "amico": "friend (m.)",
+    "amici": "friends (m.)",
+    "amica": "friend (f.)",
+    "ragazzo": "boy",
+    "ragazzi": "boys",
+    "ragazza": "girl",
+    "ragazze": "girls",
+    "studente": "student (m.)",
+    "studenti": "students (m.)",
+    "biblioteca": "library",
+    "ristorante": "restaurant",
+    "farmacia": "pharmacy",
+    "cinema": "cinema",
+    "medico": "doctor (m.)",
+    "lavoro": "I work",
+    "parte": "leaves / departs",
+    "gatto": "cat",
+    "cane": "dog",
+    "sorella": "sister",
+    "lettera": "letter",
+    "treno": "train",
+    "bianco": "white",
+    "rosso": "red",
+    "grande": "big",
+    "italiana": "Italian (f.)",
+    "zaino": "backpack"
+  }
+}

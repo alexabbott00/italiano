@@ -1,0 +1,1497 @@
+{
+  "id": "u2",
+  "order": 2,
+  "title": "Essere and avere: to be and to have",
+  "summary": "io, tu, lui/lei, noi, voi, loro; sono, sei, è...; ho, hai, ha...; avere fame/sete/caldo/freddo/anni",
+  "concept": {
+    "id": "essere-avere",
+    "title": "Essere and avere: to be and to have",
+    "rule": "Italian verbs change their ending for each person, so the verb itself says who is acting: *sono* can only be \"I am\" (or \"they are\"), and *hai* can only be \"you have\". That is why Italian usually **drops** *io, tu, lui, lei, noi, voi, loro* and keeps them only for contrast or emphasis (*Io sono un medico, lei è una cameriera*). *Essere* and *avere* are irregular, so learn their forms as they are. Also, Italian **has** hunger, thirst, heat, cold and age where English **is**: *ho fame*, *hai sete*, *ha venti anni*.",
+    "examples": [
+      {
+        "it": "**Sono** un medico.",
+        "en": "I am a doctor. (*io* is dropped; *sono* shows it is I)"
+      },
+      {
+        "it": "**Hai** una sorella.",
+        "en": "You have a sister. (*hai* can only be *tu*)"
+      },
+      {
+        "it": "**Io** sono un medico, **lei** è una cameriera.",
+        "en": "I am a doctor, she is a waitress. (pronouns used for contrast)"
+      },
+      {
+        "it": "**Ho fame**, **abbiamo sete**.",
+        "en": "I am hungry, we are thirsty. (literally: I have hunger, we have thirst)"
+      },
+      {
+        "it": "**Ha venti anni**.",
+        "en": "She is twenty years old. (literally: she has twenty years)"
+      }
+    ],
+    "compare": "English *I am hungry / cold / twenty* uses \"to be\". Italian uses \"to have\": *ho fame* (I have hunger), *ho freddo* (I have cold), *ho venti anni* (I have twenty years). English also needs the pronoun every time (*am* alone is unclear); Italian does not, because each verb ending is already specific.",
+    "table": {
+      "headers": [
+        "",
+        "essere (to be)",
+        "avere (to have)"
+      ],
+      "rows": [
+        [
+          "io (I)",
+          "**sono**",
+          "**ho**"
+        ],
+        [
+          "tu (you)",
+          "**sei**",
+          "**hai**"
+        ],
+        [
+          "lui / lei (he / she)",
+          "**è**",
+          "**ha**"
+        ],
+        [
+          "noi (we)",
+          "**siamo**",
+          "**abbiamo**"
+        ],
+        [
+          "voi (you all)",
+          "**siete**",
+          "**avete**"
+        ],
+        [
+          "loro (they)",
+          "**sono**",
+          "**hanno**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u2l1",
+      "title": "Essere: to be",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Tu ___ uno studente. (You are a student.)",
+          "options": [
+            "sei",
+            "sono",
+            "è",
+            "siete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sono": "*sono* goes with *io* (I am) or *loro* (they are). For one person you are talking to, the form is *sei*.",
+            "è": "*è* means he is / she is / it is. *Tu* (you) takes *sei*.",
+            "siete": "*siete* is for talking to several people (you all). *Tu* is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Lei ___ una studentessa. (She is a student.)",
+          "options": [
+            "è",
+            "sei",
+            "sono",
+            "siamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sei": "*sei* is the *tu* form (you are). *Lei* means she, so the verb is *è*.",
+            "sono": "*sono* means I am or they are. One woman (she) takes *è*.",
+            "siamo": "*siamo* means we are. *Lei* is one person."
+          },
+          "explanation": "*Lui* (he) and *lei* (she) share the same verb form: *è*. Only the pronoun or the noun (*studentessa*) shows who it is."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Noi ___ amici. (We are friends.)",
+          "options": [
+            "siamo",
+            "sono",
+            "siete",
+            "sei"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sono": "*sono* is for *io* (I am) or *loro* (they are). *Noi* (we) has its own form, *siamo*.",
+            "siete": "*siete* is for *voi* (you all). *Noi* means we.",
+            "sei": "*sei* is for *tu* (you, one person). *Noi* means we."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am a doctor",
+          "answers": [
+            "io sono un medico",
+            "sono un medico",
+            "io sono medico",
+            "sono medico"
+          ],
+          "bank": [
+            "io",
+            "sono",
+            "un",
+            "medico",
+            "sei",
+            "una"
+          ],
+          "mistakes": [
+            {
+              "wrong": "io sei un medico",
+              "why": "*sei* goes with *tu* (you). With *io* (I) the verb is *sono*."
+            },
+            {
+              "wrong": "io sono una medico",
+              "why": "*medico* is masculine here (-o ending), so \"a\" is *un*, not *una*."
+            }
+          ],
+          "explanation": "With professions Italian often leaves out the article: *Sono medico* is just as correct as *Sono un medico*. And *io* is optional (see the concept card)."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You are a student (one person, male)",
+          "answers": [
+            "tu sei uno studente",
+            "sei uno studente"
+          ],
+          "mistakes": [
+            {
+              "wrong": "tu sei un studente",
+              "why": "*studente* starts with **st** (s+consonant), so \"a\" is *uno*, as you learned with articles."
+            },
+            {
+              "wrong": "tu siete uno studente",
+              "why": "*siete* is for several people (*voi*). One person (*tu*) takes *sei*."
+            },
+            {
+              "wrong": "tu sono uno studente",
+              "why": "*sono* is I am / they are. For *tu* the verb is *sei*."
+            }
+          ],
+          "explanation": "*Tu sei* and just *Sei* are both fine: the ending *-ei* already tells you it is \"you\"."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Siamo amici",
+          "answers": [
+            "we are friends"
+          ],
+          "bank": [
+            "we",
+            "are",
+            "friends",
+            "they",
+            "you",
+            "am"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "io sono",
+              "en": "I am"
+            },
+            {
+              "it": "tu sei",
+              "en": "you are"
+            },
+            {
+              "it": "lui è",
+              "en": "he is"
+            },
+            {
+              "it": "noi siamo",
+              "en": "we are"
+            },
+            {
+              "it": "voi siete",
+              "en": "you (all) are"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the pronoun",
+          "question": "___ siete amiche. (You all are friends.)",
+          "options": [
+            "Voi",
+            "Noi",
+            "Loro",
+            "Tu"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Noi": "With *noi* (we) the verb would be *siamo*. *Siete* is the *voi* form.",
+            "Loro": "With *loro* (they) the verb would be *sono*. *Siete* is the *voi* form.",
+            "Tu": "With *tu* (you, one person) the verb would be *sei*. *Siete* is for several people."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Loro sono studenti",
+          "answers": [
+            "they are students",
+            "they're students",
+            "they are student"
+          ],
+          "mistakes": [
+            {
+              "wrong": "we are students",
+              "why": "*Loro* means they. \"We\" is *noi*, and its verb is *siamo*."
+            },
+            {
+              "wrong": "i am students",
+              "why": "*Loro* means they, and \"I am\" would be *io sono* with a singular noun. Here *sono* matches *loro*."
+            },
+            {
+              "wrong": "you are students",
+              "why": "\"You all\" is *voi siete*. *Loro sono* means they are."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She is a waitress",
+          "answers": [
+            "lei è una cameriera",
+            "è una cameriera",
+            "lei è cameriera",
+            "è cameriera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lei è un cameriera",
+              "why": "*cameriera* is feminine (-a ending), so \"a\" is *una*."
+            },
+            {
+              "wrong": "lei sono una cameriera",
+              "why": "*sono* is I am / they are. *Lei* (she) takes *è*."
+            },
+            {
+              "wrong": "lei sei una cameriera",
+              "why": "*sei* is the *tu* form (you are). For *lei* (she) the verb is *è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am Italian (male)",
+          "answers": [
+            "io sono italiano",
+            "sono italiano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "io sono italiana",
+              "why": "*italiana* is the female form. A man says *italiano*, the same -o/-a pattern as *amico / amica*."
+            },
+            {
+              "wrong": "io ho italiano",
+              "why": "*ho* means \"I have\". To say what you are, use *sono*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2l2",
+      "title": "Avere: to have",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Io ___ un cane. (I have a dog.)",
+          "options": [
+            "ho",
+            "hai",
+            "ha",
+            "hanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "hai": "*hai* is the *tu* form (you have). *Io* (I) takes *ho*.",
+            "ha": "*ha* means he has / she has. *Io* takes *ho*.",
+            "hanno": "*hanno* means they have. *Io* takes *ho*."
+          },
+          "explanation": "The *h* in *ho, hai, ha, hanno* is silent. It is there only to tell *ho* (I have) from *o* (or), *ha* from *a* (at), and so on."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Tu ___ una sorella. (You have a sister.)",
+          "options": [
+            "hai",
+            "ho",
+            "ha",
+            "avete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ho": "*ho* is the *io* form (I have). *Tu* takes *hai*.",
+            "ha": "*ha* is for he or she. *Tu* takes *hai*.",
+            "avete": "*avete* is for several people (*voi*). *Tu* is one person."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Noi ___ un gatto. (We have a cat.)",
+          "options": [
+            "abbiamo",
+            "hanno",
+            "avete",
+            "ho"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "hanno": "*hanno* means they have. *Noi* (we) takes *abbiamo*.",
+            "avete": "*avete* is the *voi* form (you all have). *Noi* takes *abbiamo*.",
+            "ho": "*ho* is the *io* form (I have). *Noi* is plural, so *abbiamo*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the verb",
+          "question": "Loro ___ una macchina. (They have a car.)",
+          "options": [
+            "hanno",
+            "ha",
+            "abbiamo",
+            "hai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha": "*ha* is for one person (he or she). *Loro* (they) is plural, so *hanno*.",
+            "abbiamo": "*abbiamo* means we have. *Loro* means they.",
+            "hai": "*hai* is the *tu* form (you have). *Loro* takes *hanno*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have a brother",
+          "answers": [
+            "io ho un fratello",
+            "ho un fratello"
+          ],
+          "bank": [
+            "io",
+            "ho",
+            "un",
+            "fratello",
+            "hai",
+            "una"
+          ],
+          "mistakes": [
+            {
+              "wrong": "io ho una fratello",
+              "why": "*fratello* is masculine (-o ending), so \"a\" is *un*."
+            },
+            {
+              "wrong": "io sono un fratello",
+              "why": "*sono* means \"I am\", so this says \"I am a brother\". To say you have one, use *ho*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She has a sister",
+          "answers": [
+            "lei ha una sorella",
+            "ha una sorella"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lei hai una sorella",
+              "why": "*hai* is the *tu* form (you have). For *lei* (she) the verb is *ha*."
+            },
+            {
+              "wrong": "lei ha un sorella",
+              "why": "*sorella* is feminine (-a ending), so \"a\" is *una*."
+            },
+            {
+              "wrong": "lei è una sorella",
+              "why": "*è* means \"she is\", so this says \"she is a sister\". To say she has one, use *ha*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Abbiamo una casa",
+          "answers": [
+            "we have a house",
+            "we have a home"
+          ],
+          "mistakes": [
+            {
+              "wrong": "they have a house",
+              "why": "*abbiamo* is the *noi* form (we have). \"They have\" is *hanno*."
+            },
+            {
+              "wrong": "we are a house",
+              "why": "*abbiamo* comes from *avere* (to have), not *essere* (to be). \"We are\" is *siamo*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "io ho",
+              "en": "I have"
+            },
+            {
+              "it": "tu hai",
+              "en": "you have"
+            },
+            {
+              "it": "lui ha",
+              "en": "he has"
+            },
+            {
+              "it": "noi abbiamo",
+              "en": "we have"
+            },
+            {
+              "it": "loro hanno",
+              "en": "they have"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "He is a doctor.",
+          "options": [
+            "Lui è un medico",
+            "Lui ha un medico",
+            "Lui sei un medico",
+            "Lui sono un medico"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Lui ha un medico": "*ha* comes from *avere* and means \"has\", so this says \"He has a doctor\". To say what someone is, use *essere*: *è*.",
+            "Lui sei un medico": "*sei* is the *tu* form (you are). For *lui* (he) it is *è*.",
+            "Lui sono un medico": "*sono* is I am / they are. For *lui* (he) it is *è*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Ho un'amica",
+          "answers": [
+            "i have a friend"
+          ],
+          "bank": [
+            "i",
+            "have",
+            "a",
+            "friend",
+            "am",
+            "you"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You all have a car",
+          "answers": [
+            "voi avete una macchina",
+            "avete una macchina"
+          ],
+          "mistakes": [
+            {
+              "wrong": "tu avete una macchina",
+              "why": "*avete* goes with *voi* (you all). For one person (*tu*) it is *hai*."
+            },
+            {
+              "wrong": "voi hai una macchina",
+              "why": "*hai* is the *tu* form. *Voi* (you all) takes *avete*."
+            },
+            {
+              "wrong": "voi siete una macchina",
+              "why": "*siete* means \"you all are\", so this says \"you are a car\". To say you have one, use *avete*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the best answer",
+          "question": "Why can Italian say just *Ho un cane* without *io*?",
+          "options": [
+            "The verb form *ho* already shows that the subject is I",
+            "Italian never uses subject pronouns",
+            "*Ho* is a noun",
+            "Pronouns are only used with *essere*"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Italian never uses subject pronouns": "Italian does have them (*io, tu, lui...*). They are just optional, and used for emphasis or contrast: *Io ho un cane, lei ha un gatto*.",
+            "*Ho* is a noun": "*Ho* is a verb form: \"I have\".",
+            "Pronouns are only used with *essere*": "The same applies to every verb. *Ho* and *sono* can both be used with or without *io*."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u2l3",
+      "title": "Hungry, thirsty, hot, cold, years old",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "___ fame. (I am hungry.)",
+          "options": [
+            "Ho",
+            "Sono",
+            "Ha",
+            "Hai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Sono": "English says \"I am hungry\", but Italian says \"I have hunger\": *ho fame*. *Sono fame* would literally mean \"I am hunger\".",
+            "Ha": "*ha* means he has / she has. For \"I\" it is *ho*.",
+            "Hai": "*hai* means \"you have\". For \"I\" it is *ho*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Hai ___. (You are thirsty.)",
+          "options": [
+            "sete",
+            "fame",
+            "caldo",
+            "freddo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fame": "*fame* means hunger, so *hai fame* is \"you are hungry\". Thirst is *sete*.",
+            "caldo": "*caldo* means heat, so *hai caldo* is \"you are hot\".",
+            "freddo": "*freddo* means cold, so *hai freddo* is \"you are cold\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Lui ___ freddo. (He is cold.)",
+          "options": [
+            "ha",
+            "è",
+            "hanno",
+            "ho"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "è": "Italian uses *avere*, not *essere*, for feeling cold: *ha freddo*, literally \"he has cold\".",
+            "hanno": "*hanno* means they have. *Lui* is one person, so *ha*.",
+            "ho": "*ho* is the *io* form (I have). *Lui* takes *ha*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Noi ___ caldo. (We are hot.)",
+          "options": [
+            "abbiamo",
+            "siamo",
+            "hanno",
+            "avete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "siamo": "Italian says \"we have heat\" (*abbiamo caldo*), not \"we are heat\". Feelings like hot, cold, hungry and thirsty use *avere*.",
+            "hanno": "*hanno* means they have. *Noi* (we) takes *abbiamo*.",
+            "avete": "*avete* is the *voi* form (you all have). *Noi* takes *abbiamo*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am hungry",
+          "answers": [
+            "io ho fame",
+            "ho fame"
+          ],
+          "bank": [
+            "io",
+            "ho",
+            "fame",
+            "sono",
+            "sete"
+          ],
+          "mistakes": [
+            {
+              "wrong": "io sono fame",
+              "why": "Italian does not say \"I am hungry\". It says \"I have hunger\": *ho fame*."
+            },
+            {
+              "wrong": "io ho sete",
+              "why": "*sete* is thirst, so this says \"I am thirsty\". Hunger is *fame*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You are thirsty (one person)",
+          "answers": [
+            "tu hai sete",
+            "hai sete"
+          ],
+          "mistakes": [
+            {
+              "wrong": "tu sei sete",
+              "why": "Italian does not say \"you are thirsty\". It says \"you have thirst\": *hai sete*."
+            },
+            {
+              "wrong": "tu hai fame",
+              "why": "*fame* is hunger, so this says \"you are hungry\". Thirst is *sete*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We are cold",
+          "answers": [
+            "noi abbiamo freddo",
+            "abbiamo freddo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "noi siamo freddo",
+              "why": "Italian does not say \"we are cold\". It says \"we have cold\": *abbiamo freddo*."
+            },
+            {
+              "wrong": "noi abbiamo caldo",
+              "why": "*caldo* means hot. Cold is *freddo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Lei ha caldo",
+          "answers": [
+            "she is hot",
+            "she's hot",
+            "she is warm",
+            "she's warm",
+            "she feels hot",
+            "she feels warm"
+          ],
+          "mistakes": [
+            {
+              "wrong": "she has hot",
+              "why": "*avere caldo* is an idiom. English uses \"to be\" here: \"she is hot\"."
+            }
+          ],
+          "explanation": "Literally *ha caldo* is \"she has heat\". It describes how she feels, and English says \"she is hot\"."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ho fame",
+              "en": "I am hungry"
+            },
+            {
+              "it": "hai sete",
+              "en": "you are thirsty"
+            },
+            {
+              "it": "lui ha caldo",
+              "en": "he is hot"
+            },
+            {
+              "it": "abbiamo freddo",
+              "en": "we are cold"
+            },
+            {
+              "it": "hanno fame",
+              "en": "they are hungry"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Ho trenta anni",
+          "answers": [
+            "i am thirty years old",
+            "i am thirty"
+          ],
+          "bank": [
+            "i",
+            "am",
+            "thirty",
+            "years",
+            "old",
+            "have"
+          ],
+          "explanation": "Age also uses *avere*: Italian says \"I have thirty years\". English says \"I am thirty\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She is twenty years old",
+          "answers": [
+            "lei ha venti anni",
+            "ha venti anni",
+            "lei ha vent'anni",
+            "ha vent'anni"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lei è venti anni",
+              "why": "Age uses *avere*: Italian says \"she has twenty years\". *è* would say \"she is twenty years\"."
+            }
+          ],
+          "explanation": "The numbers *venti* (20) and *trenta* (30) are just memorised here. Numbers get their own unit later."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They are hungry",
+          "answers": [
+            "loro hanno fame",
+            "hanno fame"
+          ],
+          "mistakes": [
+            {
+              "wrong": "loro sono fame",
+              "why": "Italian does not say \"they are hungry\". It says \"they have hunger\": *hanno fame*."
+            },
+            {
+              "wrong": "loro ha fame",
+              "why": "*ha* is for one person. *Loro* (they) takes *hanno*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2l4",
+      "title": "Sleepy, afraid, right: more avere idioms",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "___ sonno. (I am sleepy.)",
+          "options": [
+            "Ho",
+            "Sono",
+            "Ha",
+            "Hai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Sono": "Italian says \"I have sleep\": *ho sonno*. *Sono sonno* would mean \"I am sleep\".",
+            "Ha": "*ha* means he has / she has. For \"I\" it is *ho*.",
+            "Hai": "*hai* means \"you have\". For \"I\" it is *ho*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Loro ___ paura. (They are afraid.)",
+          "options": [
+            "hanno",
+            "sono",
+            "ha",
+            "abbiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sono": "Being afraid is \"having fear\" in Italian: *hanno paura*, not *sono paura*.",
+            "ha": "*ha* is for one person. *Loro* (they) takes *hanno*.",
+            "abbiamo": "*abbiamo* means we have. *Loro* means they."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Tu ___ ragione. (You are right.)",
+          "options": [
+            "hai",
+            "sei",
+            "ha",
+            "hanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sei": "English says \"you are right\", but Italian says \"you have reason\": *hai ragione*.",
+            "ha": "*ha* is for he or she. *Tu* takes *hai*.",
+            "hanno": "*hanno* means they have. *Tu* is one person."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "She is thirty years old.",
+          "options": [
+            "Lei ha trenta anni",
+            "Lei è trenta anni",
+            "Lei ha trenta",
+            "Lei hanno trenta anni"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Lei è trenta anni": "Age uses *avere*, so *è* (she is) is wrong here: Italian says \"she has thirty years\".",
+            "Lei ha trenta": "*anni* cannot be left out of the sentence in Italian: *ha trenta anni*. Without it the number has nothing to count.",
+            "Lei hanno trenta anni": "*hanno* is the *loro* form (they have). *Lei* (she) takes *ha*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We are afraid",
+          "answers": [
+            "noi abbiamo paura",
+            "abbiamo paura"
+          ],
+          "bank": [
+            "noi",
+            "abbiamo",
+            "paura",
+            "siamo",
+            "hanno",
+            "sonno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "noi siamo paura",
+              "why": "Fear is something Italian \"has\": *abbiamo paura*, \"we have fear\"."
+            },
+            {
+              "wrong": "noi hanno paura",
+              "why": "*hanno* is the *loro* form (they have). *Noi* (we) takes *abbiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You are right (one person)",
+          "answers": [
+            "tu hai ragione",
+            "hai ragione"
+          ],
+          "mistakes": [
+            {
+              "wrong": "tu sei ragione",
+              "why": "Italian does not say \"you are right\". It says \"you have reason\": *hai ragione*."
+            },
+            {
+              "wrong": "tu avete ragione",
+              "why": "*avete* is for several people (*voi*). One person (*tu*) takes *hai*."
+            },
+            {
+              "wrong": "tu ha ragione",
+              "why": "*ha* is for he or she. *Tu* takes *hai*."
+            }
+          ],
+          "explanation": "*Avere ragione* (to be right) works like *avere fame*: the thing is \"had\", not \"been\"."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ha sonno",
+          "answers": [
+            "he is sleepy",
+            "she is sleepy",
+            "he is tired",
+            "she is tired",
+            "he's sleepy",
+            "she's sleepy",
+            "he's tired",
+            "she's tired",
+            "he is sleepy."
+          ],
+          "mistakes": [
+            {
+              "wrong": "he has sleep",
+              "why": "*avere sonno* is an idiom. English uses \"to be\": \"he is sleepy\"."
+            },
+            {
+              "wrong": "i am sleepy",
+              "why": "*ha* is the he/she form. \"I am\" would be *ho sonno*."
+            }
+          ],
+          "explanation": "*Ha* alone does not show whether it is he or she, so either translation is accepted."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ho sonno",
+              "en": "I am sleepy"
+            },
+            {
+              "it": "hai paura",
+              "en": "you are afraid"
+            },
+            {
+              "it": "lei ha ragione",
+              "en": "she is right"
+            },
+            {
+              "it": "abbiamo fame",
+              "en": "we are hungry"
+            },
+            {
+              "it": "hanno dieci anni",
+              "en": "they are ten years old"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Avete sonno",
+          "answers": [
+            "you all are sleepy",
+            "you are sleepy"
+          ],
+          "bank": [
+            "you",
+            "all",
+            "are",
+            "sleepy",
+            "have",
+            "hungry"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am ten years old",
+          "answers": [
+            "io ho dieci anni",
+            "ho dieci anni"
+          ],
+          "mistakes": [
+            {
+              "wrong": "io sono dieci anni",
+              "why": "Age uses *avere*: Italian says \"I have ten years\"."
+            },
+            {
+              "wrong": "io ho dieci",
+              "why": "Italian needs *anni*: *ho dieci anni*, \"I have ten years\". English can drop \"years old\", Italian normally does not."
+            }
+          ],
+          "explanation": "*Dieci* (10) is just memorised here. Numbers get their own unit later."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He is right and I am afraid",
+          "answers": [
+            "lui ha ragione e io ho paura",
+            "lui ha ragione e ho paura",
+            "ha ragione e io ho paura",
+            "ha ragione e ho paura"
+          ],
+          "mistakes": [
+            {
+              "wrong": "lui è ragione e io sono paura",
+              "why": "Both ideas use *avere* in Italian: *ha ragione* (he has reason) and *ho paura* (I have fear)."
+            },
+            {
+              "wrong": "lui ha ragione e io ha paura",
+              "why": "*ha* is only for he or she. With *io* the verb is *ho*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2l5",
+      "title": "Essere and avere in everyday sentences",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the article",
+          "question": "___ cane ha fame. (The dog is hungry.)",
+          "options": [
+            "Il",
+            "La",
+            "Lo",
+            "L'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "La": "*cane* is masculine (even with the -e ending, as in your vocabulary), so not *la*.",
+            "Lo": "*lo* is for masculine words starting with z, s+consonant, gn, ps. *cane* starts with a plain c, so *il*.",
+            "L'": "*l'* is only for words starting with a vowel. *cane* starts with c."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Il gatto ___ sete. (The cat is thirsty.)",
+          "options": [
+            "ha",
+            "è",
+            "hanno",
+            "ho"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "è": "Thirst uses *avere*, not *essere*: *ha sete*, literally \"has thirst\".",
+            "hanno": "*hanno* is plural (they have). *Il gatto* is one cat, so *ha*.",
+            "ho": "*ho* is the *io* form (I have). *Il gatto* is he/it, so *ha*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Gli amici ___ freddo. (The friends are cold.)",
+          "options": [
+            "hanno",
+            "ha",
+            "sono",
+            "siamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha": "*gli amici* is plural (several friends), so the verb is plural: *hanno*, not *ha*.",
+            "sono": "Cold uses *avere*: *hanno freddo*, \"they have cold\". *Sono freddo* would be \"they are cold\" as a description of what they are like.",
+            "siamo": "*siamo* means we are. *Gli amici* is a they-group."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Le sorelle ___ studentesse. (The sisters are students.)",
+          "options": [
+            "sono",
+            "hanno",
+            "siamo",
+            "è"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "hanno": "*hanno studentesse* would mean \"they have students\". To say what they are, use *essere*: *sono*.",
+            "siamo": "*siamo* means we are. *Le sorelle* is a they-group.",
+            "è": "*è* is singular (she is). *Le sorelle* is plural, so *sono*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The dog is hungry",
+          "answers": [
+            "il cane ha fame"
+          ],
+          "bank": [
+            "il",
+            "cane",
+            "ha",
+            "fame",
+            "è",
+            "la",
+            "sete"
+          ],
+          "mistakes": [
+            {
+              "wrong": "il cane è fame",
+              "why": "Italian says \"the dog has hunger\": *ha fame*."
+            },
+            {
+              "wrong": "la cane ha fame",
+              "why": "*cane* is masculine, so the article is *il*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The friends (male) are students",
+          "answers": [
+            "gli amici sono studenti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "i amici sono studenti",
+              "why": "*amici* starts with a vowel, so the plural article is *gli*, not *i*."
+            },
+            {
+              "wrong": "gli amici hanno studenti",
+              "why": "*hanno* means \"they have\", so this says \"the friends have students\". To say what they are, use *sono*."
+            },
+            {
+              "wrong": "gli amici siamo studenti",
+              "why": "*siamo* goes with *noi* (we). *Gli amici* is a they-group, so *sono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "La sorella ha un gatto",
+          "answers": [
+            "the sister has a cat",
+            "the sister has a pet cat"
+          ],
+          "mistakes": [
+            {
+              "wrong": "the sister is a cat",
+              "why": "*ha* comes from *avere* (to have). \"Is\" would be *è*."
+            },
+            {
+              "wrong": "the sisters have a cat",
+              "why": "*la sorella* is singular (the sister), and *ha* is a singular verb."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il cane ha fame",
+              "en": "the dog is hungry"
+            },
+            {
+              "it": "le sorelle hanno freddo",
+              "en": "the sisters are cold"
+            },
+            {
+              "it": "il medico è italiano",
+              "en": "the doctor is Italian"
+            },
+            {
+              "it": "i gatti hanno sete",
+              "en": "the cats are thirsty"
+            },
+            {
+              "it": "gli amici hanno caldo",
+              "en": "the friends are hot"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Il medico ha una macchina",
+          "answers": [
+            "the doctor has a car"
+          ],
+          "bank": [
+            "the",
+            "doctor",
+            "has",
+            "a",
+            "car",
+            "is",
+            "dog"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a friend (female) and a cat",
+          "answers": [
+            "io ho un'amica e un gatto",
+            "ho un'amica e un gatto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "ho una amica e un gatto",
+              "why": "Before a vowel *una* shortens to *un'*: *un'amica*."
+            },
+            {
+              "wrong": "sono un'amica e un gatto",
+              "why": "*sono* means \"I am\", so this says \"I am a friend and a cat\". To say you have them, use *ho*."
+            },
+            {
+              "wrong": "ho un'amica e una gatto",
+              "why": "*gatto* is masculine (-o ending), so \"a\" is *un*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The sisters are thirsty",
+          "answers": [
+            "le sorelle hanno sete"
+          ],
+          "mistakes": [
+            {
+              "wrong": "le sorelle sono sete",
+              "why": "Italian says \"the sisters have thirst\": *hanno sete*."
+            },
+            {
+              "wrong": "le sorelle ha sete",
+              "why": "*ha* is singular. *Le sorelle* is plural, so *hanno*."
+            },
+            {
+              "wrong": "i sorelle hanno sete",
+              "why": "*sorelle* is feminine plural, so the article is *le*, not *i*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We are doctors and they are students (male)",
+          "answers": [
+            "noi siamo medici e loro sono studenti",
+            "siamo medici e loro sono studenti",
+            "noi siamo medici, loro sono studenti",
+            "siamo medici, loro sono studenti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "noi abbiamo medici e loro hanno studenti",
+              "why": "*abbiamo* and *hanno* mean \"have\". To say what people are, use *essere*: *siamo* and *sono*."
+            },
+            {
+              "wrong": "noi siamo medici e loro siete studenti",
+              "why": "*siete* is the *voi* form. *Loro* (they) takes *sono*."
+            }
+          ],
+          "explanation": "As with *sono medico*, there is no article before a profession: *siamo medici*, not *siamo i medici*."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "essere",
+      "en": "to be"
+    },
+    {
+      "it": "avere",
+      "en": "to have"
+    },
+    {
+      "it": "medico",
+      "en": "doctor",
+      "gender": "m",
+      "plural": "medici"
+    },
+    {
+      "it": "studentessa",
+      "en": "student (female)",
+      "gender": "f",
+      "plural": "studentesse"
+    },
+    {
+      "it": "cameriera",
+      "en": "waitress",
+      "gender": "f",
+      "plural": "cameriere"
+    },
+    {
+      "it": "fratello",
+      "en": "brother",
+      "gender": "m",
+      "plural": "fratelli"
+    },
+    {
+      "it": "sorella",
+      "en": "sister",
+      "gender": "f",
+      "plural": "sorelle"
+    },
+    {
+      "it": "cane",
+      "en": "dog",
+      "gender": "m",
+      "plural": "cani"
+    },
+    {
+      "it": "gatto",
+      "en": "cat",
+      "gender": "m",
+      "plural": "gatti"
+    },
+    {
+      "it": "macchina",
+      "en": "car",
+      "gender": "f",
+      "plural": "macchine"
+    },
+    {
+      "it": "fame",
+      "en": "hunger",
+      "gender": "f"
+    },
+    {
+      "it": "sete",
+      "en": "thirst",
+      "gender": "f"
+    },
+    {
+      "it": "caldo",
+      "en": "heat, warmth",
+      "gender": "m"
+    },
+    {
+      "it": "freddo",
+      "en": "cold",
+      "gender": "m"
+    },
+    {
+      "it": "anno",
+      "en": "year",
+      "gender": "m",
+      "plural": "anni"
+    },
+    {
+      "it": "italiano",
+      "en": "Italian (man)",
+      "gender": "m",
+      "plural": "italiani"
+    },
+    {
+      "it": "italiana",
+      "en": "Italian (woman)",
+      "gender": "f",
+      "plural": "italiane"
+    },
+    {
+      "it": "sonno",
+      "en": "sleep, sleepiness",
+      "gender": "m"
+    },
+    {
+      "it": "paura",
+      "en": "fear",
+      "gender": "f"
+    },
+    {
+      "it": "ragione",
+      "en": "reason (avere ragione = to be right)",
+      "gender": "f"
+    }
+  ],
+  "glossary": {
+    "io": "I",
+    "tu": "you (one person)",
+    "lui": "he",
+    "lei": "she",
+    "noi": "we",
+    "voi": "you (all)",
+    "loro": "they",
+    "sono": "I am / they are",
+    "sei": "you are",
+    "è": "he is / she is / it is",
+    "siamo": "we are",
+    "siete": "you (all) are",
+    "ho": "I have",
+    "hai": "you have",
+    "ha": "he has / she has",
+    "abbiamo": "we have",
+    "avete": "you (all) have",
+    "hanno": "they have",
+    "un": "a / an (m.)",
+    "uno": "a / an (m., special start)",
+    "una": "a / an (f.)",
+    "un'": "a / an (f., before a vowel)",
+    "medico": "doctor",
+    "studente": "student (m.)",
+    "studenti": "students (m.)",
+    "studentessa": "student (f.)",
+    "cameriera": "waitress",
+    "fratello": "brother",
+    "sorella": "sister",
+    "cane": "dog",
+    "gatto": "cat",
+    "macchina": "car",
+    "casa": "house",
+    "amici": "friends (m.)",
+    "amiche": "friends (f.)",
+    "amica": "friend (f.)",
+    "fame": "hunger",
+    "sete": "thirst",
+    "caldo": "heat / hot",
+    "freddo": "cold",
+    "anni": "years",
+    "venti": "twenty",
+    "trenta": "thirty",
+    "vent'": "twenty (before anni)",
+    "italiano": "Italian (m.)",
+    "italiana": "Italian (f.)",
+    "sonno": "sleep",
+    "paura": "fear",
+    "ragione": "reason / being right",
+    "dieci": "ten",
+    "e": "and",
+    "il": "the (m. sing.)",
+    "la": "the (f. sing.)",
+    "i": "the (m. pl.)",
+    "gli": "the (m. pl., special start/vowel)",
+    "le": "the (f. pl.)",
+    "sorelle": "sisters",
+    "gatti": "cats",
+    "medici": "doctors"
+  }
+}

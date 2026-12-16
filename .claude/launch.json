@@ -1,0 +1,1 @@
+﻿{"version":"0.0.1","configurations":[{"name":"preview","runtimeExecutable":"npx","runtimeArgs":["--prefix","app","vite","preview","app","--port","4173","--strictPort"],"port":4173}]}

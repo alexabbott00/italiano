@@ -1,0 +1,1452 @@
+{
+  "id": "u7",
+  "order": 7,
+  "title": "Questions and negation",
+  "summary": "non, yes/no questions, chi, che cosa, dove, quando, perché, come, quanto, quale, non ... mai/niente/nessuno",
+  "concept": {
+    "id": "questions-negation",
+    "title": "Questions and negation",
+    "rule": "To negate a verb, put **non** directly before it. To ask a yes/no question, keep the statement as it is and let your voice rise (in writing, add **?**). English needs the helper *do/does* to carry the tense and person when you negate or ask, but an Italian verb ending already carries them, so there is nothing for a helper to do. Question words (*chi, dove, quando...*) simply go at the front, and a preposition such as *con* or *di* goes in front of them.",
+    "examples": [
+      {
+        "it": "Io **non** parlo italiano.",
+        "en": "I don't speak Italian. (non sits right before the verb)"
+      },
+      {
+        "it": "Parli italiano**?**",
+        "en": "Do you speak Italian? (same words as the statement, only the intonation changes)"
+      },
+      {
+        "it": "**Dove** abiti?",
+        "en": "Where do you live?"
+      },
+      {
+        "it": "**Con chi** parli?",
+        "en": "Who are you talking with? (the preposition goes first)"
+      },
+      {
+        "it": "**Quante** amiche hai?",
+        "en": "How many friends do you have? (quante agrees with amiche)"
+      },
+      {
+        "it": "**Non** mangio **mai** la pizza.",
+        "en": "I never eat pizza. (non stays, mai is added after the verb)"
+      },
+      {
+        "it": "**Perché** non lavori? **Perché** sono stanco.",
+        "en": "Why don't you work? Because I'm tired."
+      }
+    ],
+    "compare": "English: *You speak* becomes *Do you speak?* and *You don't speak*, with a helper verb each time. Italian: *Parli* stays *Parli?* and becomes *Non parli*. No helper, no word-order change. Also, English forbids two negatives (*I don't eat nothing*), but Italian requires *non* together with *mai, niente, nessuno*: *Non mangio niente*.",
+    "table": {
+      "headers": [
+        "Question word",
+        "Meaning",
+        "Example"
+      ],
+      "rows": [
+        [
+          "**Chi**",
+          "who (takes a singular verb)",
+          "**Chi** parla?"
+        ],
+        [
+          "**Che cosa** / **Cosa**",
+          "what",
+          "**Che cosa** mangi?"
+        ],
+        [
+          "**Dove**",
+          "where",
+          "**Dove** abiti? / **Di dove** sei?"
+        ],
+        [
+          "**Quando**",
+          "when",
+          "**Quando** mangiamo?"
+        ],
+        [
+          "**Perché**",
+          "why, and also \"because\"",
+          "**Perché** studi? **Perché** amo l'Italia."
+        ],
+        [
+          "**Come**",
+          "how",
+          "**Come** stai? Sto bene."
+        ],
+        [
+          "**Quanto / quanta / quanti / quante**",
+          "how much / how many (agrees with the noun)",
+          "**Quanti** libri hai?"
+        ],
+        [
+          "**Quale / quali**",
+          "which (quali = plural)",
+          "**Quale** libro leggi?"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u7l1",
+      "title": "Saying no: non",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "I don't speak English.",
+          "options": [
+            "Non parlo inglese",
+            "Parlo non inglese",
+            "No parlo inglese",
+            "Non io parlo inglese"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Parlo non inglese": "*non* must stand directly before the verb, not after it.",
+            "No parlo inglese": "*no* is the answer \"no\". The word that negates a verb is *non*.",
+            "Non io parlo inglese": "*non* must be right next to the verb. If you add *io*, it goes before *non*: *Io non parlo inglese*."
+          },
+          "explanation": "There is no *do* in Italian. *Parlo* already means \"I speak\", so *non parlo* is all you need."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Marco doesn't work in Rome.",
+          "options": [
+            "Marco non lavora a Roma",
+            "Marco lavora non a Roma",
+            "Non Marco lavora a Roma",
+            "Marco no lavora a Roma"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Marco lavora non a Roma": "*non* goes before the verb *lavora*, not before the preposition.",
+            "Non Marco lavora a Roma": "*non* sits next to the verb, after the subject. *Non Marco lavora* would not mean what you want.",
+            "Marco no lavora a Roma": "*no* is the answer \"no\". The word that negates a verb is *non*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I don't live in Rome.",
+          "answers": [
+            "Non abito a Roma",
+            "Non vivo a Roma"
+          ],
+          "bank": [
+            "Non",
+            "abito",
+            "vivo",
+            "a",
+            "Roma",
+            "in"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non abito in Roma",
+              "why": "With a city, Italian uses *a*: *a Roma*. *in* is for countries and larger regions."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You don't speak Italian.",
+          "answers": [
+            "Non parli italiano",
+            "Tu non parli italiano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Parli non italiano",
+              "why": "*non* goes before the verb: *non parli*."
+            },
+            {
+              "wrong": "Tu non hai parli italiano",
+              "why": "Italian has no helper verb like English *do*. *avere* is not a helper here, so use only *non* plus the verb: *non parli*."
+            },
+            {
+              "wrong": "Non parlo italiano",
+              "why": "*parlo* means \"I speak\". For \"you\" (tu) the verb is *parli*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Lei non parla inglese",
+          "answers": [
+            "She does not speak English"
+          ],
+          "bank": [
+            "She",
+            "speak",
+            "English",
+            "does",
+            "not",
+            "do"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "non parlo",
+              "en": "I don't speak"
+            },
+            {
+              "it": "non abiti",
+              "en": "you (sing.) don't live"
+            },
+            {
+              "it": "non lavora",
+              "en": "he/she doesn't work"
+            },
+            {
+              "it": "non mangiamo",
+              "en": "we don't eat"
+            },
+            {
+              "it": "non scrivete",
+              "en": "you (pl.) don't write"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Tu non ___ la pizza. (You don't eat pizza.)",
+          "options": [
+            "mangi",
+            "mangio",
+            "mangia",
+            "mangiate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangio": "*mangio* is the *io* (I) form. With *tu* the ending is -i: *mangi*.",
+            "mangia": "*mangia* goes with he/she. With *tu* the ending is -i.",
+            "mangiate": "*mangiate* is the *voi* (you, plural) form. *tu* is one person."
+          },
+          "explanation": "Negation changes nothing in the verb. You conjugate it as usual and put *non* in front."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We don't work.",
+          "answers": [
+            "Non lavoriamo",
+            "Noi non lavoriamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Lavoriamo non",
+              "why": "*non* goes before the verb: *non lavoriamo*."
+            },
+            {
+              "wrong": "Non lavorare",
+              "why": "*lavorare* is the infinitive. Conjugate it for \"we\": *lavoriamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Marco doesn't read the book.",
+          "answers": [
+            "Marco non legge il libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Marco legge non il libro",
+              "why": "*non* goes directly before the verb: *non legge*."
+            },
+            {
+              "wrong": "Marco non leggo il libro",
+              "why": "*leggo* is the *io* form. With Marco (he) the verb is *legge*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the answer",
+          "question": "Parli italiano? ___, non parlo italiano.",
+          "options": [
+            "No",
+            "Non",
+            "Sì"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Non": "*non* only appears right before a verb. To answer \"no\" on its own you say *no*.",
+            "Sì": "*sì* means \"yes\", which contradicts \"non parlo italiano\"."
+          },
+          "explanation": "Italian often says both: *No, non parlo italiano*. The first *no* answers the question, the second *non* negates the verb."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non abitiamo a Milano",
+          "answers": [
+            "We don't live in Milan",
+            "We do not live in Milan",
+            "We don't live in Milano",
+            "We do not live in Milano"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am not tired.",
+          "answers": [
+            "Non sono stanco",
+            "Non sono stanca",
+            "Io non sono stanco",
+            "Io non sono stanca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono non stanco",
+              "why": "*non* goes before the verb *sono*, just as with every other verb."
+            }
+          ],
+          "explanation": "*stanco* (male) or *stanca* (female): the adjective still agrees with the speaker."
+        }
+      ]
+    },
+    {
+      "id": "u7l2",
+      "title": "Question words",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ abiti? (Where do you live?)",
+          "options": [
+            "Dove",
+            "Chi",
+            "Quando",
+            "Come"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Chi": "*chi* means \"who\". The question asks about a place.",
+            "Quando": "*quando* means \"when\". The question asks about a place.",
+            "Come": "*come* means \"how\". The question asks about a place."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ mangi? (What do you eat?)",
+          "options": [
+            "Che cosa",
+            "Chi",
+            "Dove",
+            "Quando"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Chi": "*chi* is for people (\"who\"). You eat a thing, so you ask *che cosa*.",
+            "Dove": "*dove* means \"where\". The question asks what.",
+            "Quando": "*quando* means \"when\". The question asks what."
+          },
+          "explanation": "*Cosa mangi?* is just as correct and very common. *Che cosa* and *cosa* mean the same.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "Con ___ parli? (Who are you talking with?)",
+          "options": [
+            "chi",
+            "che cosa",
+            "dove",
+            "quando"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "che cosa": "*che cosa* is for things. You talk with a person, so you ask *con chi*.",
+            "dove": "*dove* means \"where\". The question asks which person.",
+            "quando": "*quando* means \"when\". The question asks which person."
+          },
+          "explanation": "In English the preposition can drift to the end (*who with?*). Italian keeps it in front: *con chi*, *di dove*.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ libri hai? (How many books do you have?)",
+          "options": [
+            "Quanti",
+            "Quanto",
+            "Quante",
+            "Quanta"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Quanto": "*quanto* is masculine singular. *libri* is plural.",
+            "Quante": "*quante* is feminine plural. *libri* is masculine.",
+            "Quanta": "*quanta* is feminine singular. *libri* is masculine and plural."
+          },
+          "explanation": "*quanto* agrees with the noun like any adjective: quanto, quanta, quanti, quante.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ libro leggi? (Which book are you reading?)",
+          "options": [
+            "Quale",
+            "Quali",
+            "Quanto",
+            "Chi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Quali": "*quali* is the plural. *libro* is singular, so *quale*.",
+            "Quanto": "*quanto* means \"how much\", not \"which\".",
+            "Chi": "*chi* means \"who\", and it is for people."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the word that answers the question",
+          "question": "Perché studi italiano? ___ amo l'Italia.",
+          "options": [
+            "Perché",
+            "Dove",
+            "Chi",
+            "Come"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Dove": "*dove* means \"where\". It does not give a reason.",
+            "Chi": "*chi* means \"who\". It does not give a reason.",
+            "Come": "*come* means \"how\". It does not give a reason."
+          },
+          "explanation": "*perché* means both \"why\" in the question and \"because\" in the answer."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Where do you live?",
+          "answers": [
+            "Dove abiti",
+            "Dove vivi"
+          ],
+          "bank": [
+            "Dove",
+            "abiti",
+            "vivi",
+            "chi",
+            "come"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What do you eat?",
+          "answers": [
+            "Che cosa mangi",
+            "Cosa mangi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Chi mangi",
+              "why": "*chi* means \"who\". For things, use *che cosa* or *cosa*."
+            },
+            {
+              "wrong": "Che cosa mangia",
+              "why": "*mangia* is the he/she form. With *tu* the verb is *mangi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Who are you talking with?",
+          "answers": [
+            "Con chi parli"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Chi parli con",
+              "why": "Italian does not leave the preposition at the end. It goes first: *con chi parli*."
+            },
+            {
+              "wrong": "Con che cosa parli",
+              "why": "*che cosa* is for things. For a person, use *chi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Di dove sei?",
+          "answers": [
+            "Where are you from"
+          ],
+          "bank": [
+            "Where",
+            "are",
+            "you",
+            "from",
+            "Who",
+            "do"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Quando mangiamo?",
+          "answers": [
+            "When do we eat",
+            "When are we eating",
+            "When shall we eat"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "chi",
+              "en": "who"
+            },
+            {
+              "it": "dove",
+              "en": "where"
+            },
+            {
+              "it": "quando",
+              "en": "when"
+            },
+            {
+              "it": "perché",
+              "en": "why / because"
+            },
+            {
+              "it": "quanti",
+              "en": "how many (masc.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u7l3",
+      "title": "Mixing it up, and double negatives",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Non mangio ___. (I don't eat anything.)",
+          "options": [
+            "niente",
+            "nessuno",
+            "mai",
+            "chi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "nessuno": "*nessuno* means \"nobody/anyone\", so it is for people. For things, use *niente*.",
+            "mai": "*mai* means \"never\". *Non mangio mai* means \"I never eat\", not \"I don't eat anything\".",
+            "chi": "*chi* means \"who\". It is a question word, not a negative word."
+          },
+          "explanation": "Italian keeps *non* and adds *niente* after the verb. The two negatives do not cancel each other as they would in English.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "Non vedo ___. (I don't see anyone.)",
+          "options": [
+            "nessuno",
+            "niente",
+            "mai",
+            "chi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "niente": "*niente* means \"nothing/anything\", so it is for things. For people, use *nessuno*.",
+            "mai": "*mai* means \"never\", which does not say who.",
+            "chi": "*chi* means \"who\" in questions. It does not mean \"anyone\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "I never eat pizza.",
+          "options": [
+            "Non mangio mai la pizza",
+            "Mangio non mai la pizza",
+            "Mai non mangio la pizza",
+            "Io no mangio mai la pizza"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Mangio non mai la pizza": "*non* must stand directly before the verb: *non mangio*, and *mai* follows it.",
+            "Mai non mangio la pizza": "The pattern is *non* before the verb and *mai* after it. Putting *mai* first replaces *non* (*Mai mangio la pizza*), so you cannot use both there.",
+            "Io no mangio mai la pizza": "The negating word is *non*, not *no*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct question",
+          "question": "Does Marco speak Italian?",
+          "options": [
+            "Marco parla italiano?",
+            "Marco parlare italiano?",
+            "Marco parli italiano?",
+            "Marco non parla italiano?"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Marco parlare italiano?": "The verb must be conjugated, not left in the infinitive. There is no *do*, so *parla* does the job.",
+            "Marco parli italiano?": "*parli* is the *tu* form. For Marco (he) it is *parla*.",
+            "Marco non parla italiano?": "This asks \"Doesn't Marco speak Italian?\", which is a different question."
+          },
+          "explanation": "A yes/no question uses the same words as the statement. Only the intonation (and the *?*) changes."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I never work.",
+          "answers": [
+            "Non lavoro mai",
+            "Io non lavoro mai"
+          ],
+          "bank": [
+            "Non",
+            "lavoro",
+            "mai",
+            "io",
+            "niente",
+            "nessuno"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We don't see anyone.",
+          "answers": [
+            "Non vediamo nessuno",
+            "Noi non vediamo nessuno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vediamo nessuno",
+              "why": "After the verb, *nessuno* needs *non* in front of the verb: *non vediamo nessuno*."
+            },
+            {
+              "wrong": "Non vediamo niente",
+              "why": "*niente* means \"nothing\" (things). For people, use *nessuno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I don't eat anything.",
+          "answers": [
+            "Non mangio niente",
+            "Io non mangio niente"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangio niente",
+              "why": "After the verb, *niente* needs *non* in front of the verb: *non mangio niente*."
+            },
+            {
+              "wrong": "Non mangio nessuno",
+              "why": "*nessuno* means \"nobody\" (people). For things, use *niente*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Non leggo niente",
+          "answers": [
+            "I do not read anything",
+            "I read nothing"
+          ],
+          "bank": [
+            "I",
+            "read",
+            "anything",
+            "nothing",
+            "do",
+            "not"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Marco non parla con nessuno",
+          "answers": [
+            "Marco doesn't talk to anyone",
+            "Marco does not talk to anyone",
+            "Marco doesn't talk to anybody",
+            "Marco does not talk to anybody",
+            "Marco doesn't talk with anyone",
+            "Marco does not talk with anyone",
+            "Marco doesn't speak to anyone",
+            "Marco does not speak to anyone",
+            "Marco doesn't speak with anyone",
+            "Marco does not speak with anyone",
+            "Marco talks to nobody",
+            "Marco speaks to nobody",
+            "Marco talks with nobody",
+            "Marco speaks with nobody"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Why don't you work?",
+          "answers": [
+            "Perché non lavori",
+            "Perché tu non lavori"
+          ],
+          "bank": [
+            "Perché",
+            "non",
+            "lavori",
+            "tu",
+            "lavoro",
+            "mai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Perché lavori non",
+              "why": "*non* goes before the verb: *perché non lavori*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Who doesn't speak Italian?",
+          "answers": [
+            "Chi non parla italiano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Chi non parlo italiano",
+              "why": "*chi* is treated as one person (he/she), so the verb is *parla*, not *parlo*."
+            },
+            {
+              "wrong": "Chi parla non italiano",
+              "why": "*non* goes before the verb: *chi non parla*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "non",
+              "en": "not"
+            },
+            {
+              "it": "mai",
+              "en": "never"
+            },
+            {
+              "it": "niente",
+              "en": "nothing / anything"
+            },
+            {
+              "it": "nessuno",
+              "en": "nobody / anyone"
+            },
+            {
+              "it": "perché",
+              "en": "why / because"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u7l4",
+      "title": "Questions in everyday life",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ costa il caffè? (How much does the coffee cost?)",
+          "options": [
+            "Quanto",
+            "Quanta",
+            "Quanti",
+            "Quante"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Quanta": "*quanta* is feminine. *caffè* is masculine.",
+            "Quanti": "*quanti* is plural. *costa* is singular, one coffee.",
+            "Quante": "*quante* is feminine plural. *caffè* is masculine singular."
+          },
+          "explanation": "*quanto* agrees with the thing you are asking about, even in a short price question: *quanto* for a masculine singular noun.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ bevi? (What do you drink?)",
+          "options": [
+            "Che cosa",
+            "Chi",
+            "Dove",
+            "Quando"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Chi": "*chi* means \"who\". A coffee or water is a thing, so you ask *che cosa*.",
+            "Dove": "*dove* means \"where\". The question asks what.",
+            "Quando": "*quando* means \"when\". The question asks what."
+          },
+          "explanation": "*Cosa bevi?* works too. As in English, the question word comes first, and *bevi* (tu) needs no helper verb.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ pizze mangi? (Which pizzas do you eat?)",
+          "options": [
+            "Quali",
+            "Quale",
+            "Quante",
+            "Chi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Quale": "*quale* is singular. *pizze* is plural, so *quali*.",
+            "Quante": "*quante* means \"how many\", not \"which\".",
+            "Chi": "*chi* means \"who\", and it is for people."
+          },
+          "explanation": "*quale* has a plural, *quali*. It agrees in number only (*quale* and *quali* are the same for masculine and feminine).",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Complete the sentence",
+          "question": "___ parla italiano. (Nobody speaks Italian.)",
+          "options": [
+            "Nessuno",
+            "Non nessuno",
+            "Mai",
+            "Niente"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Non nessuno": "*nessuno* already carries the negative meaning, and there is no verb for *non* to sit next to. When *nessuno* comes before the verb, you do not add *non*.",
+            "Mai": "*mai* means \"never\", so it says nothing about who speaks.",
+            "Niente": "*niente* means \"nothing\", for things. For people, use *nessuno*."
+          },
+          "explanation": "Rule of thumb: a negative word after the verb needs *non* before the verb (*Non parla nessuno*). A negative word before the verb stands alone (*Nessuno parla*).",
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "How much does the coffee cost?",
+          "answers": [
+            "Quanto costa il caffè"
+          ],
+          "bank": [
+            "Quanto",
+            "costa",
+            "il",
+            "caffè",
+            "Quanta",
+            "costano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quanta costa il caffè",
+              "why": "*quanto* is masculine singular here, to match *caffè*, which is masculine."
+            },
+            {
+              "wrong": "Quanto costano il caffè",
+              "why": "One coffee is singular, so the verb is *costa* (it costs), not *costano* (they cost)."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What do you drink?",
+          "answers": [
+            "Che cosa bevi",
+            "Cosa bevi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Chi bevi",
+              "why": "*chi* means \"who\". For things, use *che cosa* or *cosa*."
+            },
+            {
+              "wrong": "Che cosa bevo",
+              "why": "*bevo* means \"I drink\". For \"you\" (tu) the verb is *bevi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Nobody speaks English.",
+          "answers": [
+            "Nessuno parla inglese"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non nessuno parla inglese",
+              "why": "When *nessuno* comes before the verb, it is enough on its own. *non* is only needed when the negative word follows the verb."
+            },
+            {
+              "wrong": "Nessuno parlo inglese",
+              "why": "*nessuno* is treated as one person (he/she), so the verb is *parla*, not *parlo*."
+            }
+          ],
+          "explanation": "Compare *Non parla nessuno*, which also works: negative word after the verb, so *non* comes back."
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Dove lavora Marco?",
+          "answers": [
+            "Where does Marco work"
+          ],
+          "bank": [
+            "Where",
+            "does",
+            "Marco",
+            "work",
+            "who",
+            "do"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non bevo mai il caffè",
+          "answers": [
+            "I never drink coffee",
+            "I don't ever drink coffee",
+            "I do not ever drink coffee",
+            "I never drink the coffee"
+          ],
+          "explanation": "*non ... mai* is one negative idea, \"never\". English uses the one word *never*, so do not translate *non* separately."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Which pizzas do you eat?",
+          "answers": [
+            "Quali pizze mangi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quale pizze mangi",
+              "why": "*pizze* is plural, so you need the plural *quali*."
+            },
+            {
+              "wrong": "Quante pizze mangi",
+              "why": "*quante* means \"how many\". To ask \"which\", use *quali*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "bevo",
+              "en": "I drink"
+            },
+            {
+              "it": "costa",
+              "en": "it costs"
+            },
+            {
+              "it": "Nessuno parla",
+              "en": "Nobody speaks"
+            },
+            {
+              "it": "Non parla nessuno",
+              "en": "Nobody speaks (verb first)"
+            },
+            {
+              "it": "quali",
+              "en": "which (plural)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u7l5",
+      "title": "Questions and negation with essere and avere",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "Are you tired?",
+          "options": [
+            "Sei stanco?",
+            "Hai stanco?",
+            "Sei non stanco?",
+            "Sono stanco?"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Hai stanco?": "Being tired is a state, so Italian uses *essere*, not *avere*. *hai* means \"you have\".",
+            "Sei non stanco?": "*non* is only for negating. A plain question needs no *non*.",
+            "Sono stanco?": "*sono* is \"I am\". To ask someone else, use *sei*."
+          },
+          "explanation": "The question is the statement with a rising voice: *Sei stanco.* becomes *Sei stanco?*. The adjective agrees with the person (*stanca* for a woman)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct sentence",
+          "question": "We don't have the book.",
+          "options": [
+            "Non abbiamo il libro",
+            "Non siamo il libro",
+            "Abbiamo non il libro",
+            "Non abbiamo i libro"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Non siamo il libro": "*siamo* is from *essere* (\"we are\"). Having something uses *avere*: *abbiamo*.",
+            "Abbiamo non il libro": "*non* goes directly before the verb: *non abbiamo*.",
+            "Non abbiamo i libro": "*libro* is singular, so the article is *il*. *i* goes with plurals (*i libri*)."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct question",
+          "question": "Where are you from?",
+          "options": [
+            "Di dove sei?",
+            "Dove di sei?",
+            "Con chi sei?",
+            "Che cosa sei?"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Dove di sei?": "The preposition goes in front of the question word: *di dove*.",
+            "Con chi sei?": "*con chi* means \"with whom\". The question asks where you come from.",
+            "Che cosa sei?": "*che cosa* means \"what\". It does not ask about a place."
+          },
+          "explanation": "*di* before *dove* shows origin, just as *di* means \"of/from\" with a place.",
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the question word",
+          "question": "___ libri leggi? (Which books do you read?)",
+          "options": [
+            "Quali",
+            "Quale",
+            "Chi",
+            "Quanto"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Quale": "*libri* is plural, so you need *quali*.",
+            "Chi": "*chi* means \"who\" and is for people.",
+            "Quanto": "*quanto* means \"how much\", not \"which\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Marco isn't at home.",
+          "answers": [
+            "Marco non è a casa",
+            "Marco non è in casa"
+          ],
+          "bank": [
+            "Marco",
+            "non",
+            "è",
+            "a",
+            "casa",
+            "in",
+            "sono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Marco è non a casa",
+              "why": "*non* goes directly before the verb: *non è*."
+            },
+            {
+              "wrong": "Marco non sono a casa",
+              "why": "*sono* is \"I am\" (or \"they are\"). For Marco (he), the verb is *è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Who has the book?",
+          "answers": [
+            "Chi ha il libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Chi hai il libro",
+              "why": "*chi* takes the he/she form of the verb, so *ha*, not *hai*."
+            },
+            {
+              "wrong": "Chi ha libro",
+              "why": "Italian needs the article here: *il libro*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We don't have the books.",
+          "answers": [
+            "Non abbiamo i libri",
+            "Noi non abbiamo i libri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non abbiamo il libri",
+              "why": "*libri* is plural, so the article is *i*, not *il*."
+            },
+            {
+              "wrong": "Non siamo i libri",
+              "why": "*siamo* is \"we are\". To have something, use *abbiamo*."
+            },
+            {
+              "wrong": "Abbiamo non i libri",
+              "why": "*non* goes directly before the verb: *non abbiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Why are you never tired?",
+          "answers": [
+            "Perché non sei mai stanco",
+            "Perché non sei mai stanca",
+            "Perché tu non sei mai stanco",
+            "Perché tu non sei mai stanca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Perché sei non mai stanco",
+              "why": "*non* goes directly before the verb: *non sei*, then *mai* follows it."
+            },
+            {
+              "wrong": "Perché non sei mai stanchi",
+              "why": "*stanchi* is plural. For one person the adjective is *stanco* or *stanca*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Marco non ha niente",
+          "answers": [
+            "Marco has nothing",
+            "Marco does not have anything"
+          ],
+          "bank": [
+            "Marco",
+            "has",
+            "nothing",
+            "does",
+            "not",
+            "have",
+            "anything"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Quanti amici ha Marco?",
+          "answers": [
+            "How many friends does Marco have",
+            "How many friends has Marco"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Nobody is at home.",
+          "answers": [
+            "Nessuno è a casa",
+            "Nessuno è in casa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non nessuno è a casa",
+              "why": "When *nessuno* comes before the verb, *non* is not added."
+            },
+            {
+              "wrong": "Nessuno sono a casa",
+              "why": "*nessuno* is one person, so the verb is *è*, not *sono*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "non sono",
+              "en": "I am not"
+            },
+            {
+              "it": "non hai",
+              "en": "you don't have"
+            },
+            {
+              "it": "non è",
+              "en": "he/she is not"
+            },
+            {
+              "it": "non abbiamo",
+              "en": "we don't have"
+            },
+            {
+              "it": "non siete",
+              "en": "you (pl.) are not"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "non",
+      "en": "not (goes before the verb)"
+    },
+    {
+      "it": "chi",
+      "en": "who"
+    },
+    {
+      "it": "che cosa / cosa",
+      "en": "what"
+    },
+    {
+      "it": "dove",
+      "en": "where"
+    },
+    {
+      "it": "quando",
+      "en": "when"
+    },
+    {
+      "it": "perché",
+      "en": "why / because"
+    },
+    {
+      "it": "come",
+      "en": "how"
+    },
+    {
+      "it": "quanto / quanta / quanti / quante",
+      "en": "how much / how many"
+    },
+    {
+      "it": "quale / quali",
+      "en": "which"
+    },
+    {
+      "it": "mai",
+      "en": "never"
+    },
+    {
+      "it": "niente",
+      "en": "nothing / anything"
+    },
+    {
+      "it": "nessuno",
+      "en": "nobody / anyone"
+    },
+    {
+      "it": "sì",
+      "en": "yes"
+    },
+    {
+      "it": "no",
+      "en": "no"
+    },
+    {
+      "it": "bene",
+      "en": "well"
+    },
+    {
+      "it": "come stai?",
+      "en": "how are you?"
+    },
+    {
+      "it": "sto bene",
+      "en": "I'm well"
+    },
+    {
+      "it": "caffè",
+      "en": "coffee"
+    },
+    {
+      "it": "bevo / bevi",
+      "en": "I drink / you drink"
+    },
+    {
+      "it": "costa",
+      "en": "it costs"
+    },
+    {
+      "it": "casa",
+      "en": "home, house"
+    },
+    {
+      "it": "amico / amici",
+      "en": "friend / friends (m.)"
+    }
+  ],
+  "glossary": {
+    "non": "not",
+    "no": "no",
+    "sì": "yes",
+    "parlo": "I speak",
+    "parlare": "to speak",
+    "parli": "you speak",
+    "parla": "he/she speaks",
+    "inglese": "English",
+    "italiano": "Italian",
+    "io": "I",
+    "tu": "you (informal)",
+    "lei": "she",
+    "marco": "Marco (a name)",
+    "lavora": "he/she works",
+    "lavoro": "I work",
+    "lavori": "you work",
+    "lavoriamo": "we work",
+    "lavorare": "to work",
+    "a": "in / at / to",
+    "roma": "Rome",
+    "milano": "Milan",
+    "abito": "I live",
+    "abiti": "you live",
+    "abitiamo": "we live",
+    "vivo": "I live",
+    "vivi": "you live",
+    "in": "in",
+    "mangio": "I eat",
+    "mangi": "you eat",
+    "mangia": "he/she eats",
+    "mangiate": "you (pl.) eat",
+    "mangiamo": "we eat",
+    "scrivete": "you (pl.) write",
+    "la": "the (f. sing.)",
+    "il": "the (m. sing.)",
+    "pizza": "pizza",
+    "legge": "he/she reads",
+    "leggo": "I read",
+    "leggi": "you read",
+    "libro": "book",
+    "libri": "books",
+    "noi": "we",
+    "sono": "I am",
+    "stanco": "tired (m.)",
+    "stanca": "tired (f.)",
+    "chi": "who",
+    "che": "what",
+    "cosa": "thing / what",
+    "dove": "where",
+    "quando": "when",
+    "perché": "why / because",
+    "come": "how",
+    "con": "with",
+    "di": "of / from",
+    "sei": "you are",
+    "stai": "you are (well)",
+    "sto": "I am (well)",
+    "bene": "well",
+    "quanti": "how many (m. pl.)",
+    "quanto": "how much (m. sing.)",
+    "quante": "how many (f. pl.)",
+    "quanta": "how much (f. sing.)",
+    "quale": "which (sing.)",
+    "quali": "which (pl.)",
+    "studi": "you study",
+    "amo": "I love",
+    "l'": "the (before a vowel)",
+    "italia": "Italy",
+    "hai": "you have",
+    "vediamo": "we see",
+    "vedo": "I see",
+    "mai": "never",
+    "niente": "nothing / anything",
+    "nessuno": "nobody / anyone",
+    "amiche": "friends (f.)",
+    "costa": "it costs",
+    "caffè": "coffee",
+    "bevo": "I drink",
+    "bevi": "you drink",
+    "pizze": "pizzas",
+    "è": "he/she/it is",
+    "ha": "he/she has",
+    "abbiamo": "we have",
+    "siamo": "we are",
+    "siete": "you (pl.) are",
+    "casa": "home / house",
+    "i": "the (m. pl.)",
+    "amici": "friends (m.)"
+  }
+}
