@@ -1,5 +1,6 @@
 ﻿// node scripts/validate.mjs  -> checks every unit JSON
 import { readdirSync, readFileSync } from 'node:fs'
+import { buildInverse, toItalian } from '../src/invert.ts'
 const dir = new URL('../src/content/units/', import.meta.url)
 const fold = (s) => s.toLowerCase().replace(/[â€™â€˜`]/g, "'").replace(/[.,!?;:"Â«Â»]/g, '').replace(/'\s+/g, "'").replace(/\s+/g, ' ').trim()
 const tokens = (s) => (s.toLowerCase().replace(/\*/g, '').match(/[\p{L}]+'?/gu) ?? [])
@@ -10,6 +11,11 @@ const ids = new Set(), concepts = new Set()
 const files = readdirSync(dir).filter((x) => x.endsWith('.json')).sort()
 const all = files.map((f) => ({ f, u: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) }))
 const gloss = new Set(all.flatMap(({ u }) => Object.keys(u.glossary ?? {}).map((k) => k.toLowerCase())))
+// Same glossary the app builds (src/glossary.ts), inverted for English taps.
+const fullGloss = new Map()
+for (const { u } of all) for (const v of u.vocab ?? []) fullGloss.set(v.it.toLowerCase(), v.en + (v.gender ? ` (${v.gender}.)` : ''))
+for (const { u } of all) for (const [k, v] of Object.entries(u.glossary ?? {})) fullGloss.set(k.toLowerCase(), v)
+const inv = buildInverse(fullGloss)
 for (const { f, u } of all) {
   const U = f
   for (const k of ['id', 'order', 'title', 'summary', 'concept', 'lessons', 'vocab', 'glossary']) if (!u[k]) err(U, `missing ${k}`)
@@ -50,6 +56,12 @@ for (const { f, u } of all) {
         if (e.pairs.length < 4) warn(U, `${w} few pairs`)
         if (new Set(e.pairs.map((p) => p.en)).size !== e.pairs.length) err(U, `${w} duplicate English in pairs`)
       } else err(U, `${w} unknown type`)
+      if (e.type === 'translate' && e.dir === 'en-it') {
+        // Every English word the learner can tap must give an Italian definition.
+        const prefer = e.answers.flatMap((a) => a.toLowerCase().match(/[\p{L}]+'?/gu) ?? [])
+        for (const t of e.source.replace(/\([^)]*\)/g, ' ').match(/[A-Za-z]+(?:['’][A-Za-z]+)*/g) ?? [])
+          if (!toItalian(inv, t, prefer).length) err(U, `${w} no definition for English word "${t}"`)
+      }
       if (e.type !== 'match' && e.type !== 'mc') {
         const it = e.type === 'listen' ? e.text : e.dir === 'it-en' ? e.source : e.answers[0]
         for (const t of tokens(it)) if (!gloss.has(t)) warn(U, `${w} no glossary entry for "${t}"`)

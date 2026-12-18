@@ -51,8 +51,8 @@ export function EnText({ text, prefer }: { text: string; prefer: string[] }) {
   const [open, setOpen] = useState<string | null>(null)
   const nodes = text.split(/(\([^)]*\))/g).flatMap((part, pi) => {
     if (part.startsWith('(')) return [<span key={pi}>{part}</span>]
-    return part.split(/([A-Za-z]+)/g).map((tok, i) => {
-      if (/^[A-Za-z]+$/.test(tok))
+    return part.split(/([A-Za-z]+(?:['’][A-Za-z]+)*)/g).map((tok, i) => {
+      if (/^[A-Za-z]+(?:['’][A-Za-z]+)*$/.test(tok))
         return <button key={`${pi}-${i}`} className="gw" onClick={() => setOpen(open === tok ? null : tok)}>{tok}</button>
       return <span key={`${pi}-${i}`}>{tok}</span>
     })

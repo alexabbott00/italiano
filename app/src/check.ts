@@ -44,12 +44,38 @@ function oneLetterTypo(input: string, target: string): boolean {
   return diffs === 1
 }
 
+const SUBJECT = new Set(['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro'])
+const LEAD = new Set(['e', 'ma', 'mentre', 'perche', 'perché', 'che', 'se', 'quando', 'e poi'])
+
+/**
+ * Italian normally drops subject pronouns. For every accepted answer, also accept
+ * versions with a clause-initial subject pronoun removed ("noi siamo medici" ->
+ * "siamo medici"). Not dropped: pronouns not starting a clause ("anche io"), or
+ * followed by "e" ("io e te"), where the pronoun is not a plain subject.
+ */
+export function withDroppedSubjects(answer: string): string[] {
+  const clauses = answer.split(',')
+  let variants: string[][] = [[]]
+  for (const clause of clauses) {
+    const toks = clause.trim().split(/\s+/)
+    const opts = [clause.trim()]
+    let i = 0
+    while (i < toks.length && LEAD.has(toks[i].toLowerCase())) i++
+    const p = toks[i]?.toLowerCase()
+    if (p && SUBJECT.has(p) && toks[i + 1] && toks[i + 1].toLowerCase() !== 'e')
+      opts.push([...toks.slice(0, i), ...toks.slice(i + 1)].join(' '))
+    variants = variants.flatMap((v) => opts.map((o) => [...v, o]))
+  }
+  return variants.map((v) => v.join(', '))
+}
+
 export function checkText(
   input: string,
-  answers: string[],
+  rawAnswers: string[],
   mistakes: { wrong: string; why: string }[] = [],
 ): Verdict {
-  const canonical = answers[0]
+  const canonical = rawAnswers[0]
+  const answers = [...new Set(rawAnswers.flatMap(withDroppedSubjects))]
   const ci = clean(input)
   const fi = fold(input)
   if (!fi) return { status: 'wrong', canonical }

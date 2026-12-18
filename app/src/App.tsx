@@ -30,6 +30,15 @@ export default function App() {
   const [view, setView] = useState<View>({ k: 'home' })
 
   useEffect(() => { loadProgress().then(setP) }, [])
+
+  // On the home screen, scroll the next lesson's node into view (after loading and after each lesson).
+  const homeReady = view.k === 'home' && p !== null
+  useEffect(() => {
+    if (!homeReady) return
+    const id = requestAnimationFrame(() =>
+      document.querySelector('.node.next')?.scrollIntoView({ block: 'center' }))
+    return () => cancelAnimationFrame(id)
+  }, [homeReady])
   if (!p) return <div className="screen center">Loading…</div>
 
   const update = (np: Progress) => { setP(np); void saveProgress(np) }

@@ -482,7 +482,7 @@ Accepted: le sorelle hanno sete
 ### 12. translate
 Direction: en-it (type)
 Source: We are doctors and they are students (male)
-Accepted: noi siamo medici e loro sono studenti | siamo medici e loro sono studenti | noi siamo medici, loro sono studenti | siamo medici, loro sono studenti
+Accepted: noi siamo medici e loro sono studenti | siamo medici e loro sono studenti | noi siamo medici, loro sono studenti | siamo medici, loro sono studenti | siamo medici e sono studenti | noi siamo medici e sono studenti | siamo medici, sono studenti | noi siamo medici, sono studenti
 - ❌ "noi abbiamo medici e loro hanno studenti" — *abbiamo* and *hanno* mean "have". To say what people are, use *essere*: *siamo* and *sono*.
 - ❌ "noi siamo medici e loro siete studenti" — *siete* is the *voi* form. *Loro* (they) takes *sono*.
 Note: As with *sono medico*, there is no article before a profession: *siamo medici*, not *siamo i medici*.

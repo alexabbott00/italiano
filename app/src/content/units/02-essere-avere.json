@@ -1305,7 +1305,11 @@
             "noi siamo medici e loro sono studenti",
             "siamo medici e loro sono studenti",
             "noi siamo medici, loro sono studenti",
-            "siamo medici, loro sono studenti"
+            "siamo medici, loro sono studenti",
+            "siamo medici e sono studenti",
+            "noi siamo medici e sono studenti",
+            "siamo medici, sono studenti",
+            "noi siamo medici, sono studenti"
           ],
           "mistakes": [
             {
@@ -1481,7 +1485,7 @@
     "italiano": "Italian (m.)",
     "italiana": "Italian (f.)",
     "sonno": "sleep",
-    "paura": "fear",
+    "paura": "fear, afraid",
     "ragione": "reason / being right",
     "dieci": "ten",
     "e": "and",
