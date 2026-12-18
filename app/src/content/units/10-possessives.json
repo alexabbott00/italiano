@@ -1,0 +1,1448 @@
+{
+  "id": "u10",
+  "order": 10,
+  "title": "Possessives: my, your, his, her",
+  "summary": "il mio, la mia, i miei, le mie; family words without the article",
+  "concept": {
+    "id": "possessives",
+    "title": "Possessives: my, your, his, her",
+    "rule": "A possessive agrees in gender and number with the **thing owned**, not with the owner: *il mio libro* (my book, masculine), *la mia casa* (my house, feminine), *i miei libri*, *le mie case*. It normally comes with the article, because the possessive is an adjective and the article is what marks the noun. So *his* and *her* are the same word, **suo/sua**: *il suo libro* is his book or her book, and the context tells you whose. The exception is singular family members with no extra adjective: *mia madre*, *tuo fratello* (no article), but *i miei genitori*, and *loro* always keeps the article: *il loro padre*.",
+    "examples": [
+      {
+        "it": "Questo è **il mio** libro.",
+        "en": "This is my book."
+      },
+      {
+        "it": "**La mia** casa è piccola.",
+        "en": "My house is small."
+      },
+      {
+        "it": "**I miei** amici sono qui.",
+        "en": "My friends are here."
+      },
+      {
+        "it": "**Mia** sorella ha un gatto.",
+        "en": "My sister has a cat. (no article: one family member)"
+      },
+      {
+        "it": "**Il suo** cane è bello.",
+        "en": "His dog / her dog is nice."
+      }
+    ],
+    "compare": "English chooses by the owner (his car, her car). Italian chooses by the thing owned: *la sua macchina* is his car or her car, because *macchina* is feminine. Italian also keeps the article (*il mio libro*, literally \"the my book\"), where English drops it.",
+    "table": {
+      "headers": [
+        "",
+        "m. sing.",
+        "f. sing.",
+        "m. plur.",
+        "f. plur."
+      ],
+      "rows": [
+        [
+          "my",
+          "**il mio**",
+          "**la mia**",
+          "**i miei**",
+          "**le mie**"
+        ],
+        [
+          "your (tu)",
+          "il tuo",
+          "la tua",
+          "i tuoi",
+          "le tue"
+        ],
+        [
+          "his / her",
+          "il suo",
+          "la sua",
+          "i suoi",
+          "le sue"
+        ],
+        [
+          "our",
+          "il nostro",
+          "la nostra",
+          "i nostri",
+          "le nostre"
+        ],
+        [
+          "your (voi)",
+          "il vostro",
+          "la vostra",
+          "i vostri",
+          "le vostre"
+        ],
+        [
+          "their",
+          "il loro",
+          "la loro",
+          "i loro",
+          "le loro"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u10l1",
+      "title": "My: mio, mia, miei, mie",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ libro è qui. (My book is here.)",
+          "options": [
+            "Il mio",
+            "La mia",
+            "I miei",
+            "Le mie"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "La mia": "*libro* is masculine, so the possessive is masculine too: *il mio*.",
+            "I miei": "*I miei* is plural. One book is singular: *il mio*.",
+            "Le mie": "*Le mie* is feminine plural. *Libro* is masculine and singular: *il mio*."
+          },
+          "explanation": "The possessive copies the gender and number of the thing owned (*libro*), not of the owner (you)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ casa è grande. (My house is big.)",
+          "options": [
+            "Il mio",
+            "La mia",
+            "Le mie",
+            "I miei"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Il mio": "*casa* is feminine, so you need *la mia*.",
+            "Le mie": "*Le mie* is plural. One house is singular: *la mia*.",
+            "I miei": "*I miei* is masculine plural. *Casa* is feminine singular: *la mia*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ amici sono italiani. (My friends are Italian.)",
+          "options": [
+            "Il mio",
+            "Le mie",
+            "I miei",
+            "La mia"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Il mio": "*amici* is plural, so singular *il mio* does not fit.",
+            "Le mie": "*Le mie* is for feminine plurals (*le mie amiche*). *Amici* is masculine plural: *i miei*.",
+            "La mia": "*La mia* is feminine singular. *Amici* is masculine plural: *i miei*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ sorelle abitano a Roma. (My sisters live in Rome.)",
+          "options": [
+            "I miei",
+            "La mia",
+            "Il mio",
+            "Le mie"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "I miei": "*Sorelle* is feminine, so *i miei* (masculine) does not fit.",
+            "La mia": "*La mia* is singular. *Sorelle* is plural: *le mie*.",
+            "Il mio": "*Il mio* is masculine singular. *Sorelle* is feminine plural: *le mie*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "My car is red",
+          "answers": [
+            "La mia macchina è rossa"
+          ],
+          "bank": [
+            "mia",
+            "rossa",
+            "rosso",
+            "la",
+            "è",
+            "mio",
+            "mie",
+            "macchina",
+            "il",
+            "le"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il mio macchina è rossa",
+              "why": "*macchina* is feminine: *la mia macchina*, not *il mio*."
+            },
+            {
+              "wrong": "La mia macchina è rosso",
+              "why": "The adjective also agrees with the feminine noun: *rossa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My friends are here (male or mixed)",
+          "answers": [
+            "I miei amici sono qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le mie amici sono qui",
+              "why": "*Amici* is masculine plural, so the possessive is *i miei*. *Le mie* needs a feminine noun."
+            },
+            {
+              "wrong": "Il mio amici sono qui",
+              "why": "*Amici* is plural. Plural masculine is *i miei*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il mio telefono è nuovo",
+          "answers": [
+            "My phone is new",
+            "My telephone is new"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il mio libro",
+              "en": "my book"
+            },
+            {
+              "it": "la mia borsa",
+              "en": "my bag"
+            },
+            {
+              "it": "i miei libri",
+              "en": "my books"
+            },
+            {
+              "it": "le mie borse",
+              "en": "my bags"
+            },
+            {
+              "it": "il mio cane",
+              "en": "my dog"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho ___ chiavi. (I have my keys.)",
+          "options": [
+            "le mie",
+            "i miei",
+            "la mia",
+            "il mio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "i miei": "*Chiavi* is feminine plural, so the possessive is feminine: *le mie*.",
+            "la mia": "*La mia* is singular. *Chiavi* is plural: *le mie*.",
+            "il mio": "*Il mio* is masculine singular. *Chiavi* is feminine plural: *le mie*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "La mia borsa è nuova",
+          "answers": [
+            "My bag is new"
+          ],
+          "bank": [
+            "new",
+            "is",
+            "bag",
+            "my",
+            "she",
+            "the",
+            "your",
+            "old"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ gatto è nero. (My cat is black.)",
+          "options": [
+            "La mia",
+            "Il mio",
+            "I miei",
+            "Le mie"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "La mia": "*gatto* ends in -o and is masculine: *il mio gatto*.",
+            "I miei": "One cat is singular: *il mio*.",
+            "Le mie": "One male cat is masculine singular: *il mio*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My bags are new",
+          "answers": [
+            "Le mie borse sono nuove"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I miei borse sono nuove",
+              "why": "*Borse* is feminine plural: *le mie borse*."
+            },
+            {
+              "wrong": "La mia borse sono nuove",
+              "why": "*Borse* is plural, so *le mie*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u10l2",
+      "title": "Your: tuo, tua, tuoi, tue",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ libro è sul tavolo. (Your book is on the table.)",
+          "options": [
+            "La tua",
+            "I tuoi",
+            "Il tuo",
+            "Le tue"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "La tua": "*libro* is masculine: *il tuo*.",
+            "I tuoi": "*I tuoi* is plural. One book is singular: *il tuo*.",
+            "Le tue": "*Le tue* is feminine plural. *Libro* is masculine singular: *il tuo*."
+          },
+          "explanation": "Same pattern as *mio*: only the ending changes with the thing owned. *Tuo* is for one person you call *tu*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ macchina è nuova? (Is your car new?)",
+          "options": [
+            "Il tuo",
+            "Le tue",
+            "I tuoi",
+            "La tua"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Il tuo": "*macchina* is feminine: *la tua*.",
+            "Le tue": "*Le tue* is plural. One car is singular: *la tua*.",
+            "I tuoi": "*I tuoi* is masculine plural. *Macchina* is feminine singular: *la tua*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ figli sono grandi. (Your children are big.)",
+          "options": [
+            "I tuoi",
+            "Il tuo",
+            "Le tue",
+            "La tua"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Il tuo": "*figli* is plural, so you need a plural possessive.",
+            "Le tue": "*Figli* (children, or sons) is masculine plural: *i tuoi*.",
+            "La tua": "*La tua* is feminine singular. *Figli* is masculine plural: *i tuoi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ amiche sono qui. (Your friends are here, all women.)",
+          "options": [
+            "I tuoi",
+            "Le tue",
+            "La tua",
+            "Il tuo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "I tuoi": "*Amiche* is feminine, so *le tue*.",
+            "La tua": "*La tua* is singular. *Amiche* is plural: *le tue*.",
+            "Il tuo": "*Il tuo* is masculine singular. *Amiche* is feminine plural: *le tue*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Your house is big",
+          "answers": [
+            "La tua casa è grande"
+          ],
+          "bank": [
+            "tua",
+            "grande",
+            "mia",
+            "la",
+            "è",
+            "tuo",
+            "tue",
+            "casa",
+            "il",
+            "le"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il tuo casa è grande",
+              "why": "*casa* is feminine: *la tua casa*."
+            },
+            {
+              "wrong": "La mia casa è grande",
+              "why": "*mia* means my. For your it is *tua*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Your keys are here",
+          "answers": [
+            "Le tue chiavi sono qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I tuoi chiavi sono qui",
+              "why": "*Chiavi* is feminine plural, so *le tue*, not *i tuoi*."
+            },
+            {
+              "wrong": "Le tuoi chiavi sono qui",
+              "why": "The article and possessive both need the feminine plural: *le tue*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "La tua amica è italiana",
+          "answers": [
+            "Your friend is Italian"
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ cane è bello. (His dog is nice.)",
+          "options": [
+            "La sua",
+            "Il tuo",
+            "Il suo",
+            "I suoi"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "La sua": "*cane* is masculine: *il suo*. The gender comes from the dog, not from the owner.",
+            "Il tuo": "*Tuo* means your. His (or her) is *suo*.",
+            "I suoi": "*I suoi* is plural. One dog is singular: *il suo*."
+          },
+          "showHint": true,
+          "explanation": "*Suo* means his or her. The gender of *suo/sua* follows the thing owned, not whether the owner is a man or a woman."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Maria ama ___ casa. (Maria loves her house.)",
+          "options": [
+            "il suo",
+            "la tua",
+            "le sue",
+            "la sua"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "il suo": "*casa* is feminine, so *la sua*. It does not matter that Maria is a woman: the word copies *casa*.",
+            "la tua": "*Tua* means your. For her house it is *sua*.",
+            "le sue": "*Le sue* is plural. One house is singular: *la sua*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il tuo libro",
+              "en": "your book"
+            },
+            {
+              "it": "la tua borsa",
+              "en": "your bag"
+            },
+            {
+              "it": "i tuoi amici",
+              "en": "your friends"
+            },
+            {
+              "it": "le tue chiavi",
+              "en": "your keys"
+            },
+            {
+              "it": "il suo gatto",
+              "en": "his/her cat"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Her sister is Italian",
+          "answers": [
+            "Sua sorella è italiana"
+          ],
+          "bank": [
+            "è",
+            "italiana",
+            "italiano",
+            "la",
+            "sorella",
+            "sua",
+            "tua"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La sua sorella è italiana",
+              "why": "A single family member with no adjective drops the article: *sua sorella*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "His books are new",
+          "answers": [
+            "I suoi libri sono nuovi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le sue libri sono nuovi",
+              "why": "*Libri* is masculine plural: *i suoi*, not *le sue*."
+            },
+            {
+              "wrong": "Il suo libri sono nuovi",
+              "why": "*Libri* is plural: *i suoi libri*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u10l3",
+      "title": "Our, your (plural), their: nostro, vostro, loro",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ casa è in centro. (Our house is in the centre.)",
+          "options": [
+            "La nostra",
+            "Il nostro",
+            "Le nostre",
+            "I nostri"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Il nostro": "*casa* is feminine: *la nostra*.",
+            "Le nostre": "*Le nostre* is plural. One house is singular: *la nostra*.",
+            "I nostri": "*I nostri* is masculine plural. *Casa* is feminine singular: *la nostra*."
+          },
+          "explanation": "*Nostro* has four forms like an ordinary adjective ending in -o: nostro, nostra, nostri, nostre."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ amici abitano a Milano. (Our friends live in Milan.)",
+          "options": [
+            "Le nostre",
+            "I nostri",
+            "Il nostro",
+            "La nostra"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Le nostre": "*Amici* is masculine plural: *i nostri*.",
+            "Il nostro": "*Il nostro* is singular. *Amici* is plural.",
+            "La nostra": "*La nostra* is feminine singular. *Amici* is masculine plural: *i nostri*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ figlio è a scuola. (Your son is at school, you are talking to several people.)",
+          "options": [
+            "Il tuo",
+            "La vostra",
+            "Il vostro",
+            "I vostri"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Il tuo": "*Tuo* is for one person. For several people you need *vostro*.",
+            "La vostra": "*figlio* is masculine: *il vostro*.",
+            "I vostri": "*I vostri* is plural. One son is singular: *il vostro*."
+          },
+          "explanation": "*Vostro* is the possessive of *voi*, like *tuo* is for *tu*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro vendono ___ casa. (They sell their house.)",
+          "options": [
+            "la sua",
+            "il loro",
+            "le loro",
+            "la loro"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "la sua": "*Suo* is for one owner. Several owners take *loro*.",
+            "il loro": "*casa* is feminine: *la loro*.",
+            "le loro": "*Le loro* is plural. One house is singular: *la loro*."
+          },
+          "explanation": "*Loro* never changes: *il loro, la loro, i loro, le loro*. Only the article changes."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Our car is new",
+          "answers": [
+            "La nostra macchina è nuova"
+          ],
+          "bank": [
+            "nostro",
+            "nostra",
+            "il",
+            "la",
+            "nuova",
+            "le",
+            "è",
+            "vostra",
+            "macchina"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il nostro macchina è nuova",
+              "why": "*macchina* is feminine: *la nostra*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Their friends are Italian",
+          "answers": [
+            "I loro amici sono italiani"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I suoi amici sono italiani",
+              "why": "*Suoi* means his or her. For several owners (they) you use *loro*."
+            },
+            {
+              "wrong": "Le loro amici sono italiani",
+              "why": "*Amici* is masculine plural: *i loro*, not *le loro*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il vostro cane è nero",
+          "answers": [
+            "Your dog is black"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il nostro libro",
+              "en": "our book"
+            },
+            {
+              "it": "la vostra casa",
+              "en": "your house (voi)"
+            },
+            {
+              "it": "i loro amici",
+              "en": "their friends"
+            },
+            {
+              "it": "le nostre borse",
+              "en": "our bags"
+            },
+            {
+              "it": "la loro macchina",
+              "en": "their car"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ genitori sono simpatici. (Their parents are nice.)",
+          "options": [
+            "I loro",
+            "Le loro",
+            "I suoi",
+            "Il loro"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Le loro": "*Genitori* is masculine plural: *i loro*.",
+            "I suoi": "There are several owners (they), so *loro*, not *suoi*.",
+            "Il loro": "*Genitori* is plural: *i loro*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Our bags are new",
+          "answers": [
+            "Le nostre borse sono nuove"
+          ],
+          "mistakes": [
+            {
+              "wrong": "I nostri borse sono nuove",
+              "why": "*Borse* is feminine plural: *le nostre*."
+            },
+            {
+              "wrong": "Le nostra borse sono nuove",
+              "why": "The possessive must also be plural: *nostre*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Your children are here (you all)",
+          "answers": [
+            "I vostri figli sono qui"
+          ],
+          "bank": [
+            "vostre",
+            "vostri",
+            "le",
+            "i",
+            "qui",
+            "nostri",
+            "sono",
+            "tuoi",
+            "figli"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le vostre figli sono qui",
+              "why": "*Figli* is masculine plural: *i vostri*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi parliamo con ___ amici. (We speak with our friends.)",
+          "options": [
+            "le nostre",
+            "i nostri",
+            "il nostro",
+            "i miei"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "le nostre": "Male or mixed friends are masculine plural: *i nostri*.",
+            "il nostro": "One friend would be *il nostro amico*. Here *amici* is plural.",
+            "i miei": "*Miei* is my. We (noi) speak with *our* friends: *i nostri*."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u10l4",
+      "title": "Family: no article for one relative",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ madre è italiana. (My mother is Italian.)",
+          "options": [
+            "La mia",
+            "Il mio",
+            "Mia",
+            "Mio"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "La mia": "With one singular family member and no other adjective, Italian drops the article: *mia madre*.",
+            "Il mio": "*madre* is feminine: *mia*, and no article is needed.",
+            "Mio": "*Madre* is feminine, so *mia*, not *mio*."
+          },
+          "showHint": true,
+          "explanation": "The article is dropped only for a singular relative with no extra adjective: *mia madre*, but *la mia mamma* (affectionate form) and *la mia sorella maggiore* (with an adjective)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ fratello abita a Napoli. (My brother lives in Naples.)",
+          "options": [
+            "Il mio",
+            "Mia",
+            "I miei",
+            "Mio"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Il mio": "A singular relative takes no article: *mio fratello*.",
+            "Mia": "*Fratello* is masculine: *mio*.",
+            "I miei": "One brother is singular: *mio fratello*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ fratelli abitano a Napoli. (My brothers live in Naples.)",
+          "options": [
+            "I miei",
+            "Miei",
+            "Mio",
+            "Le mie"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Miei": "With plural relatives the article comes back: *i miei fratelli*.",
+            "Mio": "Plural relatives need a plural possessive and the article: *i miei*.",
+            "Le mie": "*Fratelli* is masculine plural: *i miei*."
+          },
+          "showHint": true,
+          "explanation": "In the plural the article returns: *i miei genitori, le mie sorelle*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ sorella piccola ha dieci anni. (My little sister is ten.)",
+          "options": [
+            "Mia",
+            "La mia",
+            "Il mio",
+            "Le mie"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Mia": "When there is an extra adjective (*piccola*), the article stays: *la mia sorella piccola*.",
+            "Il mio": "*Sorella* is feminine: *la mia*.",
+            "Le mie": "One sister is singular: *la mia*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ padre è medico. (Their father is a doctor.)",
+          "options": [
+            "Loro",
+            "Suo",
+            "Il loro",
+            "I loro"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Loro": "*Loro* is the exception: it keeps the article even with one relative: *il loro padre*.",
+            "Suo": "*Suo* means his or her. For several owners you need *loro*.",
+            "I loro": "One father is singular: *il loro padre*."
+          },
+          "showHint": true,
+          "explanation": "*Loro* always keeps the article, even with a single relative: *il loro padre*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "My sister is a doctor",
+          "answers": [
+            "Mia sorella è medico"
+          ],
+          "bank": [
+            "medico",
+            "è",
+            "sorella",
+            "mia",
+            "medica",
+            "sua",
+            "mio",
+            "la"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La mia sorella è medico",
+              "why": "One relative, no extra adjective: drop the article. *Mia sorella*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My parents are Italian",
+          "answers": [
+            "I miei genitori sono italiani"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Miei genitori sono italiani",
+              "why": "With plural relatives, keep the article: *i miei genitori*."
+            },
+            {
+              "wrong": "Mio genitori sono italiani",
+              "why": "*Genitori* is plural: *i miei genitori*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Your brother is nice (tu)",
+          "answers": [
+            "Tuo fratello è simpatico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il tuo fratello è simpatico",
+              "why": "One brother, no adjective before the noun: no article. *Tuo fratello*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Mia madre è simpatica",
+          "answers": [
+            "My mother is nice"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mia madre",
+              "en": "my mother"
+            },
+            {
+              "it": "mio padre",
+              "en": "my father"
+            },
+            {
+              "it": "i miei genitori",
+              "en": "my parents"
+            },
+            {
+              "it": "le mie sorelle",
+              "en": "my sisters"
+            },
+            {
+              "it": "tuo fratello",
+              "en": "your brother"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Our parents live in Rome",
+          "answers": [
+            "I nostri genitori abitano a Roma"
+          ],
+          "bank": [
+            "nostri",
+            "a",
+            "le",
+            "i",
+            "abitano",
+            "nostro",
+            "loro",
+            "genitori",
+            "roma",
+            "in"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Nostri genitori abitano a Roma",
+              "why": "Plural relatives keep the article: *i nostri genitori*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Maria ama ___ famiglia. (Maria loves her family.)",
+          "options": [
+            "sua",
+            "il suo",
+            "la loro",
+            "la sua"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sua": "*Famiglia* is one word for the whole family, not a single relative, so it keeps the article: *la sua famiglia*.",
+            "il suo": "*famiglia* is feminine: *la sua*.",
+            "la loro": "Maria is one owner, so *sua*, not *loro*."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u10l5",
+      "title": "Mixed practice: whose is it?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questa è ___ borsa. (This is my bag.)",
+          "options": [
+            "la mia",
+            "il mio",
+            "le mie",
+            "mia"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il mio": "*borsa* is feminine: *la mia*.",
+            "le mie": "*Le mie* is plural. One bag is singular: *la mia*.",
+            "mia": "Only a singular relative drops the article. *Borsa* is an object, so *la mia*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quella è ___ macchina. (That is her car.)",
+          "options": [
+            "il suo",
+            "la sua",
+            "la tua",
+            "la loro"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "il suo": "*Macchina* is feminine: *la sua*. The gender follows the car, not the woman.",
+            "la tua": "*Tua* means your. For her car it is *sua*.",
+            "la loro": "*Loro* is for several owners. One woman takes *sua*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questi sono ___ libri. (These are our books.)",
+          "options": [
+            "le nostre",
+            "il nostro",
+            "i nostri",
+            "i loro"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "le nostre": "*Libri* is masculine plural: *i nostri*.",
+            "il nostro": "*Libri* is plural.",
+            "i loro": "*Loro* means their. We (noi) own them: *nostri*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Dove sono ___ chiavi? (Where are your keys? You speak to one person.)",
+          "options": [
+            "i tuoi",
+            "le vostre",
+            "la tua",
+            "le tue"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "i tuoi": "*Chiavi* is feminine plural: *le tue*.",
+            "le vostre": "*Vostre* is for several people. One person takes *tue*.",
+            "la tua": "*La tua* is singular. *Chiavi* is plural: *le tue*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "My brother has a dog",
+          "answers": [
+            "Mio fratello ha un cane"
+          ],
+          "bank": [
+            "mia",
+            "fratello",
+            "il",
+            "mio",
+            "cane",
+            "cani",
+            "un",
+            "una",
+            "ha"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il mio fratello ha un cane",
+              "why": "One relative, no adjective: no article. *Mio fratello*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Their house is big",
+          "answers": [
+            "La loro casa è grande"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La sua casa è grande",
+              "why": "*Sua* is for one owner. Several owners (they) take *loro*."
+            },
+            {
+              "wrong": "Loro casa è grande",
+              "why": "*Loro* is the exception: it keeps the article. *La loro casa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Our parents have a house in Milan",
+          "answers": [
+            "I nostri genitori hanno una casa a Milano"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Nostri genitori hanno una casa a Milano",
+              "why": "Plural relatives keep the article: *i nostri genitori*."
+            },
+            {
+              "wrong": "I nostri genitori hanno una casa in Milano",
+              "why": "Cities take *a*: *a Milano*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "La loro macchina è nuova",
+          "answers": [
+            "Their car is new"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "i miei amici",
+              "en": "my friends"
+            },
+            {
+              "it": "la sua casa",
+              "en": "his/her house"
+            },
+            {
+              "it": "le nostre borse",
+              "en": "our bags"
+            },
+            {
+              "it": "il vostro cane",
+              "en": "your dog (voi)"
+            },
+            {
+              "it": "mia madre",
+              "en": "my mother"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I speak with my friends",
+          "answers": [
+            "Parlo con i miei amici"
+          ],
+          "bank": [
+            "mie",
+            "con",
+            "le",
+            "parlo",
+            "amici",
+            "mangio",
+            "miei",
+            "tuoi",
+            "i"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Parlo con miei amici",
+              "why": "The article is still needed with plural people: *i miei amici*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco e Anna vendono ___ casa. (Marco and Anna sell their house.)",
+          "options": [
+            "la loro",
+            "la sua",
+            "il loro",
+            "le loro"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "la sua": "Two owners, so *loro*, not *sua*.",
+            "il loro": "*casa* is feminine: *la loro*.",
+            "le loro": "One house is singular: *la loro*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My friend (male) is here and her friend (female) is here",
+          "answers": [
+            "Il mio amico è qui e la sua amica è qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il mio amica è qui e la sua amica è qui",
+              "why": "*Amico* is a man, so *il mio amico*. *Amica* is the feminine form."
+            },
+            {
+              "wrong": "Il mio amico è qui e il suo amica è qui",
+              "why": "*Amica* is feminine: *la sua amica*. The possessive copies the friend, not the owner."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "mio",
+      "en": "my (m.)"
+    },
+    {
+      "it": "mia",
+      "en": "my (f.)"
+    },
+    {
+      "it": "miei",
+      "en": "my (m. pl.)"
+    },
+    {
+      "it": "mie",
+      "en": "my (f. pl.)"
+    },
+    {
+      "it": "tuo",
+      "en": "your (m.)"
+    },
+    {
+      "it": "tua",
+      "en": "your (f.)"
+    },
+    {
+      "it": "tuoi",
+      "en": "your (m. pl.)"
+    },
+    {
+      "it": "tue",
+      "en": "your (f. pl.)"
+    },
+    {
+      "it": "suo",
+      "en": "his/her (m.)"
+    },
+    {
+      "it": "sua",
+      "en": "his/her (f.)"
+    },
+    {
+      "it": "suoi",
+      "en": "his/her (m. pl.)"
+    },
+    {
+      "it": "sue",
+      "en": "his/her (f. pl.)"
+    },
+    {
+      "it": "nostro",
+      "en": "our"
+    },
+    {
+      "it": "vostro",
+      "en": "your (voi)"
+    },
+    {
+      "it": "loro",
+      "en": "their"
+    },
+    {
+      "it": "padre",
+      "en": "father",
+      "gender": "m",
+      "plural": "padri"
+    },
+    {
+      "it": "madre",
+      "en": "mother",
+      "gender": "f",
+      "plural": "madri"
+    },
+    {
+      "it": "genitori",
+      "en": "parents",
+      "gender": "m"
+    },
+    {
+      "it": "famiglia",
+      "en": "family",
+      "gender": "f",
+      "plural": "famiglie"
+    },
+    {
+      "it": "figlio",
+      "en": "son",
+      "gender": "m",
+      "plural": "figli"
+    },
+    {
+      "it": "borsa",
+      "en": "bag",
+      "gender": "f",
+      "plural": "borse"
+    },
+    {
+      "it": "chiave",
+      "en": "key",
+      "gender": "f",
+      "plural": "chiavi"
+    },
+    {
+      "it": "telefono",
+      "en": "phone",
+      "gender": "m",
+      "plural": "telefoni"
+    },
+    {
+      "it": "cane",
+      "en": "dog",
+      "gender": "m",
+      "plural": "cani"
+    },
+    {
+      "it": "gatto",
+      "en": "cat",
+      "gender": "m",
+      "plural": "gatti"
+    },
+    {
+      "it": "macchina",
+      "en": "car",
+      "gender": "f",
+      "plural": "macchine"
+    }
+  ],
+  "glossary": {
+    "ama": "loves",
+    "bello": "nice, beautiful",
+    "borsa": "bag",
+    "borse": "bags",
+    "centro": "centre",
+    "chiave": "key",
+    "chiavi": "keys",
+    "famiglia": "family",
+    "figli": "children, sons",
+    "figlio": "son",
+    "fratelli": "brothers",
+    "genitori": "parents",
+    "italiani": "Italian (m. pl.)",
+    "loro": "they, their",
+    "madre": "mother",
+    "maria": "Maria",
+    "mia": "my (f.)",
+    "mie": "my (f. pl.)",
+    "miei": "my (m. pl.)",
+    "mio": "my (m.)",
+    "napoli": "Naples",
+    "nostra": "our (f.)",
+    "nostre": "our (f. pl.)",
+    "nostri": "our (m. pl.)",
+    "nostro": "our (m.)",
+    "padre": "father",
+    "quella": "that (f.)",
+    "questa": "this (f.)",
+    "questi": "these",
+    "questo": "this (m.)",
+    "qui": "here",
+    "sua": "his/her (f.)",
+    "sue": "his/her (f. pl.)",
+    "suo": "his/her (m.)",
+    "suoi": "his/her (m. pl.)",
+    "telefono": "phone",
+    "tua": "your (f.)",
+    "tue": "your (f. pl.)",
+    "tuo": "your (m.)",
+    "tuoi": "your (m. pl.)",
+    "vostra": "your (voi, f.)",
+    "vostri": "your (voi, m. pl.)",
+    "vostro": "your (voi, m.)"
+  }
+}

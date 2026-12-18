@@ -1,0 +1,1396 @@
+{
+  "id": "u11",
+  "order": 11,
+  "title": "Reflexive verbs: my daily routine",
+  "summary": "mi chiamo, mi alzo, ti vesti; the little word before the verb",
+  "concept": {
+    "id": "reflexive-verbs",
+    "title": "Reflexive verbs: my daily routine",
+    "rule": "A reflexive verb is one where the action comes back to the person doing it. In Italian you can spot it by the infinitive ending in **-si** (*alzarsi*, *lavarsi*) and by a small word before the verb that matches the subject: **mi, ti, si, ci, vi, si**. Italian treats getting up, washing and dressing as things you do *to yourself*, so it says *mi alzo* (I raise myself) where English just says \"I get up\". The endings are the normal -are/-ere/-ire ones; the only new thing is that little word, and it comes right before the verb.",
+    "examples": [
+      {
+        "it": "**Mi chiamo** Anna.",
+        "en": "My name is Anna. (literally: I call myself Anna)"
+      },
+      {
+        "it": "**Ti svegli** presto.",
+        "en": "You wake up early."
+      },
+      {
+        "it": "Marco **si alza** alle sette.",
+        "en": "Marco gets up at seven."
+      },
+      {
+        "it": "**Ci vestiamo** e andiamo al lavoro.",
+        "en": "We get dressed and go to work."
+      },
+      {
+        "it": "Loro **si divertono**.",
+        "en": "They have fun."
+      }
+    ],
+    "compare": "English hides the \"myself\": I get up, I wash, I get dressed. Italian says it out loud: *mi alzo, mi lavo, mi vesto*. And where English says \"my name is\", Italian says \"I call myself\": *mi chiamo*.",
+    "table": {
+      "headers": [
+        "",
+        "alzarsi (get up)",
+        "vestirsi (get dressed)"
+      ],
+      "rows": [
+        [
+          "io",
+          "**mi** alzo",
+          "**mi** vesto"
+        ],
+        [
+          "tu",
+          "**ti** alzi",
+          "**ti** vesti"
+        ],
+        [
+          "lui/lei",
+          "**si** alza",
+          "**si** veste"
+        ],
+        [
+          "noi",
+          "**ci** alziamo",
+          "**ci** vestiamo"
+        ],
+        [
+          "voi",
+          "**vi** alzate",
+          "**vi** vestite"
+        ],
+        [
+          "loro",
+          "**si** alzano",
+          "**si** vestono"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u11l1",
+      "title": "Mi chiamo: chiamarsi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ Marco. (My name is Marco.)",
+          "options": [
+            "chiamo",
+            "mi chiamo",
+            "ti chiami",
+            "si chiama"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "chiamo": "The reflexive verb needs *mi*: *mi chiamo*. Without it you would be calling someone else.",
+            "ti chiami": "*ti chiami* goes with *tu* (your name is). With *io* it is *mi chiamo*.",
+            "si chiama": "*si chiama* goes with lui/lei. With *io* it is *mi chiamo*."
+          },
+          "explanation": "*Chiamarsi* literally means \"to call oneself\": *mi chiamo Marco* = \"I call myself Marco\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ Anna? (Is your name Anna?)",
+          "options": [
+            "mi chiami",
+            "si chiama",
+            "ti chiami",
+            "ti chiama"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "mi chiami": "*mi* goes with *io*. With *tu* the little word is *ti*.",
+            "si chiama": "*si chiama* is lui/lei. With *tu* it is *ti chiami*.",
+            "ti chiama": "*Chiama* is the lui/lei ending. With *tu* it is *ti chiami*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ Giulia. (Her name is Giulia.)",
+          "options": [
+            "ti chiama",
+            "si chiami",
+            "mi chiama",
+            "si chiama"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "ti chiama": "*ti* goes with *tu*. For lui/lei it is *si*.",
+            "si chiami": "The ending *-i* is for *tu*. For lei it is *-a*: *si chiama*.",
+            "mi chiama": "*mi* goes with *io*. For lei it is *si chiama*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ Rossi. (Our surname is Rossi.)",
+          "options": [
+            "ci chiamiamo",
+            "si chiamano",
+            "ci chiamate",
+            "mi chiamiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "si chiamano": "*si chiamano* is for *loro*. With *noi* it is *ci chiamiamo*.",
+            "ci chiamate": "*chiamate* is the *voi* ending. With *noi* it is *chiamiamo*.",
+            "mi chiamiamo": "*mi* goes with *io*. With *noi* it is *ci*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "My name is Luca",
+          "answers": [
+            "Mi chiamo Luca"
+          ],
+          "bank": [
+            "ti",
+            "chiami",
+            "si",
+            "mi",
+            "chiamo",
+            "luca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Chiamo Luca",
+              "why": "You need *mi*: *mi chiamo*. Without it the verb means \"I call Luca\"."
+            },
+            {
+              "wrong": "Mi chiami Luca",
+              "why": "*chiami* is the *tu* ending. With *io* it is *chiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What is your name? (tu)",
+          "answers": [
+            "Come ti chiami"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Come chiami",
+              "why": "You need *ti*: *come ti chiami*."
+            },
+            {
+              "wrong": "Come si chiami",
+              "why": "*si* is for lui/lei. With *tu* use *ti*."
+            }
+          ],
+          "explanation": "The question word is *come* (\"how\"): \"How do you call yourself?\""
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Come ti chiami",
+          "answers": [
+            "What is your name",
+            "What's your name"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "His name is Paolo",
+          "answers": [
+            "Si chiama Paolo",
+            "Lui si chiama Paolo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ti chiama Paolo",
+              "why": "*ti* is for *tu*. For lui it is *si chiama*."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi chiamo",
+              "en": "my name is"
+            },
+            {
+              "it": "ti chiami",
+              "en": "your name is"
+            },
+            {
+              "it": "si chiama",
+              "en": "his/her name is"
+            },
+            {
+              "it": "ci chiamiamo",
+              "en": "our names are"
+            },
+            {
+              "it": "si chiamano",
+              "en": "their names are"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ Bianchi. (Their surname is Bianchi.)",
+          "options": [
+            "si chiama",
+            "si chiamano",
+            "ci chiamano",
+            "vi chiamate"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "si chiama": "*si chiama* is one person. *Loro* is several: *si chiamano*.",
+            "ci chiamano": "*ci* goes with *noi*. With *loro* it is *si*.",
+            "vi chiamate": "*vi chiamate* is for *voi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Their names are Anna and Marco",
+          "answers": [
+            "Si chiamano Anna e Marco"
+          ],
+          "bank": [
+            "e",
+            "anna",
+            "chiamano",
+            "si",
+            "chiamiamo",
+            "ci",
+            "chiama",
+            "marco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Si chiama Anna e Marco",
+              "why": "Two people, so the verb is plural: *si chiamano*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ Maria e Luca? (Are your names Maria and Luca?)",
+          "options": [
+            "ti chiamate",
+            "si chiamano",
+            "vi chiamate",
+            "vi chiamiamo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "ti chiamate": "*ti* is for one person. With *voi* it is *vi*.",
+            "si chiamano": "That is *loro*. With *voi* it is *vi chiamate*.",
+            "vi chiamiamo": "*chiamiamo* is the *noi* ending. For *voi* it is *chiamate*."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u11l2",
+      "title": "Svegliarsi and alzarsi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ alle sette. (I wake up at seven.)",
+          "options": [
+            "sveglio",
+            "ti svegli",
+            "si sveglia",
+            "mi sveglio"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sveglio": "Without *mi* the verb would mean \"I wake someone else up\". You need the reflexive word: *mi sveglio*.",
+            "ti svegli": "*ti svegli* is the *tu* form. With *io* it is *mi sveglio*.",
+            "si sveglia": "*si sveglia* is lui/lei. With *io* it is *mi sveglio*."
+          },
+          "explanation": "Plain *svegliare* means to wake someone up. *Svegliarsi* means to wake up yourself."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ presto. (You get up early.)",
+          "options": [
+            "ti alzi",
+            "mi alzo",
+            "si alza",
+            "ti alza"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mi alzo": "*mi alzo* is for *io*. With *tu*: *ti alzi*.",
+            "si alza": "*si alza* is lui/lei. With *tu*: *ti alzi*.",
+            "ti alza": "The ending is wrong: *tu* takes *-i*, so *ti alzi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco ___ tardi. (Marco wakes up late.)",
+          "options": [
+            "ti svegli",
+            "si sveglia",
+            "si svegliano",
+            "mi sveglia"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ti svegli": "*ti svegli* is for *tu*. Marco is *lui*: *si sveglia*.",
+            "si svegliano": "*si svegliano* is for several people. Marco is one person: *si sveglia*.",
+            "mi sveglia": "*mi* is for *io*. Marco takes *si*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ alle otto. (We get up at eight.)",
+          "options": [
+            "si alzano",
+            "vi alzate",
+            "ci alziamo",
+            "mi alziamo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "si alzano": "That is *loro*. With *noi* it is *ci alziamo*.",
+            "vi alzate": "That is *voi*. With *noi* it is *ci alziamo*.",
+            "mi alziamo": "*mi* is for *io*. For *noi* it is *ci*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I wake up early",
+          "answers": [
+            "Mi sveglio presto"
+          ],
+          "bank": [
+            "alzo",
+            "mi",
+            "presto",
+            "sveglia",
+            "sveglio",
+            "tardi",
+            "ti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sveglio presto",
+              "why": "The reflexive *mi* is missing: *mi sveglio presto*."
+            },
+            {
+              "wrong": "Mi sveglia presto",
+              "why": "*sveglia* is the lui/lei ending. With *io* it is *sveglio*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She gets up at seven",
+          "answers": [
+            "Si alza alle sette",
+            "Lei si alza alle sette"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Si alzi alle sette",
+              "why": "For lei the ending is *-a*: *si alza*."
+            },
+            {
+              "wrong": "Alza alle sette",
+              "why": "You need the reflexive word *si*: *si alza*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ti alzi presto?",
+          "answers": [
+            "Do you get up early",
+            "Are you getting up early",
+            "Do you get up early?"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi sveglio",
+              "en": "I wake up"
+            },
+            {
+              "it": "ti alzi",
+              "en": "you get up"
+            },
+            {
+              "it": "si sveglia",
+              "en": "he/she wakes up"
+            },
+            {
+              "it": "ci alziamo",
+              "en": "we get up"
+            },
+            {
+              "it": "si alzano",
+              "en": "they get up"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ alle sei? (Do you all wake up at six?)",
+          "options": [
+            "ti svegli",
+            "si svegliano",
+            "ci svegliamo",
+            "vi svegliate"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "ti svegli": "That is for one person (*tu*). With *voi* it is *vi svegliate*.",
+            "si svegliano": "That is *loro*. With *voi*: *vi svegliate*.",
+            "ci svegliamo": "That is *noi*. With *voi*: *vi svegliate*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We get up late",
+          "answers": [
+            "Ci alziamo tardi"
+          ],
+          "bank": [
+            "alzano",
+            "alziamo",
+            "ci",
+            "mi",
+            "presto",
+            "si",
+            "tardi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Alziamo tardi",
+              "why": "You need *ci*: *ci alziamo tardi*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ alle sette e mezza. (They get up at half past seven.)",
+          "options": [
+            "si alzano",
+            "si alza",
+            "ci alzano",
+            "vi alzano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "si alza": "That is one person. *Loro* is several: *si alzano*.",
+            "ci alzano": "*ci* is for *noi*. With *loro* it is *si*.",
+            "vi alzano": "*vi* is for *voi*. With *loro* it is *si*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They wake up early",
+          "answers": [
+            "Si svegliano presto",
+            "Loro si svegliano presto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Si sveglia presto",
+              "why": "*Loro* is plural: *si svegliano*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11l3",
+      "title": "Lavarsi and vestirsi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ la mattina. (I wash in the morning.)",
+          "options": [
+            "lavo",
+            "mi lavo",
+            "ti lavi",
+            "si lava"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "lavo": "Without *mi* it means washing something else. For yourself: *mi lavo*.",
+            "ti lavi": "That is the *tu* form: *ti lavi*. With *io* it is *mi lavo*.",
+            "si lava": "That is lui/lei. With *io* it is *mi lavo*."
+          },
+          "explanation": "*Lavare* is to wash something (*lavo la macchina*). *Lavarsi* is to wash yourself."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ in fretta. (You get dressed in a hurry.)",
+          "options": [
+            "mi vesto",
+            "si veste",
+            "ti vesti",
+            "ti vesto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "mi vesto": "*mi vesto* is for *io*. With *tu*: *ti vesti*.",
+            "si veste": "*si veste* is lui/lei. With *tu*: *ti vesti*.",
+            "ti vesto": "The ending is for *io*. With *tu*: *-i*, so *ti vesti*."
+          },
+          "explanation": "*Vestirsi* is an -ire verb, so *tu* ends in *-i* and *lui/lei* in *-e*: ti vesti, si veste."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ prima di uscire. (She gets dressed before going out.)",
+          "options": [
+            "si vesta",
+            "ti veste",
+            "si vestono",
+            "si veste"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "si vesta": "*Vestirsi* is an -ire verb. The lui/lei ending is *-e*: *si veste*.",
+            "ti veste": "*ti* is for *tu*. For lei it is *si*.",
+            "si vestono": "*si vestono* is for several people."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ la sera. (We wash in the evening.)",
+          "options": [
+            "ci laviamo",
+            "si lavano",
+            "vi lavate",
+            "mi laviamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "si lavano": "That is for *loro*. With *noi*: *ci laviamo*.",
+            "vi lavate": "That is for *voi*. With *noi*: *ci laviamo*.",
+            "mi laviamo": "*mi* is for *io*. For *noi* it is *ci*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I get dressed quickly",
+          "answers": [
+            "Mi vesto in fretta"
+          ],
+          "bank": [
+            "fretta",
+            "in",
+            "vesto",
+            "mi",
+            "presto",
+            "lavo",
+            "veste",
+            "ti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vesto in fretta",
+              "why": "You need *mi*: *mi vesto*."
+            },
+            {
+              "wrong": "Mi veste in fretta",
+              "why": "*veste* is the lui/lei form. With *io*: *vesto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He washes before dinner",
+          "answers": [
+            "Si lava prima di cena",
+            "Lui si lava prima di cena"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ti lava prima di cena",
+              "why": "*ti* is for *tu*. For lui it is *si lava*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ci vestiamo e andiamo al lavoro",
+          "answers": [
+            "We get dressed and go to work",
+            "We get dressed and we go to work"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi lavo",
+              "en": "I wash"
+            },
+            {
+              "it": "ti vesti",
+              "en": "you get dressed"
+            },
+            {
+              "it": "si lava",
+              "en": "he/she washes"
+            },
+            {
+              "it": "ci vestiamo",
+              "en": "we get dressed"
+            },
+            {
+              "it": "si vestono",
+              "en": "they get dressed"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ prima di cena? (Do you all wash before dinner?)",
+          "options": [
+            "ti lavi",
+            "vi lavate",
+            "ci laviamo",
+            "si lavano"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ti lavi": "That is for one person. With *voi*: *vi lavate*.",
+            "ci laviamo": "That is for *noi*. With *voi*: *vi lavate*.",
+            "si lavano": "That is for *loro*. With *voi*: *vi lavate*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "They get dressed in the morning",
+          "answers": [
+            "Si vestono la mattina"
+          ],
+          "bank": [
+            "la",
+            "mattina",
+            "sera",
+            "si",
+            "veste",
+            "vestite",
+            "vestono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Si veste la mattina",
+              "why": "*Loro* is plural: *si vestono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You get dressed late (voi)",
+          "answers": [
+            "Vi vestite tardi",
+            "Voi vi vestite tardi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ti vesti tardi",
+              "why": "*ti vesti* is for one person. With *voi*: *vi vestite*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Maria ___ e poi esce. (Maria gets dressed and then goes out.)",
+          "options": [
+            "si lava",
+            "mi vesto",
+            "si veste",
+            "ti vesti"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "si lava": "*lavarsi* is to wash. To get dressed, *vestirsi*: *si veste*.",
+            "mi vesto": "*mi* is for *io*. Maria is she: *si veste*.",
+            "ti vesti": "*ti* is for *tu*. Maria is she: *si veste*."
+          },
+          "showHint": true
+        }
+      ]
+    },
+    {
+      "id": "u11l4",
+      "title": "My day: times and how often",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi alzo ___ le sette. (I get up at seven.)",
+          "options": [
+            "a",
+            "dalle",
+            "nelle",
+            "alle"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "a": "Clock times need the articulated form *alle*: *alle sette*. *A* alone is not used with hours.",
+            "dalle": "*Dalle* means \"from the\". For \"at seven\" it is *alle sette*.",
+            "nelle": "*Nelle* means \"in the\". For \"at seven\" it is *alle sette*."
+          },
+          "explanation": "Hours take *a + le*: *alle sette*. Only one o'clock is singular: *all'una*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Di solito mi sveglio ___. (I usually wake up early.)",
+          "options": [
+            "presto",
+            "tardi",
+            "sempre",
+            "mai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "tardi": "*Tardi* means late. The English says early: *presto*.",
+            "sempre": "*Sempre* means always. The English says early: *presto*.",
+            "mai": "*Mai* means never. The English says early: *presto*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi vesto ___ in fretta. (I always get dressed in a hurry.)",
+          "options": [
+            "mai",
+            "sempre",
+            "presto",
+            "tardi"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "mai": "*Mai* means never.",
+            "presto": "*Presto* means early or soon, not always.",
+            "tardi": "*Tardi* means late, not always."
+          },
+          "showHint": true,
+          "explanation": "*Sempre* usually goes straight after the verb or before it: *mi vesto sempre in fretta*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ mai prima delle otto. (I never get up before eight.)",
+          "options": [
+            "mi alzo non",
+            "mi non alzo",
+            "non mi alzo",
+            "non alzo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "mi alzo non": "In Italian *non* goes before the verb, and the reflexive word stays attached: *non mi alzo*.",
+            "mi non alzo": "*Non* comes first, before *mi*: *non mi alzo*.",
+            "non alzo": "The reflexive *mi* is still needed after *non*: *non mi alzo*."
+          },
+          "explanation": "Negative with a reflexive verb: *non* goes first, then the little word, then the verb: *non mi alzo mai*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I get up at seven",
+          "answers": [
+            "Mi alzo alle sette"
+          ],
+          "bank": [
+            "a",
+            "alle",
+            "alzo",
+            "dalle",
+            "mi",
+            "sette",
+            "sveglio"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi alzo a sette",
+              "why": "For clock times use *alle*: *alle sette*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What time do you get up? (tu)",
+          "answers": [
+            "A che ora ti alzi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Che ora ti alzi",
+              "why": "You need *a*: *a che ora*. It means \"at what time\"."
+            },
+            {
+              "wrong": "A che ora alzi",
+              "why": "You need the reflexive word: *ti alzi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "A che ora si sveglia Marco?",
+          "answers": [
+            "What time does Marco wake up",
+            "At what time does Marco wake up",
+            "What time does Marco wake up?"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "presto",
+              "en": "early"
+            },
+            {
+              "it": "tardi",
+              "en": "late"
+            },
+            {
+              "it": "sempre",
+              "en": "always"
+            },
+            {
+              "it": "mai",
+              "en": "never"
+            },
+            {
+              "it": "di solito",
+              "en": "usually"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La sera mi addormento ___. (In the evening I fall asleep late.)",
+          "options": [
+            "presto",
+            "sempre",
+            "alle",
+            "tardi"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "presto": "The English says late: *tardi*.",
+            "sempre": "That would say \"always\". The English says late.",
+            "alle": "*Alle* needs a time after it, like *alle dieci*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We usually get up at eight",
+          "answers": [
+            "Di solito ci alziamo alle otto"
+          ],
+          "bank": [
+            "solito",
+            "alle",
+            "alzo",
+            "di",
+            "alziamo",
+            "mi",
+            "sette",
+            "ci",
+            "otto",
+            "a"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Di solito alziamo alle otto",
+              "why": "You need *ci*: *ci alziamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She never gets up early",
+          "answers": [
+            "Non si alza mai presto",
+            "Lei non si alza mai presto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Si non alza mai presto",
+              "why": "*Non* comes first: *non si alza*."
+            },
+            {
+              "wrong": "Non alza mai presto",
+              "why": "You need *si*: *non si alza*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quando ___ la mattina? (When do you wake up in the morning?)",
+          "options": [
+            "ti svegli",
+            "mi sveglio",
+            "si sveglia",
+            "ti sveglia"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mi sveglio": "*Mi sveglio* is \"I wake up\". For \"you\" it is *ti svegli*.",
+            "si sveglia": "*si sveglia* is he/she. With *tu*: *ti svegli*.",
+            "ti sveglia": "The ending is *-i* for *tu*: *ti svegli*."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u11l5",
+      "title": "Mixed: divertirsi, sentirsi, riposarsi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ bene oggi. (I feel well today.)",
+          "options": [
+            "sento",
+            "mi sento",
+            "ti senti",
+            "si sente"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "sento": "Without *mi* it means \"I hear\". To say how you feel you need *mi sento*.",
+            "ti senti": "*ti senti* is for *tu*. With *io*: *mi sento*.",
+            "si sente": "*si sente* is lui/lei. With *io*: *mi sento*."
+          },
+          "explanation": "*Sentire* means to hear; *sentirsi* means to feel (inside): *mi sento stanco*, \"I feel tired\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ molto alla festa. (We have a lot of fun at the party.)",
+          "options": [
+            "si divertono",
+            "vi divertite",
+            "ci divertiamo",
+            "mi diverto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "si divertono": "That is *loro*. With *noi*: *ci divertiamo*.",
+            "vi divertite": "That is *voi*. With *noi*: *ci divertiamo*.",
+            "mi diverto": "That is *io*. With *noi*: *ci divertiamo*."
+          },
+          "explanation": "*Divertirsi* literally means to amuse yourself, so \"to have fun\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lui ___ dopo il lavoro. (He rests after work.)",
+          "options": [
+            "ti riposi",
+            "si riposano",
+            "mi riposo",
+            "si riposa"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "ti riposi": "*ti* is for *tu*. For lui: *si riposa*.",
+            "si riposano": "That is for several people. *Lui* is one: *si riposa*.",
+            "mi riposo": "*mi* is for *io*. For lui: *si riposa*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ stanco? (Do you feel tired?)",
+          "options": [
+            "ti senti",
+            "mi sento",
+            "si sente",
+            "ti sente"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mi sento": "*mi sento* is \"I feel\". For *tu*: *ti senti*.",
+            "si sente": "That is lui/lei. For *tu*: *ti senti*.",
+            "ti sente": "The *tu* ending is *-i*: *ti senti*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have fun with my friends",
+          "answers": [
+            "Mi diverto con i miei amici"
+          ],
+          "bank": [
+            "diverto",
+            "miei",
+            "diverti",
+            "mi",
+            "i",
+            "ti",
+            "mie",
+            "con",
+            "amici",
+            "le"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Diverto con i miei amici",
+              "why": "You need *mi*: *mi diverto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We rest on Sunday",
+          "answers": [
+            "Ci riposiamo la domenica",
+            "Ci riposiamo domenica"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Riposiamo la domenica",
+              "why": "You need *ci*: *ci riposiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Si divertono molto",
+          "answers": [
+            "They have a lot of fun",
+            "They have lots of fun",
+            "They have a lot of fun."
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi sento bene",
+              "en": "I feel well"
+            },
+            {
+              "it": "ti diverti",
+              "en": "you have fun"
+            },
+            {
+              "it": "si riposa",
+              "en": "he/she rests"
+            },
+            {
+              "it": "ci addormentiamo",
+              "en": "we fall asleep"
+            },
+            {
+              "it": "si sentono stanchi",
+              "en": "they feel tired"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ a casa? (Do you rest at home?)",
+          "options": [
+            "ti riposi",
+            "vi riposate",
+            "ci riposiamo",
+            "si riposano"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ti riposi": "That is for one person. With *voi*: *vi riposate*.",
+            "ci riposiamo": "That is *noi*. With *voi*: *vi riposate*.",
+            "si riposano": "That is *loro*. With *voi*: *vi riposate*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "She falls asleep late",
+          "answers": [
+            "Si addormenta tardi"
+          ],
+          "bank": [
+            "addormenta",
+            "addormento",
+            "mi",
+            "presto",
+            "si",
+            "sveglia",
+            "tardi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Addormenta tardi",
+              "why": "You need *si*: *si addormenta*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I do not feel well",
+          "answers": [
+            "Non mi sento bene",
+            "Io non mi sento bene"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi non sento bene",
+              "why": "*Non* comes first: *non mi sento*."
+            },
+            {
+              "wrong": "Non sento bene",
+              "why": "Without *mi*, *sento* means \"I hear\". You need *non mi sento bene*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco e Anna ___ sempre alle dieci. (Marco and Anna always fall asleep at ten.)",
+          "options": [
+            "si addormenta",
+            "ci addormentano",
+            "si addormentano",
+            "vi addormentate"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "si addormenta": "Two people: *si addormentano*.",
+            "ci addormentano": "*ci* goes with *noi*. With *loro* it is *si*.",
+            "vi addormentate": "That is *voi*. For two other people: *si addormentano*."
+          }
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "chiamarsi",
+      "en": "to be called"
+    },
+    {
+      "it": "svegliarsi",
+      "en": "to wake up"
+    },
+    {
+      "it": "alzarsi",
+      "en": "to get up"
+    },
+    {
+      "it": "lavarsi",
+      "en": "to wash (oneself)"
+    },
+    {
+      "it": "vestirsi",
+      "en": "to get dressed"
+    },
+    {
+      "it": "divertirsi",
+      "en": "to have fun"
+    },
+    {
+      "it": "sentirsi",
+      "en": "to feel"
+    },
+    {
+      "it": "riposarsi",
+      "en": "to rest"
+    },
+    {
+      "it": "addormentarsi",
+      "en": "to fall asleep"
+    },
+    {
+      "it": "presto",
+      "en": "early / soon"
+    },
+    {
+      "it": "tardi",
+      "en": "late"
+    },
+    {
+      "it": "sempre",
+      "en": "always"
+    },
+    {
+      "it": "mai",
+      "en": "never"
+    },
+    {
+      "it": "di solito",
+      "en": "usually"
+    },
+    {
+      "it": "mattina",
+      "en": "morning",
+      "gender": "f",
+      "plural": "mattine"
+    },
+    {
+      "it": "sera",
+      "en": "evening",
+      "gender": "f",
+      "plural": "sere"
+    },
+    {
+      "it": "in fretta",
+      "en": "in a hurry"
+    },
+    {
+      "it": "festa",
+      "en": "party",
+      "gender": "f",
+      "plural": "feste"
+    },
+    {
+      "it": "stanco",
+      "en": "tired"
+    }
+  ],
+  "glossary": {
+    "addormenta": "falls asleep",
+    "addormentarsi": "to fall asleep",
+    "addormentiamo": "we fall asleep",
+    "addormento": "I fall asleep",
+    "alza": "gets up",
+    "alzano": "they get up",
+    "alzarsi": "to get up",
+    "alzi": "you get up",
+    "alziamo": "we get up",
+    "alzo": "I get up",
+    "chiama": "calls",
+    "chiamano": "they call",
+    "chiamarsi": "to be called",
+    "chiami": "you call",
+    "chiamiamo": "we call",
+    "chiamo": "I call",
+    "ci": "ourselves",
+    "diverti": "you have fun",
+    "divertirsi": "to have fun",
+    "diverto": "I have fun",
+    "divertono": "they have fun",
+    "dopo": "after",
+    "esce": "goes out",
+    "festa": "party",
+    "fretta": "hurry, quickly",
+    "lava": "washes",
+    "lavarsi": "to wash (oneself)",
+    "lavo": "I wash",
+    "loro": "they, their",
+    "mattina": "morning",
+    "mi": "myself",
+    "molto": "a lot",
+    "paolo": "Paolo",
+    "poi": "then",
+    "presto": "early / soon",
+    "prima": "before",
+    "riposa": "rests",
+    "riposarsi": "to rest",
+    "riposiamo": "we rest",
+    "rossi": "Rossi (surname)",
+    "sempre": "always",
+    "sentirsi": "to feel",
+    "sera": "evening",
+    "si": "himself / herself / themselves",
+    "solito": "usual",
+    "svegli": "you wake",
+    "sveglia": "wakes",
+    "svegliano": "they wake",
+    "svegliarsi": "to wake up",
+    "sveglio": "I wake",
+    "tardi": "late",
+    "ti": "yourself",
+    "uscire": "to go out",
+    "vesti": "you dress",
+    "vestiamo": "we dress",
+    "vestirsi": "to get dressed",
+    "vestite": "you all dress",
+    "vesto": "I dress",
+    "vestono": "they dress",
+    "vi": "yourselves",
+    "nome": "name, surname"
+  }
+}

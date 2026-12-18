@@ -1,0 +1,1356 @@
+{
+  "id": "u12",
+  "order": 12,
+  "title": "Passato prossimo: what I did",
+  "summary": "ho mangiato, hai capito, abbiamo finito; fatto, letto, visto",
+  "concept": {
+    "id": "passato-prossimo",
+    "title": "Passato prossimo: what I did",
+    "rule": "The passato prossimo talks about things that happened and are finished. It is built from two pieces: the present of **avere** (*ho, hai, ha, abbiamo, avete, hanno*) plus a **past participle**. The participle replaces the infinitive ending: **-are → -ato** (parlare → parlato), **-ere → -uto** (vendere → venduto), **-ire → -ito** (dormire → dormito). With *avere* the participle never changes, so all the information about who did it is carried by *avere*. A few verbs of movement and state (andare, arrivare, uscire, essere) use *essere* instead, and then the participle agrees with the subject; those come in the last lesson.",
+    "examples": [
+      {
+        "it": "**Ho mangiato** una pizza.",
+        "en": "I ate a pizza. / I have eaten a pizza."
+      },
+      {
+        "it": "**Hai parlato** con Marco?",
+        "en": "Did you speak to Marco?"
+      },
+      {
+        "it": "Marco **ha venduto** la macchina.",
+        "en": "Marco sold the car."
+      },
+      {
+        "it": "**Abbiamo dormito** bene.",
+        "en": "We slept well."
+      },
+      {
+        "it": "Loro **hanno capito**.",
+        "en": "They understood."
+      }
+    ],
+    "compare": "English has two past forms: \"I ate\" and \"I have eaten\". The passato prossimo covers both: *ho mangiato* is \"I ate\" and \"I have eaten\". Italian builds it from \"have\" + participle, just like the English \"I have eaten\", but uses it for completed past actions in general.",
+    "table": {
+      "headers": [
+        "",
+        "parlare",
+        "vendere",
+        "dormire"
+      ],
+      "rows": [
+        [
+          "io",
+          "**ho** parlato",
+          "**ho** venduto",
+          "**ho** dormito"
+        ],
+        [
+          "tu",
+          "**hai** parlato",
+          "**hai** venduto",
+          "**hai** dormito"
+        ],
+        [
+          "lui/lei",
+          "**ha** parlato",
+          "**ha** venduto",
+          "**ha** dormito"
+        ],
+        [
+          "noi",
+          "**abbiamo** parlato",
+          "**abbiamo** venduto",
+          "**abbiamo** dormito"
+        ],
+        [
+          "voi",
+          "**avete** parlato",
+          "**avete** venduto",
+          "**avete** dormito"
+        ],
+        [
+          "loro",
+          "**hanno** parlato",
+          "**hanno** venduto",
+          "**hanno** dormito"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u12l1",
+      "title": "-are verbs: ho parlato, hai mangiato",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ una pizza. (I ate a pizza.)",
+          "options": [
+            "mangio",
+            "ha mangiato",
+            "ho mangiare",
+            "ho mangiato"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "mangio": "*mangio* is the present (\"I eat\"). For a finished action use *ho mangiato*.",
+            "ha mangiato": "*ha* goes with lui/lei. With *io* it is *ho*.",
+            "ho mangiare": "After *ho* you need the participle, not the infinitive: *mangiato*."
+          },
+          "explanation": "The participle of an -are verb ends in *-ato*: mangiare → mangiato."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ con Marco? (Did you speak to Marco?)",
+          "options": [
+            "hai parlato",
+            "ha parlato",
+            "hai parlare",
+            "hai parlati"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha parlato": "*ha* is for lui/lei. With *tu* it is *hai*.",
+            "hai parlare": "After *hai* you need the participle: *parlato*.",
+            "hai parlati": "The participle does not change with *avere*: *parlato*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco ___ tutto il giorno. (Marco worked all day.)",
+          "options": [
+            "hai lavorato",
+            "ha lavorato",
+            "hanno lavorato",
+            "ha lavorata"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "hai lavorato": "*hai* is for *tu*. Marco is lui: *ha*.",
+            "hanno lavorato": "*hanno* is for several people. Marco is one: *ha*.",
+            "ha lavorata": "With *avere* the participle never changes: *lavorato*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ la musica. (We listened to the music.)",
+          "options": [
+            "hanno ascoltato",
+            "avete ascoltato",
+            "abbiamo ascoltato",
+            "abbiamo ascoltare"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "hanno ascoltato": "*hanno* is for *loro*. With *noi*: *abbiamo*.",
+            "avete ascoltato": "*avete* is for *voi*. With *noi*: *abbiamo*.",
+            "abbiamo ascoltare": "You need the participle: *ascoltato*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I bought a book",
+          "answers": [
+            "Ho comprato un libro"
+          ],
+          "bank": [
+            "libro",
+            "un",
+            "comprato",
+            "ho",
+            "comprare",
+            "una",
+            "compro",
+            "hai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Compro un libro",
+              "why": "*compro* is present. For a finished action: *ho comprato*."
+            },
+            {
+              "wrong": "Ho comprare un libro",
+              "why": "After *ho* use the participle: *comprato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You listened to the music (tu)",
+          "answers": [
+            "Hai ascoltato la musica",
+            "Tu hai ascoltato la musica"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha ascoltato la musica",
+              "why": "*ha* is lui/lei. With *tu*: *hai*."
+            },
+            {
+              "wrong": "Hai ascoltare la musica",
+              "why": "Use the participle: *ascoltato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho aspettato un'ora",
+          "answers": [
+            "I waited an hour",
+            "I waited for an hour",
+            "I have waited an hour"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ho parlato",
+              "en": "I spoke"
+            },
+            {
+              "it": "hai mangiato",
+              "en": "you ate"
+            },
+            {
+              "it": "ha lavorato",
+              "en": "he/she worked"
+            },
+            {
+              "it": "abbiamo comprato",
+              "en": "we bought"
+            },
+            {
+              "it": "hanno cantato",
+              "en": "they sang"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ la cena. (They prepared dinner.)",
+          "options": [
+            "ha preparato",
+            "hanno preparare",
+            "avete preparato",
+            "hanno preparato"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "ha preparato": "That is one person. *Loro* is several: *hanno*.",
+            "hanno preparare": "Use the participle: *preparato*.",
+            "avete preparato": "*avete* is for *voi*. With *loro*: *hanno*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We watched a film",
+          "answers": [
+            "Abbiamo guardato un film"
+          ],
+          "bank": [
+            "film",
+            "un",
+            "guardato",
+            "abbiamo",
+            "guardo",
+            "avete",
+            "guardare",
+            "hanno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Guardiamo un film",
+              "why": "*guardiamo* is present. For a finished action: *abbiamo guardato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They worked yesterday",
+          "answers": [
+            "Hanno lavorato ieri",
+            "Loro hanno lavorato ieri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha lavorato ieri",
+              "why": "*Loro* is plural: *hanno lavorato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You all ate pasta (voi)",
+          "answers": [
+            "Avete mangiato la pasta",
+            "Voi avete mangiato la pasta",
+            "Avete mangiato pasta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Avete mangiate la pasta",
+              "why": "The participle never changes with *avere*: *mangiato*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12l2",
+      "title": "-ere and -ire verbs: venduto, capito",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco ___ la macchina. (Marco sold the car.)",
+          "options": [
+            "ha venduto",
+            "ha vendato",
+            "ha vendito",
+            "hanno venduto"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha vendato": "*Vendere* is an -ere verb, so the participle ends in *-uto*, not *-ato*: *venduto*.",
+            "ha vendito": "*-ito* is for -ire verbs. *Vendere* is -ere: *venduto*.",
+            "hanno venduto": "*hanno* is plural. Marco is one person: *ha*."
+          },
+          "explanation": "Regular -ere → *-uto*, regular -ire → *-ito*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ la lezione. (I understood the lesson.)",
+          "options": [
+            "ho capuo",
+            "ho capito",
+            "ho capato",
+            "ha capito"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ho capuo": "*Capire* is -ire, so the participle ends in *-ito*: *capito*.",
+            "ho capato": "*Capire* is -ire, so *-ito*: *capito*.",
+            "ha capito": "*ha* is lui/lei. With *io*: *ho*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ bene? (Did you sleep well?)",
+          "options": [
+            "hai dormuto",
+            "ha dormito",
+            "hai dormito",
+            "hai dormire"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "hai dormuto": "*Dormire* is -ire: *-ito*, so *dormito*.",
+            "ha dormito": "*ha* is for lui/lei. With *tu*: *hai*.",
+            "hai dormire": "Use the participle: *dormito*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ il lavoro alle sei. (We finished work at six.)",
+          "options": [
+            "abbiamo finuto",
+            "abbiamo finato",
+            "hanno finito",
+            "abbiamo finito"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "abbiamo finuto": "*Finire* is -ire: *-ito*, so *finito*.",
+            "abbiamo finato": "*Finire* is -ire: *-ito*, so *finito*.",
+            "hanno finito": "*hanno* is for *loro*. With *noi*: *abbiamo*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I received a message",
+          "answers": [
+            "Ho ricevuto un messaggio"
+          ],
+          "bank": [
+            "messaggio",
+            "un",
+            "ricevuto",
+            "ho",
+            "ricevere",
+            "ricevo",
+            "hai",
+            "ricevito"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho ricevito un messaggio",
+              "why": "*Ricevere* is -ere, so *-uto*: *ricevuto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She understood everything",
+          "answers": [
+            "Ha capito tutto",
+            "Lei ha capito tutto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha capuo tutto",
+              "why": "*Capire* is -ire: *capito*."
+            },
+            {
+              "wrong": "Hai capito tutto",
+              "why": "*hai* is *tu*. She is lei: *ha*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho dormito otto ore",
+          "answers": [
+            "I slept eight hours",
+            "I slept for eight hours"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ho venduto",
+              "en": "I sold"
+            },
+            {
+              "it": "hai capito",
+              "en": "you understood"
+            },
+            {
+              "it": "ha dormito",
+              "en": "he/she slept"
+            },
+            {
+              "it": "abbiamo finito",
+              "en": "we finished"
+            },
+            {
+              "it": "hanno ricevuto",
+              "en": "they received"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ la casa. (They sold the house.)",
+          "options": [
+            "hanno venduto",
+            "hanno vendato",
+            "ha venduto",
+            "avete venduto"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "hanno vendato": "*Vendere* is -ere: *-uto*.",
+            "ha venduto": "That is one person. *Loro* is several.",
+            "avete venduto": "*avete* is for *voi*. With *loro*: *hanno*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "You understood (voi)",
+          "answers": [
+            "Avete capito"
+          ],
+          "bank": [
+            "capiti",
+            "capuo",
+            "hanno",
+            "avete",
+            "capito",
+            "hai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Avete capiti",
+              "why": "With *avere* the participle never changes: *capito*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We slept well",
+          "answers": [
+            "Abbiamo dormito bene",
+            "Noi abbiamo dormito bene"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Abbiamo dormuto bene",
+              "why": "*Dormire* is -ire: *dormito*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I had a car",
+          "answers": [
+            "Ho avuto una macchina",
+            "Io ho avuto una macchina"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho avito una macchina",
+              "why": "*Avere* is -ere, so the participle is *avuto*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12l3",
+      "title": "Irregular participles: fatto, letto, visto",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ i compiti. (I did my homework.)",
+          "options": [
+            "ho fato",
+            "ho fatto",
+            "ho fare",
+            "ho facciuto"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ho fato": "*Fatto* has a double *t*. The irregular participle of *fare* is *fatto*.",
+            "ho fare": "You need the participle: *fatto*.",
+            "ho facciuto": "*Fare* is irregular. The participle is *fatto*, not a regular form."
+          },
+          "explanation": "Some very common verbs have irregular participles you just have to learn: fare → fatto, leggere → letto, vedere → visto, prendere → preso, scrivere → scritto, dire → detto."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ un libro? (Did you read a book?)",
+          "options": [
+            "hai leggiuto",
+            "hai leggere",
+            "hai letto",
+            "ha letto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "hai leggiuto": "*Leggere* is irregular. The participle is *letto*.",
+            "hai leggere": "You need the participle: *letto*.",
+            "ha letto": "*ha* is lui/lei. With *tu*: *hai*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco ___ un film. (Marco saw a film.)",
+          "options": [
+            "ha vedeto",
+            "ha vedutto",
+            "hai visto",
+            "ha visto"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "ha vedeto": "*Vedere* is irregular. The participle is *visto*.",
+            "ha vedutto": "The irregular participle of *vedere* is *visto*.",
+            "hai visto": "*hai* is *tu*. Marco is lui: *ha*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ il treno. (We took the train.)",
+          "options": [
+            "abbiamo preso",
+            "abbiamo prendato",
+            "abbiamo prenduto",
+            "hanno preso"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "abbiamo prendato": "*Prendere* is irregular. The participle is *preso*.",
+            "abbiamo prenduto": "The participle of *prendere* is *preso*.",
+            "hanno preso": "*hanno* is for *loro*. With *noi*: *abbiamo*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I wrote a letter",
+          "answers": [
+            "Ho scritto una lettera"
+          ],
+          "bank": [
+            "lettera",
+            "una",
+            "scritto",
+            "ho",
+            "hai",
+            "scrivo",
+            "letto",
+            "scrivuto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho scrivuto una lettera",
+              "why": "*Scrivere* is irregular. The participle is *scritto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She said no",
+          "answers": [
+            "Ha detto no",
+            "Lei ha detto no"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha dicuto no",
+              "why": "*Dire* is irregular. The participle is *detto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho visto Anna ieri",
+          "answers": [
+            "I saw Anna yesterday",
+            "I have seen Anna yesterday"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ho fatto",
+              "en": "I did/made"
+            },
+            {
+              "it": "hai letto",
+              "en": "you read"
+            },
+            {
+              "it": "ha visto",
+              "en": "he/she saw"
+            },
+            {
+              "it": "abbiamo preso",
+              "en": "we took"
+            },
+            {
+              "it": "hanno scritto",
+              "en": "they wrote"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ una domanda. (They asked a question: literally \"made\".)",
+          "options": [
+            "ha fatto",
+            "hanno fatto",
+            "hanno fato",
+            "hanno fare"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ha fatto": "*Loro* is plural: *hanno*.",
+            "hanno fato": "Double *t*: *fatto*.",
+            "hanno fare": "Use the participle: *fatto*."
+          },
+          "showHint": true,
+          "explanation": "Italian says *fare una domanda* (\"make a question\") where English says \"ask a question\"."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We read the newspaper",
+          "answers": [
+            "Abbiamo letto il giornale"
+          ],
+          "bank": [
+            "giornale",
+            "il",
+            "letto",
+            "abbiamo",
+            "la",
+            "leggo",
+            "leggiuto",
+            "hanno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Abbiamo leggiuto il giornale",
+              "why": "*Leggere* is irregular: *letto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You took the bus (tu)",
+          "answers": [
+            "Hai preso l'autobus",
+            "Tu hai preso l'autobus"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Hai prenduto l'autobus",
+              "why": "The participle of *prendere* is *preso*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What did you do? (tu)",
+          "answers": [
+            "Che cosa hai fatto",
+            "Cosa hai fatto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Che cosa fai",
+              "why": "*fai* is present (\"what do you do\"). For the past: *hai fatto*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12l4",
+      "title": "Yesterday, already, not yet",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ ho mangiato una pizza. (Yesterday I ate a pizza.)",
+          "options": [
+            "Domani",
+            "Oggi",
+            "Ieri",
+            "Sempre"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Domani": "*Domani* means tomorrow. The English says yesterday: *ieri*.",
+            "Oggi": "*Oggi* means today. The English says yesterday: *ieri*.",
+            "Sempre": "*Sempre* means always."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho ___ finito il lavoro. (I have already finished work.)",
+          "options": [
+            "mai",
+            "ancora",
+            "presto",
+            "già"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "mai": "*Mai* means never. The English says already: *già*.",
+            "ancora": "*Ancora* means still or yet. For \"already\": *già*.",
+            "presto": "*Presto* means early."
+          },
+          "showHint": true,
+          "explanation": "*Già* goes between *avere* and the participle: *ho già finito*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ho ___ mangiato. (I have not eaten yet.)",
+          "options": [
+            "ancora",
+            "già",
+            "mai",
+            "sempre"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "già": "*Già* means already. For \"not yet\": *non... ancora*.",
+            "mai": "*Non... mai* means never. For \"not yet\": *non... ancora*.",
+            "sempre": "*Sempre* means always."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ mangiato. (I did not eat.)",
+          "options": [
+            "ho non",
+            "non ho",
+            "non sono",
+            "non mangio"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ho non": "*Non* goes in front of the whole verb: *non ho mangiato*.",
+            "non sono": "The helper verb is *avere*: *non ho mangiato*.",
+            "non mangio": "That is present (\"I do not eat\"). For the past: *non ho mangiato*."
+          },
+          "explanation": "In the passato prossimo, *non* goes before *ho/hai/ha...*: *non ho mangiato*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have already eaten",
+          "answers": [
+            "Ho già mangiato"
+          ],
+          "bank": [
+            "ancora",
+            "già",
+            "ho",
+            "mai",
+            "mangiato",
+            "mangio",
+            "non"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Già ho mangiato",
+              "why": "*Già* comes after *ho*, before the participle: *ho già mangiato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have not eaten yet",
+          "answers": [
+            "Non ho ancora mangiato"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho non ancora mangiato",
+              "why": "*Non* comes first: *non ho ancora mangiato*."
+            },
+            {
+              "wrong": "Non ho già mangiato",
+              "why": "*Già* means already. For \"yet\": *ancora*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ieri sera ho letto un libro",
+          "answers": [
+            "Yesterday evening I read a book",
+            "Last night I read a book",
+            "Yesterday evening I have read a book"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ieri",
+              "en": "yesterday"
+            },
+            {
+              "it": "ieri sera",
+              "en": "last night"
+            },
+            {
+              "it": "stamattina",
+              "en": "this morning"
+            },
+            {
+              "it": "già",
+              "en": "already"
+            },
+            {
+              "it": "non ancora",
+              "en": "not yet"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Stamattina ___ presto. (This morning I got up early.)",
+          "options": [
+            "ho alzato",
+            "mi alzo",
+            "mi sono alzato",
+            "mi ho alzato"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "ho alzato": "*Alzarsi* is reflexive and uses *essere* in the past: *mi sono alzato*.",
+            "mi alzo": "That is present. This morning is over, so the past: *mi sono alzato*.",
+            "mi ho alzato": "Reflexive verbs use *essere*, not *avere*: *mi sono alzato*."
+          },
+          "showHint": true,
+          "explanation": "Reflexive verbs always take *essere* in the passato prossimo. Learn them as set phrases for now."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "We did not sleep",
+          "answers": [
+            "Non abbiamo dormito"
+          ],
+          "bank": [
+            "abbiamo",
+            "dormiamo",
+            "dormito",
+            "dormuto",
+            "hanno",
+            "ho",
+            "non"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Abbiamo non dormito",
+              "why": "*Non* comes first: *non abbiamo dormito*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You did not understand (tu)",
+          "answers": [
+            "Non hai capito",
+            "Tu non hai capito"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Hai non capito",
+              "why": "*Non* goes before *hai*: *non hai capito*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She has already seen it",
+          "answers": [
+            "Ha già visto",
+            "Lei ha già visto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Già ha visto",
+              "why": "*Già* sits between *ha* and the participle: *ha già visto*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12l5",
+      "title": "Movement verbs with essere: sono andato",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ a Roma. (I went to Rome, a man speaking.)",
+          "options": [
+            "ho andato",
+            "sono andata",
+            "sono andati",
+            "sono andato"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "ho andato": "*Andare* uses *essere* in the past: *sono andato*.",
+            "sono andata": "*Andata* is the feminine ending. A man says *andato*.",
+            "sono andati": "*Andati* is plural. One man: *andato*."
+          },
+          "showHint": true,
+          "explanation": "With *essere* the participle agrees with the subject, like an adjective: sono andato (man), sono andata (woman)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Anna ___ a Roma. (Anna went to Rome.)",
+          "options": [
+            "è andata",
+            "ha andata",
+            "è andato",
+            "sono andata"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha andata": "*Andare* uses *essere*: *è andata*.",
+            "è andato": "Anna is a woman, so the participle ends in *-a*: *andata*.",
+            "sono andata": "*sono* is for *io*. Anna is she: *è*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco e Luca ___ a casa. (Marco and Luca arrived home.)",
+          "options": [
+            "sono arrivato",
+            "sono arrivati",
+            "sono arrivate",
+            "hanno arrivati"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "sono arrivato": "Two people: the participle is plural, *arrivati*.",
+            "sono arrivate": "*Arrivate* is feminine plural. Marco and Luca are men: *arrivati*.",
+            "hanno arrivati": "*Arrivare* uses *essere*: *sono arrivati*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi (due donne) ___ al cinema. (We, two women, went out to the cinema: literally \"exited\".)",
+          "options": [
+            "siamo usciti",
+            "abbiamo uscito",
+            "siamo uscite",
+            "siamo uscita"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "siamo usciti": "*Usciti* is masculine or mixed plural. Two women: *uscite*.",
+            "abbiamo uscito": "*Uscire* uses *essere*: *siamo uscite*.",
+            "siamo uscita": "We are two, so plural: *uscite*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I went to Italy (woman speaking)",
+          "answers": [
+            "Sono andata in Italia"
+          ],
+          "bank": [
+            "a",
+            "andata",
+            "andato",
+            "ho",
+            "in",
+            "italia",
+            "sono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono andato in Italia",
+              "why": "A woman uses the feminine participle: *andata*."
+            },
+            {
+              "wrong": "Ho andata in Italia",
+              "why": "*Andare* uses *essere*: *sono andata*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He arrived late",
+          "answers": [
+            "È arrivato tardi",
+            "Lui è arrivato tardi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha arrivato tardi",
+              "why": "*Arrivare* uses *essere*: *è arrivato*."
+            },
+            {
+              "wrong": "È arrivata tardi",
+              "why": "*Arrivata* is feminine. He is a man: *arrivato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Siamo andati al mare",
+          "answers": [
+            "We went to the sea",
+            "We went to the beach",
+            "We went to the seaside"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "sono andato",
+              "en": "I went (m.)"
+            },
+            {
+              "it": "sono andata",
+              "en": "I went (f.)"
+            },
+            {
+              "it": "è arrivato",
+              "en": "he arrived"
+            },
+            {
+              "it": "è arrivata",
+              "en": "she arrived"
+            },
+            {
+              "it": "siamo usciti",
+              "en": "we went out (m.)"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ieri sera ___ a casa presto. (Last night I got home early, woman speaking.)",
+          "options": [
+            "sono tornato",
+            "ho tornata",
+            "sono tornate",
+            "sono tornata"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sono tornato": "A woman: *tornata*.",
+            "ho tornata": "*Tornare* uses *essere*: *sono tornata*.",
+            "sono tornate": "*Tornate* is plural. One woman: *tornata*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "They went to the cinema (men)",
+          "answers": [
+            "Sono andati al cinema"
+          ],
+          "bank": [
+            "al",
+            "andate",
+            "andati",
+            "andato",
+            "cinema",
+            "hanno",
+            "sono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono andate al cinema",
+              "why": "*Andate* is feminine. For men: *andati*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She went out yesterday",
+          "answers": [
+            "È uscita ieri",
+            "Lei è uscita ieri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha uscito ieri",
+              "why": "*Uscire* uses *essere*: *è uscita*."
+            },
+            {
+              "wrong": "È uscito ieri",
+              "why": "She is a woman: *uscita*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ stanca. (She was tired.)",
+          "options": [
+            "è stata",
+            "ha stata",
+            "è stato",
+            "è essuta"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha stata": "*Essere* uses *essere* itself: *è stata*.",
+            "è stato": "She is a woman: *stata*.",
+            "è essuta": "The participle of *essere* is irregular: *stato / stata*."
+          },
+          "explanation": "The participle of *essere* is *stato*: ieri sono stato a casa (\"yesterday I was at home\")."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "ieri",
+      "en": "yesterday"
+    },
+    {
+      "it": "già",
+      "en": "already"
+    },
+    {
+      "it": "ancora",
+      "en": "still / yet"
+    },
+    {
+      "it": "stamattina",
+      "en": "this morning"
+    },
+    {
+      "it": "ieri sera",
+      "en": "last night"
+    },
+    {
+      "it": "compiti",
+      "en": "homework",
+      "gender": "m"
+    },
+    {
+      "it": "lettera",
+      "en": "letter",
+      "gender": "f",
+      "plural": "lettere"
+    },
+    {
+      "it": "giornale",
+      "en": "newspaper",
+      "gender": "m",
+      "plural": "giornali"
+    },
+    {
+      "it": "treno",
+      "en": "train",
+      "gender": "m",
+      "plural": "treni"
+    },
+    {
+      "it": "messaggio",
+      "en": "message",
+      "gender": "m",
+      "plural": "messaggi"
+    },
+    {
+      "it": "film",
+      "en": "film",
+      "gender": "m"
+    },
+    {
+      "it": "cena",
+      "en": "dinner",
+      "gender": "f",
+      "plural": "cene"
+    },
+    {
+      "it": "musica",
+      "en": "music",
+      "gender": "f"
+    }
+  ],
+  "glossary": {
+    "ancora": "still, yet",
+    "andata": "gone, went (f.)",
+    "andati": "gone, went (m. pl.)",
+    "andato": "gone, went (m.)",
+    "arrivata": "arrived (f.)",
+    "arrivato": "arrived (m.)",
+    "ascoltato": "listened to",
+    "aspettato": "waited",
+    "autobus": "bus",
+    "avuto": "had",
+    "cantato": "sung",
+    "capito": "understood",
+    "compiti": "homework",
+    "comprato": "bought",
+    "detto": "said",
+    "dormito": "slept",
+    "fatto": "done, made, did",
+    "finito": "finished",
+    "già": "already",
+    "guardato": "watched",
+    "ieri": "yesterday",
+    "lavorato": "worked",
+    "letto": "read",
+    "lezione": "lesson",
+    "loro": "they, their",
+    "mangiato": "eaten, ate",
+    "mare": "sea",
+    "parlato": "spoken, spoke",
+    "preso": "taken, took",
+    "ricevuto": "received",
+    "scritto": "written, wrote",
+    "stamattina": "this morning",
+    "tutto": "everything",
+    "uscita": "gone out (f.)",
+    "usciti": "gone out (m. pl.)",
+    "venduto": "sold",
+    "visto": "seen, saw"
+  }
+}
