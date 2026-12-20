@@ -1,0 +1,1213 @@
+{
+  "id": "u24",
+  "order": 24,
+  "title": "Travel: in treno, un biglietto per Roma",
+  "summary": "in treno, a piedi; un biglietto di andata e ritorno; partire da, arrivare a",
+  "concept": {
+    "id": "travel",
+    "title": "Travel: in treno, un biglietto per Roma",
+    "rule": "To say how you travel use **in** for vehicles you get into (*in treno, in autobus, in macchina, in aereo, in bicicletta*) and **a** for **on foot** (*a piedi*); *in piedi* means \"standing\". Tickets: **un biglietto per Roma**, **di andata e ritorno** (return) or **di sola andata** (one-way). Departures and arrivals use **da** for the starting point and **a** (or **in** for countries) for the destination: *parto da Milano, arrivo a Roma*. A train **in ritardo** is late, **in orario** on time, **in anticipo** early. At a hotel you **prenotare** (book) a **camera singola / doppia** and you need your **passaporto**.",
+    "examples": [
+      {
+        "it": "Vado al lavoro **in** autobus e torno **a** piedi.",
+        "en": "I go to work by bus and walk back."
+      },
+      {
+        "it": "Un **biglietto** di **andata e ritorno** per Roma.",
+        "en": "A return ticket to Rome."
+      },
+      {
+        "it": "Il treno **parte da** Milano e **arriva a** Roma.",
+        "en": "The train leaves from Milan and arrives in Rome."
+      },
+      {
+        "it": "Il treno è **in ritardo** di dieci minuti.",
+        "en": "The train is ten minutes late."
+      },
+      {
+        "it": "Vorrei **una camera doppia** per due notti.",
+        "en": "I would like a double room for two nights."
+      }
+    ],
+    "compare": "English says \"by train, by bus, on foot\" with two different words. Italian uses **in** for all vehicles and **a** only for feet. English \"to\" and \"from\" are *a* and *da* with cities; with a person, *da* means \"at their place\" (*vado dal medico*).",
+    "table": {
+      "headers": [
+        "means",
+        "Italian",
+        "example"
+      ],
+      "rows": [
+        [
+          "vehicle",
+          "in + vehicle",
+          "in treno, in aereo"
+        ],
+        [
+          "on foot",
+          "a piedi",
+          "vado a piedi"
+        ],
+        [
+          "from",
+          "da",
+          "parto da Milano"
+        ],
+        [
+          "to (city)",
+          "a",
+          "arrivo a Roma"
+        ],
+        [
+          "late / on time",
+          "in ritardo / in orario",
+          "il treno è in ritardo"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u24l1",
+      "title": "How do you go? in treno, a piedi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vado a scuola ___ autobus. (I go to school by bus.)",
+          "options": [
+            "in",
+            "con",
+            "a",
+            "per"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "con": "*Con* means \"with\". Vehicles take *in*: *in autobus*.",
+            "a": "*A* is only for *a piedi*.",
+            "per": "*Per* means \"for\"."
+          },
+          "explanation": "Vehicles take *in*; on foot is the exception: *a piedi*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Andiamo al mare ___ piedi. (We go to the sea on foot.)",
+          "options": [
+            "in",
+            "a",
+            "con",
+            "per"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "in": "*In piedi* means \"standing\". On foot: *a piedi*.",
+            "con": "On foot is *a piedi*.",
+            "per": "On foot is *a piedi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vado al lavoro in ___. (I go to work by bike.)",
+          "options": [
+            "treno",
+            "aereo",
+            "bicicletta",
+            "autobus"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "treno": "*Treno* means train.",
+            "aereo": "*Aereo* means plane.",
+            "autobus": "*Autobus* means bus."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Viaggiamo ___ aereo. (We travel by plane.)",
+          "options": [
+            "con",
+            "a",
+            "su",
+            "in"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "con": "Vehicles take *in*.",
+            "a": "*A* is only for *a piedi*.",
+            "su": "Vehicles take *in*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I go by train",
+          "answers": [
+            "Vado in treno"
+          ],
+          "bank": [
+            "a",
+            "con",
+            "autobus",
+            "vado",
+            "in",
+            "treno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vado con treno",
+              "why": "Vehicles take *in*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She goes to work on foot",
+          "answers": [
+            "Va al lavoro a piedi",
+            "Lei va al lavoro a piedi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Va al lavoro in piedi",
+              "why": "*In piedi* means \"standing\". On foot: *a piedi*."
+            },
+            {
+              "wrong": "Va al lavoro con piedi",
+              "why": "On foot is *a piedi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We travel by plane",
+          "answers": [
+            "Viaggiamo in aereo",
+            "Noi viaggiamo in aereo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Viaggiamo con aereo",
+              "why": "Vehicles take *in*: *in aereo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Vanno in macchina",
+          "answers": [
+            "They go by car",
+            "They are going by car"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "in treno",
+              "en": "by train"
+            },
+            {
+              "it": "in autobus",
+              "en": "by bus"
+            },
+            {
+              "it": "in aereo",
+              "en": "by plane"
+            },
+            {
+              "it": "in macchina",
+              "en": "by car"
+            },
+            {
+              "it": "a piedi",
+              "en": "on foot"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I go by bike",
+          "answers": [
+            "Vado in bicicletta",
+            "Io vado in bicicletta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vado a bicicletta",
+              "why": "Vehicles take *in*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "How do you go to work? (tu)",
+          "answers": [
+            "Come vai al lavoro",
+            "Come vai a lavorare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Come va al lavoro",
+              "why": "*Va* is lui/lei. For *tu*: *vai*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u24l2",
+      "title": "Tickets: un biglietto per Roma",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Un ___ per Roma, per favore. (A ticket to Rome, please.)",
+          "options": [
+            "biglietto",
+            "binario",
+            "treno",
+            "orario"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "binario": "*Binario* is the platform.",
+            "treno": "*Treno* is the train.",
+            "orario": "*Orario* is the timetable."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Un biglietto di ___ e ritorno. (A return ticket.)",
+          "options": [
+            "arrivo",
+            "andata",
+            "partenza",
+            "viaggio"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "arrivo": "*Arrivo* is arrival.",
+            "partenza": "*Partenza* is departure.",
+            "viaggio": "*Viaggio* is a trip."
+          },
+          "explanation": "*Andata e ritorno* = return; *solo andata* = one-way."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il treno parte dal ___ cinque. (The train leaves from platform five.)",
+          "options": [
+            "biglietto",
+            "orario",
+            "binario",
+            "ritardo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "biglietto": "*Biglietto* is the ticket.",
+            "orario": "*Orario* is the timetable.",
+            "ritardo": "*Ritardo* is a delay."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "A che ora ___ il treno? (What time does the train leave?)",
+          "options": [
+            "partono",
+            "parti",
+            "partiamo",
+            "parte"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "partono": "*Partono* is plural.",
+            "parti": "*Parti* is *tu*.",
+            "partiamo": "*Partiamo* is *noi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "A ticket for Rome",
+          "answers": [
+            "Un biglietto per Roma"
+          ],
+          "bank": [
+            "a",
+            "biglietto",
+            "di",
+            "per",
+            "roma",
+            "un",
+            "una"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Una biglietto per Roma",
+              "why": "*Biglietto* is masculine: *un*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "A return ticket for Milan, please",
+          "answers": [
+            "Un biglietto di andata e ritorno per Milano, per favore",
+            "Un biglietto di andata e ritorno per Milano per favore"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Un biglietto andata e ritorno per Milano, per favore",
+              "why": "Add *di*: *di andata e ritorno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "How much does the ticket cost?",
+          "answers": [
+            "Quanto costa il biglietto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quanto costano il biglietto",
+              "why": "One ticket: *costa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il treno parte alle dieci",
+          "answers": [
+            "The train leaves at ten",
+            "The train departs at ten"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il biglietto",
+              "en": "the ticket"
+            },
+            {
+              "it": "l'andata",
+              "en": "the outward trip"
+            },
+            {
+              "it": "il ritorno",
+              "en": "the return"
+            },
+            {
+              "it": "il binario",
+              "en": "the platform"
+            },
+            {
+              "it": "l'orario",
+              "en": "the timetable"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What time does the bus leave?",
+          "answers": [
+            "A che ora parte l'autobus"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A che ora partono l'autobus",
+              "why": "One bus: *parte*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The train leaves from platform three",
+          "answers": [
+            "Il treno parte dal binario tre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il treno parte da binario tre",
+              "why": "*Da* joins with the article: *dal binario*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u24l3",
+      "title": "Leaving and arriving: partire da, arrivare a",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il treno ___ a Roma alle otto. (The train arrives in Rome at eight.)",
+          "options": [
+            "arriva",
+            "arrivo",
+            "arrivano",
+            "arrivi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "arrivo": "*Arrivo* means \"I arrive\".",
+            "arrivano": "*Arrivano* is plural.",
+            "arrivi": "*Arrivi* is *tu*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Parto ___ Milano alle sette. (I leave from Milan at seven.)",
+          "options": [
+            "a",
+            "da",
+            "in",
+            "di"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "a": "*A* means \"to\". The starting point takes *da*.",
+            "in": "The starting point takes *da*.",
+            "di": "The starting point takes *da*."
+          },
+          "explanation": "From a place: *da*. To a city: *a*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Arrivo ___ Napoli domani. (I arrive in Naples tomorrow.)",
+          "options": [
+            "da",
+            "in",
+            "a",
+            "di"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "da": "*Da* means \"from\".",
+            "in": "Cities take *a*.",
+            "di": "Cities take *a*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il treno è ___ ritardo. (The train is late.)",
+          "options": [
+            "a",
+            "di",
+            "con",
+            "in"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "a": "The fixed phrase is *in ritardo*.",
+            "di": "The fixed phrase is *in ritardo*.",
+            "con": "The fixed phrase is *in ritardo*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The train is late",
+          "answers": [
+            "Il treno è in ritardo"
+          ],
+          "bank": [
+            "in",
+            "è",
+            "treno",
+            "il",
+            "la",
+            "tardi",
+            "a",
+            "ritardo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il treno è a ritardo",
+              "why": "The fixed phrase is *in ritardo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We leave from Rome at nine",
+          "answers": [
+            "Partiamo da Roma alle nove",
+            "Noi partiamo da Roma alle nove"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Partiamo a Roma alle nove",
+              "why": "The starting point takes *da*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The bus arrives in Milan at ten",
+          "answers": [
+            "L'autobus arriva a Milano alle dieci"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'autobus arriva da Milano alle dieci",
+              "why": "The destination takes *a*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il treno è in ritardo di dieci minuti",
+          "answers": [
+            "The train is ten minutes late",
+            "The train is late by ten minutes"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "partire da",
+              "en": "to leave from"
+            },
+            {
+              "it": "arrivare a",
+              "en": "to arrive in"
+            },
+            {
+              "it": "in ritardo",
+              "en": "late"
+            },
+            {
+              "it": "in anticipo",
+              "en": "early"
+            },
+            {
+              "it": "in orario",
+              "en": "on time"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The plane is on time",
+          "answers": [
+            "L'aereo è in orario"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'aereo è a orario",
+              "why": "The fixed phrase is *in orario*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "When do you arrive? (tu)",
+          "answers": [
+            "Quando arrivi",
+            "Tu quando arrivi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quando arriva",
+              "why": "*Arriva* is lui/lei. For *tu*: *arrivi*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u24l4",
+      "title": "At the hotel: una camera doppia",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei una ___ doppia. (I would like a double room.)",
+          "options": [
+            "camera",
+            "chiave",
+            "valigia",
+            "notte"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "chiave": "*Chiave* is the key.",
+            "valigia": "*Valigia* is the suitcase.",
+            "notte": "*Notte* is the night."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho una ___ per due notti. (I have a booking for two nights.)",
+          "options": [
+            "valigia",
+            "prenotazione",
+            "chiave",
+            "camera"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "valigia": "*Valigia* is the suitcase.",
+            "chiave": "*Chiave* is the key.",
+            "camera": "*Camera* is the room."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho dimenticato il ___. (I forgot my passport.)",
+          "options": [
+            "biglietto",
+            "binario",
+            "passaporto",
+            "bagno"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "biglietto": "*Biglietto* is the ticket.",
+            "binario": "*Binario* is the platform.",
+            "bagno": "*Bagno* is the bathroom."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La ___ è pesante. (The suitcase is heavy.)",
+          "options": [
+            "camera",
+            "chiave",
+            "notte",
+            "valigia"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "camera": "*Camera* is the room.",
+            "chiave": "*Chiave* is the key.",
+            "notte": "*Notte* is the night."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I would like a single room",
+          "answers": [
+            "Vorrei una camera singola"
+          ],
+          "bank": [
+            "camera",
+            "doppia",
+            "letto",
+            "singola",
+            "un",
+            "una",
+            "vorrei"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei un camera singola",
+              "why": "*Camera* is feminine: *una*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We have a booking for two nights",
+          "answers": [
+            "Abbiamo una prenotazione per due notti",
+            "Noi abbiamo una prenotazione per due notti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Abbiamo un prenotazione per due notti",
+              "why": "*Prenotazione* is feminine: *una*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Where is the key?",
+          "answers": [
+            "Dov'è la chiave"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dove sono la chiave",
+              "why": "One key: *dov'è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "La camera ha un bagno",
+          "answers": [
+            "The room has a bathroom"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "la camera",
+              "en": "the room"
+            },
+            {
+              "it": "la chiave",
+              "en": "the key"
+            },
+            {
+              "it": "la valigia",
+              "en": "the suitcase"
+            },
+            {
+              "it": "il passaporto",
+              "en": "the passport"
+            },
+            {
+              "it": "la prenotazione",
+              "en": "the booking"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The suitcase is in the room",
+          "answers": [
+            "La valigia è in camera",
+            "La valigia è nella camera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La valigia è in la camera",
+              "why": "*In* + *la* joins: *nella camera*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like a double room for three nights",
+          "answers": [
+            "Vorrei una camera doppia per tre notti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei una camera doppio per tre notti",
+              "why": "*Camera* is feminine: *doppia*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u24l5",
+      "title": "Mixed: planning a trip",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vado a Roma ___ treno. (I go to Rome by train.)",
+          "options": [
+            "in",
+            "con",
+            "a",
+            "da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "con": "Vehicles take *in*.",
+            "a": "*A* is only for *a piedi*.",
+            "da": "Vehicles take *in*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il treno ___ da Milano alle otto. (The train leaves from Milan at eight.)",
+          "options": [
+            "arriva",
+            "parte",
+            "partono",
+            "parto"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "arriva": "*Arriva* means \"arrives\".",
+            "partono": "*Partono* is plural.",
+            "parto": "*Parto* means \"I leave\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ è il binario? (Where is the platform?)",
+          "options": [
+            "Dove sono",
+            "Quando",
+            "Dov'è",
+            "Come"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Dove sono": "One platform: *dov'è*.",
+            "Quando": "*Quando* means \"when\".",
+            "Come": "*Come* means \"how\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Un biglietto di andata e ___. (A return ticket.)",
+          "options": [
+            "arrivo",
+            "partenza",
+            "viaggio",
+            "ritorno"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "arrivo": "*Arrivo* means arrival.",
+            "partenza": "*Partenza* means departure.",
+            "viaggio": "*Viaggio* means trip."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The train leaves from platform four",
+          "answers": [
+            "Il treno parte dal binario quattro"
+          ],
+          "bank": [
+            "arriva",
+            "treno",
+            "quattro",
+            "il",
+            "binario",
+            "in",
+            "dal",
+            "a",
+            "parte"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il treno parte da binario quattro",
+              "why": "*Da* joins with the article: *dal*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I travel to Naples by train",
+          "answers": [
+            "Viaggio a Napoli in treno",
+            "Io viaggio a Napoli in treno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Viaggio in Napoli in treno",
+              "why": "Cities take *a*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Dobbiamo partire alle sei",
+          "answers": [
+            "We must leave at six",
+            "We have to leave at six"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il treno",
+              "en": "the train"
+            },
+            {
+              "it": "il binario",
+              "en": "the platform"
+            },
+            {
+              "it": "in ritardo",
+              "en": "late"
+            },
+            {
+              "it": "una camera",
+              "en": "a room"
+            },
+            {
+              "it": "a piedi",
+              "en": "on foot"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I arrive in Rome tomorrow",
+          "answers": [
+            "Arrivo a Roma domani",
+            "Domani arrivo a Roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Arrivo da Roma domani",
+              "why": "The destination takes *a*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We go to the airport by bus",
+          "answers": [
+            "Andiamo all'aeroporto in autobus",
+            "Noi andiamo all'aeroporto in autobus"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Andiamo all'aeroporto con autobus",
+              "why": "Vehicles take *in*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The train is on time",
+          "answers": [
+            "Il treno è in orario"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il treno è a orario",
+              "why": "The fixed phrase is *in orario*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "aeroporto",
+      "en": "airport",
+      "gender": "m",
+      "plural": "aeroporti"
+    },
+    {
+      "it": "biglietto",
+      "en": "ticket",
+      "gender": "m",
+      "plural": "biglietti"
+    },
+    {
+      "it": "andata",
+      "en": "outward trip",
+      "gender": "f"
+    },
+    {
+      "it": "ritorno",
+      "en": "return",
+      "gender": "m"
+    },
+    {
+      "it": "binario",
+      "en": "platform",
+      "gender": "m",
+      "plural": "binari"
+    },
+    {
+      "it": "orario",
+      "en": "timetable, schedule",
+      "gender": "m",
+      "plural": "orari"
+    },
+    {
+      "it": "ritardo",
+      "en": "delay",
+      "gender": "m",
+      "plural": "ritardi"
+    },
+    {
+      "it": "anticipo",
+      "en": "advance",
+      "gender": "m"
+    },
+    {
+      "it": "camera",
+      "en": "room",
+      "gender": "f",
+      "plural": "camere"
+    },
+    {
+      "it": "chiave",
+      "en": "key",
+      "gender": "f",
+      "plural": "chiavi"
+    },
+    {
+      "it": "valigia",
+      "en": "suitcase",
+      "gender": "f",
+      "plural": "valigie"
+    },
+    {
+      "it": "passaporto",
+      "en": "passport",
+      "gender": "m",
+      "plural": "passaporti"
+    },
+    {
+      "it": "prenotazione",
+      "en": "booking",
+      "gender": "f",
+      "plural": "prenotazioni"
+    },
+    {
+      "it": "notte",
+      "en": "night",
+      "gender": "f",
+      "plural": "notti"
+    },
+    {
+      "it": "bagno",
+      "en": "bathroom",
+      "gender": "m",
+      "plural": "bagni"
+    },
+    {
+      "it": "viaggio",
+      "en": "trip, journey",
+      "gender": "m",
+      "plural": "viaggi"
+    },
+    {
+      "it": "partenza",
+      "en": "departure",
+      "gender": "f",
+      "plural": "partenze"
+    },
+    {
+      "it": "arrivo",
+      "en": "arrival",
+      "gender": "m",
+      "plural": "arrivi"
+    },
+    {
+      "it": "partire",
+      "en": "to leave"
+    },
+    {
+      "it": "arrivare",
+      "en": "to arrive"
+    },
+    {
+      "it": "minuto",
+      "en": "minute",
+      "gender": "m",
+      "plural": "minuti"
+    },
+    {
+      "it": "piedi",
+      "en": "feet"
+    }
+  ],
+  "glossary": {
+    "aeroporto": "airport",
+    "anticipo": "advance, early",
+    "bagno": "bathroom",
+    "bicicletta": "bicycle, bike",
+    "binario": "platform",
+    "camera": "room",
+    "dimenticato": "forgotten",
+    "doppia": "double (f.)",
+    "dov'": "where",
+    "in": "in, by (a vehicle)",
+    "minuti": "minutes",
+    "minuto": "minute",
+    "notte": "night",
+    "notti": "nights",
+    "ora": "hour, time, now",
+    "orario": "timetable, on time",
+    "partenza": "departure",
+    "passaporto": "passport",
+    "piedi": "feet",
+    "prenotazione": "booking",
+    "ritardo": "delay, late",
+    "ritorno": "return",
+    "singola": "single (f.)",
+    "valigia": "suitcase",
+    "viaggiamo": "we travel",
+    "viaggio": "trip"
+  }
+}

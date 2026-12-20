@@ -1,0 +1,1134 @@
+{
+  "id": "u22",
+  "order": 22,
+  "title": "Commands: parla!, mangiamo!, non parlare!",
+  "summary": "tu, noi, voi, Lei; vai, fai, sii; non + infinitive",
+  "concept": {
+    "id": "imperative",
+    "title": "Commands: parla!, mangiamo!, non parlare!",
+    "rule": "The imperative gives orders, advice and invitations. For **tu**, -are verbs take **-a** (*parla!*) and -ere / -ire verbs take **-i** (*scrivi!, dormi!*), which looks like the present tense, except for -are verbs. For **noi** (let us ...) and **voi** it is the same as the present: *mangiamo!, mangiate!* For formal **Lei** the endings swap: -are verbs take **-i** (*parli!*) and -ere / -ire verbs take **-a** (*scriva!, dorma!*). It is the form the polite \"you\" borrows from the subjunctive. Several common verbs are irregular in the *tu* form: **vai** (go), **fai** (do), **di'** (say), **sii** (be), **vieni** (come), **dai** (give). To tell someone **not** to, use **non** + the **infinitive**: *non parlare!* (for *tu*). For *voi*, *noi* and *Lei* just put *non* before the command: *non parlate!*",
+    "examples": [
+      {
+        "it": "**Mangia** la pasta!",
+        "en": "Eat the pasta! (tu)"
+      },
+      {
+        "it": "**Scrivi** una lettera!",
+        "en": "Write a letter! (tu)"
+      },
+      {
+        "it": "**Aspettate** qui!",
+        "en": "Wait here! (voi)"
+      },
+      {
+        "it": "**Prenda** il biglietto, signora.",
+        "en": "Take the ticket, madam. (formal)"
+      },
+      {
+        "it": "**Non parlare** in classe!",
+        "en": "Do not talk in class! (tu)"
+      }
+    ],
+    "compare": "English uses one form for everyone (\"Eat!\", \"Wait!\"). Italian changes the form with who you are speaking to: *tu* (a friend), *voi* (several people), *Lei* (formal), *noi* (\"let us\"). English \"Do not eat!\" adds \"do not\"; for one person Italian says *non mangiare!* with the infinitive.",
+    "table": {
+      "headers": [
+        "",
+        "parlare",
+        "scrivere",
+        "dormire"
+      ],
+      "rows": [
+        [
+          "tu",
+          "parl**a**!",
+          "scriv**i**!",
+          "dorm**i**!"
+        ],
+        [
+          "Lei",
+          "parl**i**!",
+          "scriv**a**!",
+          "dorm**a**!"
+        ],
+        [
+          "noi",
+          "parl**iamo**!",
+          "scriv**iamo**!",
+          "dorm**iamo**!"
+        ],
+        [
+          "voi",
+          "parl**ate**!",
+          "scriv**ete**!",
+          "dorm**ite**!"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u22l1",
+      "title": "Commands to tu",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ più piano! (Speak more slowly!)",
+          "options": [
+            "Parli",
+            "Parla",
+            "Parlo",
+            "Parlare"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Parli": "*Parli* is the formal *Lei* command, or the present. To a friend: *parla*.",
+            "Parlo": "*Parlo* means \"I speak\".",
+            "Parlare": "The infinitive is not a *tu* command (except in the negative)."
+          },
+          "explanation": "For *tu*: -are verbs end in -a (parla!), -ere / -ire verbs in -i (scrivi!, dormi!)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ la lettera! (Write the letter!)",
+          "options": [
+            "Scrive",
+            "Scriva",
+            "Scrivi",
+            "Scrivo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Scrive": "*Scrive* is lui/lei.",
+            "Scriva": "*Scriva* is the formal *Lei* command.",
+            "Scrivo": "*Scrivo* means \"I write\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ qui! (Wait here!)",
+          "options": [
+            "Aspetti",
+            "Aspetto",
+            "Aspettare",
+            "Aspetta"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Aspetti": "*Aspetti* is the formal command, or the present *tu*.",
+            "Aspetto": "*Aspetto* means \"I wait\".",
+            "Aspettare": "The infinitive is not a *tu* command."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ bene! (Sleep well!)",
+          "options": [
+            "Dormi",
+            "Dorma",
+            "Dormo",
+            "Dorme"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Dorma": "*Dorma* is the formal *Lei* command.",
+            "Dormo": "*Dormo* means \"I sleep\".",
+            "Dorme": "*Dorme* is lui/lei."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Eat the pasta!",
+          "answers": [
+            "Mangia la pasta"
+          ],
+          "bank": [
+            "mangi",
+            "il",
+            "mangiare",
+            "mangia",
+            "la",
+            "pasta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangi la pasta",
+              "why": "*Mangi* is the formal command, or the present. To a friend: *mangia*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Listen!",
+          "answers": [
+            "Ascolta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ascolti",
+              "why": "*Ascolti* is the formal command. To a friend: *ascolta*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Open the window!",
+          "answers": [
+            "Apri la finestra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Apra la finestra",
+              "why": "*Apra* is the formal command. To a friend (tu): *apri*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Chiudi la porta",
+          "answers": [
+            "Close the door",
+            "Shut the door"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "parla!",
+              "en": "speak!"
+            },
+            {
+              "it": "scrivi!",
+              "en": "write!"
+            },
+            {
+              "it": "ascolta!",
+              "en": "listen!"
+            },
+            {
+              "it": "apri!",
+              "en": "open!"
+            },
+            {
+              "it": "dormi!",
+              "en": "sleep!"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Read the book!",
+          "answers": [
+            "Leggi il libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Legge il libro",
+              "why": "*Legge* is lui/lei. The *tu* command is *leggi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Buy the bread!",
+          "answers": [
+            "Compra il pane"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Compri il pane",
+              "why": "*Compri* is the formal command. To a friend: *compra*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u22l2",
+      "title": "Commands to noi and voi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ insieme! (Let us eat together!)",
+          "options": [
+            "Mangiate",
+            "Mangiamo",
+            "Mangia",
+            "Mangiano"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Mangiate": "*Mangiate* is the *voi* command.",
+            "Mangia": "*Mangia* is the *tu* command.",
+            "Mangiano": "*Mangiano* means \"they eat\"."
+          },
+          "explanation": "*Noi* command = \"let us ...\": same as the present *noi* form."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ la finestra! (Open the window! to several people)",
+          "options": [
+            "Apriamo",
+            "Apri",
+            "Aprite",
+            "Aprono"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Apriamo": "*Apriamo* is \"let us open\".",
+            "Apri": "*Apri* is for one person.",
+            "Aprono": "*Aprono* means \"they open\"."
+          },
+          "explanation": "*Voi* command = same as the present *voi* form."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ con me! (Come with me! to several people)",
+          "options": [
+            "Veniamo",
+            "Vieni",
+            "Vengono",
+            "Venite"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Veniamo": "*Veniamo* is \"let us come\".",
+            "Vieni": "*Vieni* is for one person.",
+            "Vengono": "*Vengono* means \"they come\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ al cinema! (Let us go to the cinema!)",
+          "options": [
+            "Andiamo",
+            "Andate",
+            "Vai",
+            "Vanno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Andate": "*Andate* is the *voi* command.",
+            "Vai": "*Vai* is the *tu* command.",
+            "Vanno": "*Vanno* means \"they go\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Let us eat",
+          "answers": [
+            "Mangiamo"
+          ],
+          "bank": [
+            "mangiano",
+            "mangia",
+            "mangiate",
+            "mangiamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangiate",
+              "why": "*Mangiate* is for several people (\"you all\"). For \"let us\": *mangiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Listen, children!",
+          "answers": [
+            "Ascoltate, bambini",
+            "Bambini, ascoltate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ascoltiamo, bambini",
+              "why": "*Ascoltiamo* is \"let us listen\". To several people: *ascoltate*."
+            },
+            {
+              "wrong": "Ascolta, bambini",
+              "why": "*Ascolta* is for one person. To several: *ascoltate*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Let us wait here",
+          "answers": [
+            "Aspettiamo qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Aspettate qui",
+              "why": "*Aspettate* is for \"you all\". For \"let us\": *aspettiamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Scrivete una lettera",
+          "answers": [
+            "Write a letter"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mangiamo!",
+              "en": "let us eat!"
+            },
+            {
+              "it": "andiamo!",
+              "en": "let us go!"
+            },
+            {
+              "it": "aspettate!",
+              "en": "wait! (all of you)"
+            },
+            {
+              "it": "venite!",
+              "en": "come! (all of you)"
+            },
+            {
+              "it": "partiamo!",
+              "en": "let us leave!"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Come here, all of you!",
+          "answers": [
+            "Venite qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vieni qui",
+              "why": "*Vieni* is for one person. For several: *venite*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Let us sleep",
+          "answers": [
+            "Dormiamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dormite",
+              "why": "*Dormite* is for \"you all\". For \"let us\": *dormiamo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u22l3",
+      "title": "Formal commands: Lei",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ il biglietto, signora. (Take the ticket, madam.)",
+          "options": [
+            "Prendi",
+            "Prenda",
+            "Prende",
+            "Prendete"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Prendi": "*Prendi* is the *tu* command.",
+            "Prende": "*Prende* is lui/lei.",
+            "Prendete": "*Prendete* is for several people."
+          },
+          "explanation": "Formal commands swap the vowel: -are verbs end in -i (parli!), -ere / -ire verbs in -a (prenda!, dorma!)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ pure! (Come in, please go ahead, formal.)",
+          "options": [
+            "Entra",
+            "Entrate",
+            "Entri",
+            "Entro"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Entra": "*Entra* is the *tu* command.",
+            "Entrate": "*Entrate* is for several people.",
+            "Entro": "*Entro* means \"I enter\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___, signore. (Excuse me, sir.)",
+          "options": [
+            "scusa",
+            "scuso",
+            "scusare",
+            "scusi"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "scusa": "*Scusa* is the *tu* form.",
+            "scuso": "*Scuso* means \"I excuse\".",
+            "scusare": "You need the formal command: *scusi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ a destra! (Turn right! formal)",
+          "options": [
+            "Giri",
+            "Gira",
+            "Girate",
+            "Giro"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Gira": "*Gira* is the *tu* command.",
+            "Girate": "*Girate* is for several people.",
+            "Giro": "*Giro* means \"I turn\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Please come in",
+          "answers": [
+            "Entri pure"
+          ],
+          "bank": [
+            "pure",
+            "prego",
+            "entra",
+            "entri",
+            "entrate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Entra pure",
+              "why": "*Entra* is for a friend. In a formal situation: *entri*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Wait a moment, madam",
+          "answers": [
+            "Aspetti un momento, signora"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Aspetta un momento, signora",
+              "why": "*Aspetta* is the *tu* command. For a formal \"you\": *aspetti*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Excuse me, sir",
+          "answers": [
+            "Mi scusi, signore",
+            "Scusi, signore"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi scusa, signore",
+              "why": "The formal command is *scusi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Parli più piano, per favore",
+          "answers": [
+            "Speak more slowly, please",
+            "Speak more quietly, please",
+            "Speak more slowly please"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "parli!",
+              "en": "speak! (formal)"
+            },
+            {
+              "it": "scriva!",
+              "en": "write! (formal)"
+            },
+            {
+              "it": "prenda!",
+              "en": "take! (formal)"
+            },
+            {
+              "it": "aspetti!",
+              "en": "wait! (formal)"
+            },
+            {
+              "it": "dorma!",
+              "en": "sleep! (formal)"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Open the door, sir",
+          "answers": [
+            "Apra la porta, signore"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Apri la porta, signore",
+              "why": "*Apri* is the *tu* command. To a stranger: *apra*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Write the name, please",
+          "answers": [
+            "Scriva il nome, per favore"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Scrivi il nome, per favore",
+              "why": "*Scrivi* is the *tu* command. In a formal situation: *scriva*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u22l4",
+      "title": "Irregular: vai, fai, sii, vieni",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ a casa! (Go home!)",
+          "options": [
+            "Vado",
+            "Vai",
+            "Vanno",
+            "Andare"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Vado": "*Vado* means \"I go\".",
+            "Vanno": "*Vanno* means \"they go\".",
+            "Andare": "The *tu* command of *andare* is *vai*."
+          },
+          "explanation": "Irregular *tu* commands: vai (andare), fai (fare), di' (dire), sii (essere), vieni (venire), dai (dare)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ attenzione! (Pay attention! / Be careful!)",
+          "options": [
+            "Fa",
+            "Faccio",
+            "Fai",
+            "Fate"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Fa": "*Fa* is lui/lei.",
+            "Faccio": "*Faccio* means \"I do\".",
+            "Fate": "*Fate* is for several people."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ gentile! (Be kind!)",
+          "options": [
+            "Sei",
+            "Sia",
+            "Essere",
+            "Sii"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Sei": "*Sei* means \"you are\".",
+            "Sia": "*Sia* is the formal command.",
+            "Essere": "The *tu* command of *essere* is *sii*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ qui! (Come here!)",
+          "options": [
+            "Vieni",
+            "Venite",
+            "Vengo",
+            "Venire"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Venite": "*Venite* is for several people.",
+            "Vengo": "*Vengo* means \"I come\".",
+            "Venire": "The *tu* command is *vieni*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Go to the station!",
+          "answers": [
+            "Vai alla stazione"
+          ],
+          "bank": [
+            "vado",
+            "vanno",
+            "al",
+            "vai",
+            "alla",
+            "stazione"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Va alla stazione",
+              "why": "*Va* is lui/lei. The *tu* command is *vai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Come with me!",
+          "answers": [
+            "Vieni con me"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Venite con me",
+              "why": "*Venite* is for several people. To one person: *vieni*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Come here!",
+          "answers": [
+            "Vieni qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Venite qui",
+              "why": "*Venite* is for several people. To one person: *vieni*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Sii gentile",
+          "answers": [
+            "Be kind",
+            "Be nice"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "vai!",
+              "en": "go!"
+            },
+            {
+              "it": "fai!",
+              "en": "do! make!"
+            },
+            {
+              "it": "sii!",
+              "en": "be!"
+            },
+            {
+              "it": "vieni!",
+              "en": "come!"
+            },
+            {
+              "it": "dai!",
+              "en": "give!"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Be good!",
+          "answers": [
+            "Sii buono",
+            "Sii buona"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sei buono",
+              "why": "*Sei* means \"you are\". The command is *sii*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Go to the sea!",
+          "answers": [
+            "Vai al mare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Va al mare",
+              "why": "*Va* is lui/lei. The *tu* command is *vai*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u22l5",
+      "title": "Negative commands: non parlare!",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ tardi! (Do not be late! tu)",
+          "options": [
+            "arriva",
+            "arrivare",
+            "arrivi",
+            "arrivate"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "arriva": "In the negative *tu* command, use the infinitive: *non arrivare*.",
+            "arrivi": "For *tu*, use the infinitive: *non arrivare*.",
+            "arrivate": "*Arrivate* is for several people."
+          },
+          "explanation": "Negative command to *tu*: *non* + the infinitive (non parlare!, non mangiare!)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ la porta! (Do not close the door! tu)",
+          "options": [
+            "chiudi",
+            "chiuda",
+            "chiudere",
+            "chiudete"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "chiudi": "In the negative *tu* command, use the infinitive: *non chiudere*.",
+            "chiuda": "That is the formal form. For *tu*: *non chiudere*.",
+            "chiudete": "*Chiudete* is for several people."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ qui! (Do not wait here! voi)",
+          "options": [
+            "aspettare",
+            "aspetti",
+            "aspetta",
+            "aspettate"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "aspettare": "The infinitive is only for *tu*. For *voi* the command is the same as the positive.",
+            "aspetti": "*Aspetti* is the formal form.",
+            "aspetta": "*Aspetta* is for one person."
+          },
+          "explanation": "For *voi*, *noi* and *Lei* just add *non*: non aspettate!, non aspettiamo!, non aspetti!"
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ tardi, signore! (Do not be late, sir! formal)",
+          "options": [
+            "arrivi",
+            "arriva",
+            "arrivare",
+            "arrivate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "arriva": "*Arriva* is the *tu* command.",
+            "arrivare": "The infinitive is for *tu*. Formal: *arrivi*.",
+            "arrivate": "*Arrivate* is for several people."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Do not speak!",
+          "answers": [
+            "Non parlare"
+          ],
+          "bank": [
+            "parlare",
+            "parlate",
+            "parla",
+            "non",
+            "parli"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non parla",
+              "why": "For *tu*, use the infinitive: *non parlare*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do not eat the pizza! (tu)",
+          "answers": [
+            "Non mangiare la pizza"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non mangia la pizza",
+              "why": "For *tu*, use the infinitive: *non mangiare*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do not wait! (voi)",
+          "answers": [
+            "Non aspettate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non aspettare",
+              "why": "The infinitive is only for *tu*. For *voi*: *non aspettate*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non dormire!",
+          "answers": [
+            "Do not sleep",
+            "Don't sleep"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "non parlare!",
+              "en": "do not speak! (tu)"
+            },
+            {
+              "it": "non parlate!",
+              "en": "do not speak! (voi)"
+            },
+            {
+              "it": "non parli!",
+              "en": "do not speak! (formal)"
+            },
+            {
+              "it": "non parliamo!",
+              "en": "let us not speak!"
+            },
+            {
+              "it": "parla!",
+              "en": "speak! (tu)"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do not open the window, sir",
+          "answers": [
+            "Non apra la finestra, signore"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non aprire la finestra, signore",
+              "why": "The infinitive is for *tu*. Formal: *non apra*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do not be late, children!",
+          "answers": [
+            "Non arrivate tardi, bambini",
+            "Bambini, non arrivate tardi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non arrivare tardi, bambini",
+              "why": "The infinitive is for one person. For several: *non arrivate*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "porta",
+      "en": "door",
+      "gender": "f",
+      "plural": "porte"
+    },
+    {
+      "it": "lettera",
+      "en": "letter",
+      "gender": "f",
+      "plural": "lettere"
+    },
+    {
+      "it": "momento",
+      "en": "moment",
+      "gender": "m",
+      "plural": "momenti"
+    },
+    {
+      "it": "signora",
+      "en": "madam, Mrs",
+      "gender": "f"
+    },
+    {
+      "it": "signore",
+      "en": "sir, Mr",
+      "gender": "m"
+    },
+    {
+      "it": "piano",
+      "en": "slowly, quietly"
+    },
+    {
+      "it": "gentile",
+      "en": "kind, nice"
+    },
+    {
+      "it": "attenzione",
+      "en": "attention",
+      "gender": "f"
+    },
+    {
+      "it": "chiudere",
+      "en": "to close"
+    },
+    {
+      "it": "aprire",
+      "en": "to open"
+    },
+    {
+      "it": "girare",
+      "en": "to turn"
+    },
+    {
+      "it": "entrare",
+      "en": "to enter"
+    },
+    {
+      "it": "pure",
+      "en": "please (go ahead), also"
+    }
+  ],
+  "glossary": {
+    "aspettate": "wait! (all of you)",
+    "aspettiamo": "let us wait",
+    "attenzione": "attention",
+    "biglietto": "ticket",
+    "chiudere": "to close",
+    "chiudi": "close!",
+    "dorma": "sleep! (formal)",
+    "entrare": "to enter",
+    "entri": "come in! (formal)",
+    "gentile": "kind, nice",
+    "girare": "to turn",
+    "in": "in, by (a vehicle)",
+    "insieme": "together",
+    "mi": "to me, myself",
+    "momento": "moment",
+    "piano": "slowly, quietly",
+    "prenda": "take! (formal)",
+    "pure": "please, go ahead",
+    "signora": "madam, Mrs",
+    "signore": "sir, Mr",
+    "sii": "be!",
+    "venite": "come! (all of you)",
+    "vieni": "come!"
+  }
+}

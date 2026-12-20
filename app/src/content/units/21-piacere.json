@@ -1,0 +1,1151 @@
+{
+  "id": "u21",
+  "order": 21,
+  "title": "Liking things: mi piace, mi piacciono",
+  "summary": "mi piace il caffè, mi piacciono le mele; ti, gli, le, ci, vi; a me, a Marco",
+  "concept": {
+    "id": "piacere",
+    "title": "Liking things: mi piace, mi piacciono",
+    "rule": "Italian does not say \"I like pizza\". It says **\"pizza is pleasing to me\"**: *Mi piace la pizza*. The thing you like is the **subject**, so the verb agrees with it: **piace** for one thing (or an infinitive), **piacciono** for several things. The person who likes it is an **indirect pronoun** before the verb: **mi** (to me), **ti** (to you), **gli** (to him; also to them), **le** (to her; also formal *Lei*), **ci** (to us), **vi** (to you all). To make the person stand out use **a** + name or pronoun: *A Marco piace il caffè*, *A me piace, a te no*. Negative: **non** goes first: *Non mi piace*. With a verb after it, the verb stays singular: *Mi piace ballare*.",
+    "examples": [
+      {
+        "it": "**Mi piace** la pizza.",
+        "en": "I like pizza. (the pizza pleases me)"
+      },
+      {
+        "it": "**Mi piacciono** le mele.",
+        "en": "I like apples. (the apples please me)"
+      },
+      {
+        "it": "**Le piace** il caffè.",
+        "en": "She likes coffee."
+      },
+      {
+        "it": "**Non ci piace** aspettare.",
+        "en": "We do not like to wait."
+      },
+      {
+        "it": "**A Marco piace** il calcio.",
+        "en": "Marco likes football."
+      }
+    ],
+    "compare": "In English the person is the subject (\"I like the apples\"). In Italian the thing is the subject, so you must look at **what** is liked, not who likes it, to choose *piace* or *piacciono*. It is the same idea as English \"the apples please me\", only the order is flipped.",
+    "table": {
+      "headers": [
+        "person",
+        "pronoun",
+        "one thing",
+        "several things"
+      ],
+      "rows": [
+        [
+          "io",
+          "mi",
+          "mi piace",
+          "mi piacciono"
+        ],
+        [
+          "tu",
+          "ti",
+          "ti piace",
+          "ti piacciono"
+        ],
+        [
+          "lui / loro",
+          "gli",
+          "gli piace",
+          "gli piacciono"
+        ],
+        [
+          "lei / Lei",
+          "le",
+          "le piace",
+          "le piacciono"
+        ],
+        [
+          "noi",
+          "ci",
+          "ci piace",
+          "ci piacciono"
+        ],
+        [
+          "voi",
+          "vi",
+          "vi piace",
+          "vi piacciono"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u21l1",
+      "title": "Mi piace, mi piacciono",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ la pizza. (I like pizza.)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piaccio",
+            "piaci"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "piacciono": "*Piacciono* is for several things. One pizza: *piace*.",
+            "piaccio": "*Piaccio* would mean \"I am pleasing\". The verb agrees with the thing liked.",
+            "piaci": "*Piaci* means \"you are pleasing\"."
+          },
+          "explanation": "The verb agrees with the thing that is liked, not with the person who likes it."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ i biscotti. (I like the biscuits.)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piaccio",
+            "piaci"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "piace": "*Piace* is for one thing. *Biscotti* is plural: *piacciono*.",
+            "piaccio": "The verb agrees with the biscuits, not with \"I\".",
+            "piaci": "*Piaci* means \"you are pleasing\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ il caffè. (I like coffee.)",
+          "options": [
+            "piacciono",
+            "piaccio",
+            "piace",
+            "piacete"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "piacciono": "*Il caffè* is one thing.",
+            "piaccio": "The verb agrees with the coffee.",
+            "piacete": "*Piacete* means \"you all are pleasing\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ le mele. (I like apples.)",
+          "options": [
+            "piace",
+            "piaccio",
+            "piaci",
+            "piacciono"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "piace": "*Mele* is plural.",
+            "piaccio": "The verb agrees with the apples.",
+            "piaci": "*Piaci* means \"you are pleasing\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I like the book",
+          "answers": [
+            "Mi piace il libro"
+          ],
+          "bank": [
+            "i",
+            "il",
+            "la",
+            "libro",
+            "mi",
+            "piacciono",
+            "piace"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi piacciono il libro",
+              "why": "One book: *piace*."
+            },
+            {
+              "wrong": "Io piace il libro",
+              "why": "You need *mi* (\"to me\"), not *io*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I like the apples",
+          "answers": [
+            "Mi piacciono le mele"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi piace le mele",
+              "why": "The apples are plural: *piacciono*."
+            },
+            {
+              "wrong": "Mi piacciono la mela",
+              "why": "*Mele* and *la mela* are different. Keep it plural: *le mele*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Mi piace la musica",
+          "answers": [
+            "I like music",
+            "I like the music"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi piace",
+              "en": "I like it"
+            },
+            {
+              "it": "mi piacciono",
+              "en": "I like them"
+            },
+            {
+              "it": "ti piace",
+              "en": "you like it"
+            },
+            {
+              "it": "ti piacciono",
+              "en": "you like them"
+            },
+            {
+              "it": "piacere",
+              "en": "to like, to please"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I like the cinema",
+          "answers": [
+            "Mi piace il cinema"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi piacciono il cinema",
+              "why": "One cinema: *piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I like the shoes",
+          "answers": [
+            "Mi piacciono le scarpe"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi piace le scarpe",
+              "why": "Shoes are plural: *piacciono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Mi piacciono i gatti",
+          "answers": [
+            "I like cats",
+            "I like the cats"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u21l2",
+      "title": "Who likes it: ti, gli, le, ci, vi",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ti ___ la musica? (Do you like music?)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piaci",
+            "piaccio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "piacciono": "*La musica* is one thing.",
+            "piaci": "The verb agrees with the music.",
+            "piaccio": "The verb agrees with the music."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ piace il caffè. (He likes coffee.)",
+          "options": [
+            "Le",
+            "Gli",
+            "Mi",
+            "Ti"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Le": "*Le* means \"to her\".",
+            "Mi": "*Mi* means \"to me\".",
+            "Ti": "*Ti* means \"to you\"."
+          },
+          "explanation": "*Gli* = to him (and to them). *Le* = to her (and formal \"to you\")."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ piace la pizza. (She likes pizza.)",
+          "options": [
+            "Gli",
+            "Ci",
+            "Le",
+            "Vi"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Gli": "*Gli* means \"to him\".",
+            "Ci": "*Ci* means \"to us\".",
+            "Vi": "*Vi* means \"to you all\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ piacciono i film. (We like the films.)",
+          "options": [
+            "Mi",
+            "Vi",
+            "Gli",
+            "Ci"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Mi": "*Mi* means \"to me\".",
+            "Vi": "*Vi* means \"to you all\".",
+            "Gli": "*Gli* means \"to him\" or \"to them\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vi ___ il mare? (Do you all like the sea?)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piacete",
+            "piaci"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "piacciono": "*Il mare* is one thing.",
+            "piacete": "The verb agrees with the sea.",
+            "piaci": "The verb agrees with the sea."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "He likes the pasta",
+          "answers": [
+            "Gli piace la pasta"
+          ],
+          "bank": [
+            "gli",
+            "la",
+            "le",
+            "mi",
+            "pasta",
+            "piacciono",
+            "piace"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le piace la pasta",
+              "why": "*Le* means \"to her\". For \"him\": *gli*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She likes the books",
+          "answers": [
+            "Le piacciono i libri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Gli piacciono i libri",
+              "why": "*Gli* means \"to him\". For \"her\": *le*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do you like the film? (tu)",
+          "answers": [
+            "Ti piace il film"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ti piacciono il film",
+              "why": "One film: *piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ci piace il mare",
+          "answers": [
+            "We like the sea"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi piace",
+              "en": "I like it"
+            },
+            {
+              "it": "ti piace",
+              "en": "you like it"
+            },
+            {
+              "it": "gli piace",
+              "en": "he likes it"
+            },
+            {
+              "it": "le piace",
+              "en": "she likes it"
+            },
+            {
+              "it": "ci piace",
+              "en": "we like it"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They like the city",
+          "answers": [
+            "Gli piace la città"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le piace la città",
+              "why": "*Le* means \"to her\". For \"they\": *gli*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We like the shoes",
+          "answers": [
+            "Ci piacciono le scarpe"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ci piace le scarpe",
+              "why": "Shoes are plural: *piacciono*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u21l3",
+      "title": "Not liking, and liking to do",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non mi ___ la carne. (I do not like meat.)",
+          "options": [
+            "piacciono",
+            "piace",
+            "piaccio",
+            "piaci"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "piacciono": "*La carne* is one thing.",
+            "piaccio": "The verb agrees with the meat.",
+            "piaci": "The verb agrees with the meat."
+          },
+          "explanation": "To say \"do not like\", put *non* before the pronoun: *non mi piace*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non mi ___ le patate. (I do not like potatoes.)",
+          "options": [
+            "piace",
+            "piaccio",
+            "piacciono",
+            "piaci"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "piace": "*Patate* is plural.",
+            "piaccio": "The verb agrees with the potatoes.",
+            "piaci": "The verb agrees with the potatoes."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ ballare. (I like to dance.)",
+          "options": [
+            "piacciono",
+            "piaccio",
+            "ballo",
+            "piace"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "piacciono": "After *piace* an infinitive always keeps the verb singular.",
+            "piaccio": "The verb agrees with the dancing, not with \"I\".",
+            "ballo": "*Ballo* means \"I dance\". You need *piace*."
+          },
+          "explanation": "When what you like is an action (an infinitive), the verb is always singular: *mi piace ballare e cantare*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ti ___ viaggiare e leggere? (Do you like travelling and reading?)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piaci",
+            "piacete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "piacciono": "Even with two infinitives the verb stays singular.",
+            "piaci": "The verb agrees with the activities, not with \"you\".",
+            "piacete": "The verb agrees with the activities."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I do not like the coffee",
+          "answers": [
+            "Non mi piace il caffè"
+          ],
+          "bank": [
+            "il",
+            "piace",
+            "mi",
+            "non",
+            "la",
+            "ti",
+            "piacciono",
+            "caffè"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi non piace il caffè",
+              "why": "*Non* goes first: *non mi piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I do not like the apples",
+          "answers": [
+            "Non mi piacciono le mele"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non mi piace le mele",
+              "why": "The apples are plural: *piacciono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I like to eat",
+          "answers": [
+            "Mi piace mangiare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi piacciono mangiare",
+              "why": "After an infinitive the verb stays singular: *piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non mi piace lavorare",
+          "answers": [
+            "I do not like to work",
+            "I do not like working",
+            "I don't like to work",
+            "I don't like working"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "non mi piace",
+              "en": "I do not like it"
+            },
+            {
+              "it": "mi piace ballare",
+              "en": "I like to dance"
+            },
+            {
+              "it": "mi piace leggere",
+              "en": "I like to read"
+            },
+            {
+              "it": "non ti piace",
+              "en": "you do not like it"
+            },
+            {
+              "it": "non gli piace",
+              "en": "he does not like it"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She likes to sing",
+          "answers": [
+            "Le piace cantare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le piacciono cantare",
+              "why": "After an infinitive the verb stays singular: *piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We do not like to wait",
+          "answers": [
+            "Non ci piace aspettare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ci non piace aspettare",
+              "why": "*Non* goes first: *non ci piace*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u21l4",
+      "title": "A me, a te, a Marco",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ Marco piace la pizza. (Marco likes pizza.)",
+          "options": [
+            "Di",
+            "A",
+            "Da",
+            "Per"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Di": "The person who likes it takes *a*: *a Marco*.",
+            "Da": "The person who likes it takes *a*: *a Marco*.",
+            "Per": "The person who likes it takes *a*: *a Marco*."
+          },
+          "explanation": "Add *a* + name or pronoun to say who likes it: *A Marco piace*, *A me piace*, *A lei piace*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "A me ___ la musica, a te no. (I like music, you do not.)",
+          "options": [
+            "piacciono",
+            "piaccio",
+            "piace",
+            "piaci"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "piacciono": "*La musica* is one thing.",
+            "piaccio": "The verb agrees with the music.",
+            "piaci": "The verb agrees with the music."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "A Anna ___ i gatti. (Anna likes cats.)",
+          "options": [
+            "piace",
+            "piaccio",
+            "piacete",
+            "piacciono"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "piace": "*Gatti* is plural.",
+            "piaccio": "The verb agrees with the cats.",
+            "piacete": "The verb agrees with the cats."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "A noi ___ il mare. (We like the sea.)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piacciamo",
+            "piacete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "piacciono": "*Il mare* is one thing.",
+            "piacciamo": "The verb agrees with the sea.",
+            "piacete": "The verb agrees with the sea."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Marco likes the pizza",
+          "answers": [
+            "A Marco piace la pizza"
+          ],
+          "bank": [
+            "la",
+            "piace",
+            "marco",
+            "a",
+            "di",
+            "piacciono",
+            "gli",
+            "pizza"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Marco piace la pizza",
+              "why": "You need *a*: *a Marco piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Anna likes the cats",
+          "answers": [
+            "A Anna piacciono i gatti",
+            "Ad Anna piacciono i gatti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A Anna piace i gatti",
+              "why": "Cats are plural: *piacciono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I like coffee but you do not",
+          "answers": [
+            "A me piace il caffè, a te no",
+            "A me piace il caffè ma a te no"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "A Luca piace il calcio",
+          "answers": [
+            "Luca likes football"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "a me piace",
+              "en": "I like (emphasis)"
+            },
+            {
+              "it": "a te piace",
+              "en": "you like (emphasis)"
+            },
+            {
+              "it": "a lui piace",
+              "en": "he likes (emphasis)"
+            },
+            {
+              "it": "a lei piace",
+              "en": "she likes (emphasis)"
+            },
+            {
+              "it": "a noi piace",
+              "en": "we like (emphasis)"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He likes the sea, she likes the mountains",
+          "answers": [
+            "A lui piace il mare, a lei piacciono le montagne",
+            "A lui piace il mare ma a lei piacciono le montagne"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A lui piace il mare, a lei piace le montagne",
+              "why": "Mountains are plural: *piacciono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We like the cinema",
+          "answers": [
+            "A noi piace il cinema"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A noi piacciono il cinema",
+              "why": "One cinema: *piace*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u21l5",
+      "title": "Mixed: what do you like?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ le scarpe rosse. (I like the red shoes.)",
+          "options": [
+            "piace",
+            "piacciono",
+            "piaccio",
+            "piaci"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "piace": "The shoes are plural.",
+            "piaccio": "The verb agrees with the shoes.",
+            "piaci": "The verb agrees with the shoes."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ piace il pesce. (She does not like fish.)",
+          "options": [
+            "gli",
+            "mi",
+            "le",
+            "ci"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "gli": "*Gli* means \"to him\".",
+            "mi": "*Mi* means \"to me\".",
+            "ci": "*Ci* means \"to us\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ci ___ viaggiare. (We like to travel.)",
+          "options": [
+            "piacciono",
+            "piacciamo",
+            "piacete",
+            "piace"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "piacciono": "After an infinitive the verb stays singular.",
+            "piacciamo": "The verb agrees with the travelling.",
+            "piacete": "The verb agrees with the travelling."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Gli ___ i biscotti. (They like biscuits.)",
+          "options": [
+            "piacciono",
+            "piace",
+            "piaccio",
+            "piacete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "piace": "The biscuits are plural.",
+            "piaccio": "The verb agrees with the biscuits.",
+            "piacete": "The verb agrees with the biscuits."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I do not like the red shoes",
+          "answers": [
+            "Non mi piacciono le scarpe rosse"
+          ],
+          "bank": [
+            "piace",
+            "mi",
+            "rosse",
+            "non",
+            "scarpe",
+            "ti",
+            "le",
+            "rossa",
+            "piacciono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non mi piace le scarpe rosse",
+              "why": "Shoes are plural: *piacciono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They like to travel",
+          "answers": [
+            "Gli piace viaggiare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Gli piacciono viaggiare",
+              "why": "After an infinitive the verb stays singular."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do you like the film? (formal Lei)",
+          "answers": [
+            "Le piace il film"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ti piace il film",
+              "why": "*Ti* is informal. For formal *Lei*: *le*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non ci piacciono i film italiani",
+          "answers": [
+            "We do not like Italian films",
+            "We do not like the Italian films",
+            "We don't like Italian films"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi piace",
+              "en": "I like it"
+            },
+            {
+              "it": "non mi piacciono",
+              "en": "I do not like them"
+            },
+            {
+              "it": "a lui piace",
+              "en": "he likes it"
+            },
+            {
+              "it": "le piace ballare",
+              "en": "she likes to dance"
+            },
+            {
+              "it": "ci piace",
+              "en": "we like it"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I like the dress",
+          "answers": [
+            "Mi piace il vestito"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi piacciono il vestito",
+              "why": "One dress: *piace*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She does not like the cold",
+          "answers": [
+            "Non le piace il freddo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le non piace il freddo",
+              "why": "*Non* goes first: *non le piace*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "piacere",
+      "en": "to like, to please"
+    },
+    {
+      "it": "film",
+      "en": "film",
+      "gender": "m"
+    },
+    {
+      "it": "gatto",
+      "en": "cat",
+      "gender": "m",
+      "plural": "gatti"
+    },
+    {
+      "it": "montagna",
+      "en": "mountain",
+      "gender": "f",
+      "plural": "montagne"
+    },
+    {
+      "it": "musica",
+      "en": "music",
+      "gender": "f"
+    },
+    {
+      "it": "ballare",
+      "en": "to dance"
+    },
+    {
+      "it": "viaggiare",
+      "en": "to travel"
+    },
+    {
+      "it": "mi",
+      "en": "to me, myself"
+    },
+    {
+      "it": "ti",
+      "en": "to you, yourself"
+    },
+    {
+      "it": "gli",
+      "en": "the (m. pl.); to him, to them"
+    },
+    {
+      "it": "le",
+      "en": "the (f. pl.); to her; them (f.)"
+    },
+    {
+      "it": "ci",
+      "en": "to us"
+    },
+    {
+      "it": "vi",
+      "en": "to you all"
+    }
+  ],
+  "glossary": {
+    "ci": "to us; there",
+    "gli": "the (m. pl.); to him, to them",
+    "le": "the (f. pl.); to her; them (f.)",
+    "mi": "to me, myself",
+    "montagne": "mountains",
+    "piacciono": "are pleasing",
+    "piacere": "to like, to please",
+    "rosse": "red (f. pl.)",
+    "ti": "to you, yourself",
+    "vi": "to you all"
+  }
+}

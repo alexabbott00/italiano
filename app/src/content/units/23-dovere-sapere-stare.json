@@ -1,0 +1,1159 @@
+{
+  "id": "u23",
+  "order": 23,
+  "title": "Must, know and be doing",
+  "summary": "devo, so, conosco; sto mangiando",
+  "concept": {
+    "id": "dovere-sapere-stare",
+    "title": "Must, know and be doing",
+    "rule": "**Dovere** (to have to, must) is irregular: **devo, devi, deve, dobbiamo, dovete, devono**, followed by an infinitive: *devo studiare*. **Sapere** also is: **so, sai, sa, sappiamo, sapete, sanno**. It means \"to know\" a **fact** (*so la risposta*) or \"to know how to\" (*so nuotare*). For knowing **people and places** use **conoscere** (regular): *conosco Marco, conosco Roma*. The \"be doing\" form (progressive) is **stare + gerund**: *sto mangiando* (\"I am eating (right now)\"). The gerund is the stem + **-ando** for -are verbs and **-endo** for -ere / -ire verbs: *mangiando, leggendo, dormendo*. Irregular: *fare → facendo*, *dire → dicendo*.",
+    "examples": [
+      {
+        "it": "**Devo** studiare, **dobbiamo** partire.",
+        "en": "I must study, we must leave."
+      },
+      {
+        "it": "**So** nuotare ma **non so** la risposta.",
+        "en": "I can swim but I do not know the answer."
+      },
+      {
+        "it": "**Conosco** Marco e **conosco** Roma.",
+        "en": "I know Marco and I know Rome."
+      },
+      {
+        "it": "**Sto mangiando** la pizza.",
+        "en": "I am eating the pizza."
+      },
+      {
+        "it": "Che cosa **stai facendo**?",
+        "en": "What are you doing?"
+      }
+    ],
+    "compare": "English \"to know\" is one verb. Italian needs two: *sapere* for things you know as facts or skills, *conoscere* for people, places and things you are familiar with. English \"I am eating\" can also mean a habit; Italian uses *sto mangiando* only for what is happening right now. For a habit use the plain present: *mangio la pizza il sabato*.",
+    "table": {
+      "headers": [
+        "",
+        "dovere",
+        "sapere",
+        "stare"
+      ],
+      "rows": [
+        [
+          "io",
+          "devo",
+          "so",
+          "sto"
+        ],
+        [
+          "tu",
+          "devi",
+          "sai",
+          "stai"
+        ],
+        [
+          "lui/lei",
+          "deve",
+          "sa",
+          "sta"
+        ],
+        [
+          "noi",
+          "dobbiamo",
+          "sappiamo",
+          "stiamo"
+        ],
+        [
+          "voi",
+          "dovete",
+          "sapete",
+          "state"
+        ],
+        [
+          "loro",
+          "devono",
+          "sanno",
+          "stanno"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u23l1",
+      "title": "Dovere: devo, devi, deve",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ studiare. (I must study.)",
+          "options": [
+            "devi",
+            "devo",
+            "deve",
+            "dovo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "devi": "*Devi* is *tu*.",
+            "deve": "*Deve* is lui/lei.",
+            "dovo": "*Dovere* is irregular: *devo*."
+          },
+          "explanation": "*Dovere* is irregular: devo, devi, deve, dobbiamo, dovete, devono."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ partire. (We must leave.)",
+          "options": [
+            "dovemo",
+            "devono",
+            "dobbiamo",
+            "dovete"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "dovemo": "*Dovere* is irregular: *dobbiamo*.",
+            "devono": "*Devono* is *loro*.",
+            "dovete": "*Dovete* is *voi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ lavorare domani? (Do you have to work tomorrow?)",
+          "options": [
+            "devo",
+            "deve",
+            "dovi",
+            "devi"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "devo": "*Devo* is *io*.",
+            "deve": "*Deve* is lui/lei.",
+            "dovi": "*Dovere* is irregular: *devi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ aspettare. (They must wait.)",
+          "options": [
+            "devono",
+            "deve",
+            "dovono",
+            "dobbiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "deve": "*Deve* is one person.",
+            "dovono": "*Dovere* is irregular: *devono*.",
+            "dobbiamo": "*Dobbiamo* is *noi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ studiare di più. (You all must study more.)",
+          "options": [
+            "devi",
+            "dovete",
+            "devono",
+            "dobbiamo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "devi": "*Devi* is *tu*.",
+            "devono": "*Devono* is *loro*.",
+            "dobbiamo": "*Dobbiamo* is *noi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have to go",
+          "answers": [
+            "Devo andare"
+          ],
+          "bank": [
+            "andare",
+            "deve",
+            "devi",
+            "devo",
+            "vado"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Devo vado",
+              "why": "After *devo* use the infinitive: *andare*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We have to work",
+          "answers": [
+            "Dobbiamo lavorare",
+            "Noi dobbiamo lavorare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dobbiamo lavoriamo",
+              "why": "After *dobbiamo* use the infinitive: *lavorare*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Devi mangiare di più",
+          "answers": [
+            "You must eat more",
+            "You have to eat more"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "devo",
+              "en": "I must"
+            },
+            {
+              "it": "devi",
+              "en": "you must"
+            },
+            {
+              "it": "deve",
+              "en": "he/she must"
+            },
+            {
+              "it": "dobbiamo",
+              "en": "we must"
+            },
+            {
+              "it": "devono",
+              "en": "they must"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She has to wait",
+          "answers": [
+            "Deve aspettare",
+            "Lei deve aspettare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Devi aspettare",
+              "why": "*Devi* is *tu*. For she: *deve*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They must leave",
+          "answers": [
+            "Devono partire",
+            "Loro devono partire"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Deve partire",
+              "why": "They is plural: *devono*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u23l2",
+      "title": "Sapere: so, sai, sa",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ parlare italiano. (I know how to speak Italian.)",
+          "options": [
+            "sapo",
+            "sai",
+            "so",
+            "sa"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "sapo": "*Sapere* is irregular: *so*.",
+            "sai": "*Sai* is *tu*.",
+            "sa": "*Sa* is lui/lei."
+          },
+          "explanation": "*Sapere* is irregular: so, sai, sa, sappiamo, sapete, sanno."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ dove abita Marco? (Do you know where Marco lives?)",
+          "options": [
+            "sa",
+            "so",
+            "sapi",
+            "sai"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sa": "*Sa* is lui/lei.",
+            "so": "*So* is *io*.",
+            "sapi": "*Sapere* is irregular: *sai*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ cucinare. (She knows how to cook.)",
+          "options": [
+            "sa",
+            "sai",
+            "so",
+            "sape"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sai": "*Sai* is *tu*.",
+            "so": "*So* is *io*.",
+            "sape": "*Sapere* is irregular: *sa*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi non ___ la risposta. (We do not know the answer.)",
+          "options": [
+            "sapiamo",
+            "sappiamo",
+            "sanno",
+            "sapete"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "sapiamo": "*Sapere* has a double *p*: *sappiamo*.",
+            "sanno": "*Sanno* is *loro*.",
+            "sapete": "*Sapete* is *voi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ nuotare. (They know how to swim.)",
+          "options": [
+            "sa",
+            "sappiamo",
+            "sanno",
+            "sapete"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "sa": "*Sa* is one person.",
+            "sappiamo": "*Sappiamo* is *noi*.",
+            "sapete": "*Sapete* is *voi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I know the answer",
+          "answers": [
+            "So la risposta"
+          ],
+          "bank": [
+            "sai",
+            "conosco",
+            "sa",
+            "so",
+            "la",
+            "risposta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Conosco la risposta",
+              "why": "A fact is *sapere*, not *conoscere*: *so la risposta*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do you know where Marco lives? (tu)",
+          "answers": [
+            "Sai dove abita Marco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Conosci dove abita Marco",
+              "why": "A fact is *sapere*: *sai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non so nuotare",
+          "answers": [
+            "I cannot swim",
+            "I can't swim",
+            "I do not know how to swim",
+            "I don't know how to swim"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "so",
+              "en": "I know"
+            },
+            {
+              "it": "sai",
+              "en": "you know"
+            },
+            {
+              "it": "sa",
+              "en": "he/she knows"
+            },
+            {
+              "it": "sappiamo",
+              "en": "we know"
+            },
+            {
+              "it": "sanno",
+              "en": "they know"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They know how to swim",
+          "answers": [
+            "Sanno nuotare",
+            "Loro sanno nuotare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sa nuotare",
+              "why": "*Sa* is one person. For they: *sanno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We know the answer",
+          "answers": [
+            "Sappiamo la risposta",
+            "Noi sappiamo la risposta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sapiamo la risposta",
+              "why": "It has a double *p*: *sappiamo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u23l3",
+      "title": "Sapere or conoscere?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ Marco da due anni. (I have known Marco for two years.)",
+          "options": [
+            "so",
+            "sa",
+            "conosce",
+            "conosco"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "so": "*Sapere* is for facts and skills, not for people.",
+            "sa": "*Sa* is lui/lei, and *sapere* is for facts.",
+            "conosce": "*Conosce* is lui/lei."
+          },
+          "explanation": "*Conoscere* = know a person, a place, be familiar with. *Sapere* = know a fact, or know how to."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ dove abita Anna? (Do you know where Anna lives?)",
+          "options": [
+            "sai",
+            "conosci",
+            "so",
+            "conosce"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "conosci": "*Conoscere* is for people and places. A fact is *sapere*.",
+            "so": "*So* is *io*.",
+            "conosce": "*Conosce* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ Roma molto bene. (She knows Rome very well.)",
+          "options": [
+            "sa",
+            "conosce",
+            "sai",
+            "conosci"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "sa": "A place is *conoscere*.",
+            "sai": "*Sai* is *tu*.",
+            "conosci": "*Conosci* is *tu*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ la risposta. (I do not know the answer.)",
+          "options": [
+            "conosco",
+            "conosci",
+            "so",
+            "conosciamo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "conosco": "A fact is *sapere*, not *conoscere*.",
+            "conosci": "*Conosci* is *tu*, and facts need *sapere*.",
+            "conosciamo": "*Conosciamo* is *noi*, and facts need *sapere*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ bene la città. (We know the city well.)",
+          "options": [
+            "sappiamo",
+            "conoscete",
+            "conoscono",
+            "conosciamo"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sappiamo": "A place is *conoscere*.",
+            "conoscete": "*Conoscete* is *voi*.",
+            "conoscono": "*Conoscono* is *loro*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I know Anna",
+          "answers": [
+            "Conosco Anna"
+          ],
+          "bank": [
+            "anna",
+            "conosci",
+            "so",
+            "conosco",
+            "sai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "So Anna",
+              "why": "A person is *conoscere*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I know Rome",
+          "answers": [
+            "Conosco Roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "So Roma",
+              "why": "A place is *conoscere*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I know he is tired",
+          "answers": [
+            "So che è stanco",
+            "So che lui è stanco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Conosco che è stanco",
+              "why": "A fact is *sapere*: *so che*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Conosci quel ragazzo?",
+          "answers": [
+            "Do you know that boy",
+            "Do you know that guy"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "conosco Anna",
+              "en": "I know Anna"
+            },
+            {
+              "it": "so nuotare",
+              "en": "I know how to swim"
+            },
+            {
+              "it": "conosci Roma?",
+              "en": "do you know Rome?"
+            },
+            {
+              "it": "sai la risposta?",
+              "en": "do you know the answer?"
+            },
+            {
+              "it": "conosciamo Luca",
+              "en": "we know Luca"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We know Luca",
+          "answers": [
+            "Conosciamo Luca",
+            "Noi conosciamo Luca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sappiamo Luca",
+              "why": "A person is *conoscere*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do you know the answer? (tu)",
+          "answers": [
+            "Sai la risposta",
+            "Tu sai la risposta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Conosci la risposta",
+              "why": "A fact is *sapere*: *sai*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u23l4",
+      "title": "Stare + gerund: sto mangiando",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Sto ___ la pizza. (I am eating the pizza.)",
+          "options": [
+            "mangiando",
+            "mangiare",
+            "mangiato",
+            "mangio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mangiare": "After *sto* use the gerund: *mangiando*.",
+            "mangiato": "*Mangiato* is the past participle.",
+            "mangio": "*Mangio* means \"I eat\"."
+          },
+          "explanation": "Gerund: -are → -ando (mangiando), -ere/-ire → -endo (leggendo, dormendo)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Stai ___ un libro? (Are you reading a book?)",
+          "options": [
+            "leggere",
+            "leggendo",
+            "letto",
+            "leggo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "leggere": "After *stai* use the gerund: *leggendo*.",
+            "letto": "*Letto* is the past participle.",
+            "leggo": "*Leggo* means \"I read\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei sta ___. (She is sleeping.)",
+          "options": [
+            "dormire",
+            "dormito",
+            "dormendo",
+            "dorme"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "dormire": "After *sta* use the gerund: *dormendo*.",
+            "dormito": "*Dormito* is the past participle.",
+            "dorme": "*Dorme* means \"she sleeps\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Stiamo ___ la televisione. (We are watching TV.)",
+          "options": [
+            "guardare",
+            "guardato",
+            "guardiamo",
+            "guardando"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "guardare": "After *stiamo* use the gerund: *guardando*.",
+            "guardato": "*Guardato* is the past participle.",
+            "guardiamo": "*Guardiamo* means \"we watch\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am working",
+          "answers": [
+            "Sto lavorando"
+          ],
+          "bank": [
+            "lavorando",
+            "stai",
+            "lavoro",
+            "sto",
+            "lavorato"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sto lavorare",
+              "why": "After *sto* use the gerund: *lavorando*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She is reading a book",
+          "answers": [
+            "Sta leggendo un libro",
+            "Lei sta leggendo un libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sta leggere un libro",
+              "why": "After *sta* use the gerund: *leggendo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We are eating",
+          "answers": [
+            "Stiamo mangiando",
+            "Noi stiamo mangiando"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Siamo mangiando",
+              "why": "Use *stare*, not *essere*: *stiamo mangiando*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Stanno dormendo",
+          "answers": [
+            "They are sleeping"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "sto mangiando",
+              "en": "I am eating"
+            },
+            {
+              "it": "stai leggendo",
+              "en": "you are reading"
+            },
+            {
+              "it": "sta dormendo",
+              "en": "he/she is sleeping"
+            },
+            {
+              "it": "stiamo partendo",
+              "en": "we are leaving"
+            },
+            {
+              "it": "stanno lavorando",
+              "en": "they are working"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What are you doing? (tu)",
+          "answers": [
+            "Che cosa stai facendo",
+            "Cosa stai facendo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Che cosa stai fare",
+              "why": "After *stai* use the gerund: *facendo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am writing a letter",
+          "answers": [
+            "Sto scrivendo una lettera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sto scrivo una lettera",
+              "why": "After *sto* use the gerund: *scrivendo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u23l5",
+      "title": "Mixed: must, know, be doing",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Devo ___ a casa. (I must stay at home.)",
+          "options": [
+            "stare",
+            "sto",
+            "stai",
+            "stando"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sto": "After *devo* use the infinitive: *stare*.",
+            "stai": "After *devo* use the infinitive: *stare*.",
+            "stando": "*Stando* is the gerund, used after *stare*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ora ___ studiando. (Now I am studying.)",
+          "options": [
+            "stare",
+            "sto",
+            "stai",
+            "sta"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "stare": "You need a conjugated form: *sto*.",
+            "stai": "*Stai* is *tu*.",
+            "sta": "*Sta* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ cucinare? (Do you know how to cook?)",
+          "options": [
+            "conosci",
+            "sa",
+            "sai",
+            "so"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "conosci": "*Conoscere* is for people and places.",
+            "sa": "*Sa* is lui/lei.",
+            "so": "*So* is *io*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ conoscere Marco. (You all must meet Marco.)",
+          "options": [
+            "devi",
+            "devono",
+            "dobbiamo",
+            "dovete"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "devi": "*Devi* is *tu*.",
+            "devono": "*Devono* is *loro*.",
+            "dobbiamo": "*Dobbiamo* is *noi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I must study now",
+          "answers": [
+            "Devo studiare ora"
+          ],
+          "bank": [
+            "studio",
+            "stai",
+            "dobbiamo",
+            "devo",
+            "studiare",
+            "ora"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Devo studio ora",
+              "why": "After *devo* use the infinitive: *studiare*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She does not know how to cook",
+          "answers": [
+            "Non sa cucinare",
+            "Lei non sa cucinare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non sai cucinare",
+              "why": "*Sai* is *tu*. For she: *sa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We are leaving",
+          "answers": [
+            "Stiamo partendo",
+            "Noi stiamo partendo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Siamo partendo",
+              "why": "Use *stare*: *stiamo partendo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Devo sapere la verità",
+          "answers": [
+            "I must know the truth",
+            "I have to know the truth"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "devo",
+              "en": "I must"
+            },
+            {
+              "it": "so",
+              "en": "I know (a fact)"
+            },
+            {
+              "it": "conosco",
+              "en": "I know (a person)"
+            },
+            {
+              "it": "sto leggendo",
+              "en": "I am reading"
+            },
+            {
+              "it": "dobbiamo",
+              "en": "we must"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I am studying and she is sleeping",
+          "answers": [
+            "Sto studiando e lei sta dormendo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sto studiando e lei sta dormire",
+              "why": "After *sta* use the gerund: *dormendo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You must wait (tu)",
+          "answers": [
+            "Devi aspettare",
+            "Tu devi aspettare"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Devo aspettare",
+              "why": "*Devo* is *io*. For *tu*: *devi*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "dovere",
+      "en": "to have to, must"
+    },
+    {
+      "it": "sapere",
+      "en": "to know (a fact), to know how to"
+    },
+    {
+      "it": "stare",
+      "en": "to stay, to be (state)"
+    },
+    {
+      "it": "nuotare",
+      "en": "to swim"
+    },
+    {
+      "it": "risposta",
+      "en": "answer",
+      "gender": "f",
+      "plural": "risposte"
+    },
+    {
+      "it": "verità",
+      "en": "truth",
+      "gender": "f"
+    },
+    {
+      "it": "ragazzo",
+      "en": "boy, guy",
+      "gender": "m",
+      "plural": "ragazzi"
+    },
+    {
+      "it": "cucinare",
+      "en": "to cook"
+    },
+    {
+      "it": "adesso",
+      "en": "now"
+    }
+  ],
+  "glossary": {
+    "adesso": "now",
+    "conosciamo": "we know (a person)",
+    "deve": "he/she must",
+    "devi": "you must",
+    "devo": "I must",
+    "devono": "they must",
+    "dobbiamo": "we must",
+    "dormendo": "sleeping",
+    "dovere": "to have to, must",
+    "facendo": "doing",
+    "lavorando": "working",
+    "leggendo": "reading",
+    "mangiando": "eating",
+    "nuotare": "to swim",
+    "ora": "hour, time, now",
+    "partendo": "leaving",
+    "risposta": "answer",
+    "sa": "he/she knows",
+    "sai": "you know",
+    "sanno": "they know",
+    "sapere": "to know (a fact), to know how to",
+    "sappiamo": "we know",
+    "scrivendo": "writing",
+    "so": "I know",
+    "sta": "is, stays",
+    "stanno": "they are, they stay",
+    "stare": "to stay, to be",
+    "stiamo": "we are, we stay",
+    "studiando": "studying",
+    "verità": "truth"
+  }
+}

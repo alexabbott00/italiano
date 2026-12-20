@@ -19,6 +19,8 @@ const IRREGULAR: Record<string, string[]> = {
   venire: ['vengo', 'vieni', 'viene', 'veniamo', 'venite', 'vengono', 'venuto', 'venuta', 'venuti', 'venute', ...fut('verr'), 'venga', ...impf('veni')],
   uscire: ['esco', 'esci', 'esce', 'usciamo', 'uscite', 'escono', 'uscito', 'uscita', 'usciti', 'esca', ...impf('usci')],
   bere: ['bevo', 'bevi', 'beve', 'beviamo', 'bevete', 'bevono', 'bevuto', ...fut('berr'), 'bevevo', 'bevevi', 'beveva', 'bevevamo', 'bevevate', 'bevevano', 'beva'],
+  piacere: ['piaccio', 'piaci', 'piace', 'piacciamo', 'piacete', 'piacciono', 'piaciuto', 'piaciuta', ...fut('piacer'), 'piaceva', 'piacevano'],
+  conoscere: ['conosco', 'conosci', 'conosce', 'conosciamo', 'conoscete', 'conoscono', 'conosciuto', ...fut('conoscer'), 'conoscevo'],
   dare: ['do', 'dai', 'dà', 'diamo', 'date', 'danno', 'dato', ...fut('dar'), 'dia', ...impf('da')],
   stare: ['sto', 'stai', 'sta', 'stiamo', 'state', 'stanno', ...fut('star'), 'stia', ...impf('sta')],
   dovere: ['devo', 'devi', 'deve', 'dobbiamo', 'dovete', 'devono', 'dovuto', ...fut('dovr'), ...impf('dove')],

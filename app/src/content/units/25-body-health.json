@@ -1,0 +1,1225 @@
+{
+  "id": "u25",
+  "order": 25,
+  "title": "Body and health: mi fa male la testa",
+  "summary": "le mani, le braccia; ho mal di testa; mi lavo le mani",
+  "concept": {
+    "id": "body-health",
+    "title": "Body and health: mi fa male la testa",
+    "rule": "Italian names body parts with the **definite article**, not a possessive: *Mi lavo le mani* (not \"my hands\"), *Ho i capelli lunghi*. A few nouns have **irregular plurals**: **la mano → le mani** (feminine although it ends in -o), **il braccio → le braccia**, **il dito → le dita**, **l'orecchio → le orecchie**, while **l'occhio → gli occhi**. To say something hurts use **mi fa male** + singular or **mi fanno male** + plural: *Mi fa male la testa*, *Mi fanno male i piedi*. For aches use **mal di** + body part: *mal di testa, mal di denti, mal di pancia*. To say how you feel use **stare**: *sto bene, sto male*; but **sono malato** means \"I am ill\". You have a fever with **avere**: *ho la febbre, ho la tosse*. You go to the doctor with **da**: *vado dal medico*.",
+    "examples": [
+      {
+        "it": "Mi lavo **le mani**.",
+        "en": "I wash my hands."
+      },
+      {
+        "it": "Ho **mal di testa**.",
+        "en": "I have a headache."
+      },
+      {
+        "it": "Mi **fa male** la schiena.",
+        "en": "My back hurts."
+      },
+      {
+        "it": "Mi **fanno male** i piedi.",
+        "en": "My feet hurt."
+      },
+      {
+        "it": "**Sto male**: ho la febbre e vado dal medico.",
+        "en": "I feel ill: I have a fever and I am going to the doctor."
+      }
+    ],
+    "compare": "English uses \"my\" with body parts (\"my head hurts\"), Italian uses the article and a pronoun that shows whose it is: *mi fa male la testa* (\"the head hurts me\"). Also, English \"I am ill\" and \"I feel ill\" are two different things in Italian: *sono malato* (a condition) and *sto male* (how I feel now).",
+    "table": {
+      "headers": [
+        "singular",
+        "plural",
+        ""
+      ],
+      "rows": [
+        [
+          "la mano",
+          "le mani",
+          "f."
+        ],
+        [
+          "il braccio",
+          "le braccia",
+          "f. plural"
+        ],
+        [
+          "il dito",
+          "le dita",
+          "f. plural"
+        ],
+        [
+          "l'occhio",
+          "gli occhi",
+          "m."
+        ],
+        [
+          "l'orecchio",
+          "le orecchie",
+          "f. plural"
+        ],
+        [
+          "il piede",
+          "i piedi",
+          "m."
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u25l1",
+      "title": "The body: la testa, il piede",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Con gli ___ vedo. (I see with my eyes.)",
+          "options": [
+            "occhi",
+            "orecchie",
+            "mani",
+            "piedi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "orecchie": "*Orecchie* are ears.",
+            "mani": "*Mani* are hands.",
+            "piedi": "*Piedi* are feet."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Con le ___ ascolto la musica. (I listen to music with my ears.)",
+          "options": [
+            "occhi",
+            "orecchie",
+            "mani",
+            "gambe"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "occhi": "*Occhi* are eyes.",
+            "mani": "*Mani* are hands.",
+            "gambe": "*Gambe* are legs."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Con la ___ mangio. (I eat with my mouth.)",
+          "options": [
+            "naso",
+            "mano",
+            "bocca",
+            "testa"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "naso": "*Naso* is the nose.",
+            "mano": "*Mano* is the hand.",
+            "testa": "*Testa* is the head."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La ___ è lunga. (The leg is long.)",
+          "options": [
+            "gambe",
+            "gambo",
+            "piede",
+            "gamba"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "gambe": "*Gambe* is plural.",
+            "gambo": "*Gamba* is feminine.",
+            "piede": "*Piede* is the foot."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The head",
+          "answers": [
+            "La testa"
+          ],
+          "bank": [
+            "testa",
+            "gamba",
+            "il",
+            "la",
+            "le"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il testa",
+              "why": "*Testa* is feminine: *la*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The foot",
+          "answers": [
+            "Il piede"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La piede",
+              "why": "*Piede* is masculine: *il*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The mouth",
+          "answers": [
+            "La bocca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il bocca",
+              "why": "*Bocca* is feminine: *la*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "La gamba",
+          "answers": [
+            "The leg"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "la testa",
+              "en": "the head"
+            },
+            {
+              "it": "il naso",
+              "en": "the nose"
+            },
+            {
+              "it": "la bocca",
+              "en": "the mouth"
+            },
+            {
+              "it": "il piede",
+              "en": "the foot"
+            },
+            {
+              "it": "la gamba",
+              "en": "the leg"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The back",
+          "answers": [
+            "La schiena"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il schiena",
+              "why": "*Schiena* is feminine: *la*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The tooth",
+          "answers": [
+            "Il dente"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La dente",
+              "why": "*Dente* is masculine: *il*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u25l2",
+      "title": "Irregular plurals: le mani, le braccia",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho due ___. (I have two hands.)",
+          "options": [
+            "mani",
+            "mano",
+            "mane",
+            "mana"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "mano": "*Mano* is singular.",
+            "mane": "*Mano* has the irregular plural *mani*.",
+            "mana": "*Mano* has the irregular plural *mani*."
+          },
+          "explanation": "*Mano* is feminine despite the -o: la mano, le mani."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ha le ___ lunghe. (She has long arms.)",
+          "options": [
+            "bracci",
+            "braccia",
+            "braccie",
+            "braccio"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "bracci": "*Braccio* has the irregular plural *braccia* (feminine).",
+            "braccie": "The plural is *braccia*.",
+            "braccio": "*Braccio* is singular."
+          },
+          "explanation": "*Il braccio* → *le braccia*: masculine singular, feminine plural."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho dieci ___. (I have ten fingers.)",
+          "options": [
+            "diti",
+            "dito",
+            "dita",
+            "ditte"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "diti": "*Dito* has the irregular plural *dita*.",
+            "dito": "*Dito* is singular.",
+            "ditte": "The plural is *dita*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ha gli ___ verdi. (She has green eyes.)",
+          "options": [
+            "occhie",
+            "occhii",
+            "occhio",
+            "occhi"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "occhie": "*Occhio* is regular: *occhi*.",
+            "occhii": "It is spelt *occhi*.",
+            "occhio": "*Occhio* is singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have two hands",
+          "answers": [
+            "Ho due mani"
+          ],
+          "bank": [
+            "mano",
+            "mane",
+            "dita",
+            "ho",
+            "due",
+            "mani"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho due mano",
+              "why": "The plural of *mano* is *mani*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She has long arms",
+          "answers": [
+            "Ha le braccia lunghe",
+            "Lei ha le braccia lunghe"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha le bracci lunghi",
+              "why": "The plural is *le braccia* (feminine)."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He has ten fingers",
+          "answers": [
+            "Ha dieci dita",
+            "Lui ha dieci dita"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha dieci diti",
+              "why": "The plural is *dita*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho le mani fredde",
+          "answers": [
+            "I have cold hands",
+            "My hands are cold"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "la mano",
+              "en": "the hand"
+            },
+            {
+              "it": "le mani",
+              "en": "the hands"
+            },
+            {
+              "it": "il braccio",
+              "en": "the arm"
+            },
+            {
+              "it": "le braccia",
+              "en": "the arms"
+            },
+            {
+              "it": "il dito",
+              "en": "the finger"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The eyes are green",
+          "answers": [
+            "Gli occhi sono verdi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le occhi sono verdi",
+              "why": "*Occhio* is masculine: *gli occhi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have cold feet",
+          "answers": [
+            "Ho i piedi freddi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho le piedi freddi",
+              "why": "*Piede* is masculine: *i piedi*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u25l3",
+      "title": "It hurts: mi fa male, mal di",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho ___ di testa. (I have a headache.)",
+          "options": [
+            "mal",
+            "male",
+            "mali",
+            "malato"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "male": "The fixed phrase is *mal di testa*.",
+            "mali": "The fixed phrase is *mal di testa*.",
+            "malato": "*Malato* means ill."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ male la testa. (My head hurts.)",
+          "options": [
+            "fanno",
+            "fa",
+            "faccio",
+            "fai"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "fanno": "*Fanno* is for plurals. One head: *fa*.",
+            "faccio": "*Faccio* means \"I do\".",
+            "fai": "*Fai* is *tu*."
+          },
+          "explanation": "*Fa male* for one thing, *fanno male* for several."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ male i piedi. (My feet hurt.)",
+          "options": [
+            "fa",
+            "faccio",
+            "fanno",
+            "facciamo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "fa": "Feet are plural: *fanno*.",
+            "faccio": "*Faccio* means \"I do\".",
+            "facciamo": "*Facciamo* means \"we do\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ti ___ male la gola? (Does your throat hurt?)",
+          "options": [
+            "fanno",
+            "fai",
+            "fate",
+            "fa"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "fanno": "One throat: *fa*.",
+            "fai": "*Fai* is *tu*, but the verb agrees with the throat.",
+            "fate": "*Fate* is *voi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "My head hurts",
+          "answers": [
+            "Mi fa male la testa"
+          ],
+          "bank": [
+            "la",
+            "male",
+            "fa",
+            "mi",
+            "il",
+            "ho",
+            "fanno",
+            "testa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi fanno male la testa",
+              "why": "One head: *fa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My feet hurt",
+          "answers": [
+            "Mi fanno male i piedi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi fa male i piedi",
+              "why": "Feet are plural: *fanno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a stomach ache",
+          "answers": [
+            "Ho mal di pancia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho male di pancia",
+              "why": "The fixed phrase is *mal di pancia*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Mi fa male la schiena",
+          "answers": [
+            "My back hurts",
+            "I have a backache"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mal di testa",
+              "en": "headache"
+            },
+            {
+              "it": "mal di denti",
+              "en": "toothache"
+            },
+            {
+              "it": "mal di gola",
+              "en": "sore throat"
+            },
+            {
+              "it": "mal di pancia",
+              "en": "stomach ache"
+            },
+            {
+              "it": "mal di schiena",
+              "en": "backache"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Does your head hurt? (tu)",
+          "answers": [
+            "Ti fa male la testa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ti fanno male la testa",
+              "why": "One head: *fa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "His hands hurt",
+          "answers": [
+            "Gli fanno male le mani"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Gli fa male le mani",
+              "why": "Hands are plural: *fanno*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u25l4",
+      "title": "Feeling ill: sto male, ho la febbre",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Come stai? ___ bene, grazie. (How are you? I am well, thanks.)",
+          "options": [
+            "Sto",
+            "Sono",
+            "Ho",
+            "Faccio"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Sono": "For how you feel, Italian uses *stare*: *sto bene*.",
+            "Ho": "*Ho* means \"I have\".",
+            "Faccio": "*Faccio* means \"I do\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho la ___. (I have a fever.)",
+          "options": [
+            "tosse",
+            "febbre",
+            "gola",
+            "medico"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "tosse": "*Tosse* is a cough.",
+            "gola": "*Gola* is the throat.",
+            "medico": "*Medico* is the doctor."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho la ___. (I have a cough.)",
+          "options": [
+            "febbre",
+            "schiena",
+            "tosse",
+            "pancia"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "febbre": "*Febbre* is a fever.",
+            "schiena": "*Schiena* is the back.",
+            "pancia": "*Pancia* is the stomach."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Sono ___. (I am ill, a man speaking.)",
+          "options": [
+            "malata",
+            "malati",
+            "male",
+            "malato"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "malata": "*Malata* is feminine.",
+            "malati": "*Malati* is plural.",
+            "male": "*Male* is an adverb: *sto male*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I do not feel well",
+          "answers": [
+            "Non sto bene"
+          ],
+          "bank": [
+            "sono",
+            "male",
+            "ho",
+            "non",
+            "sto",
+            "bene"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non sono bene",
+              "why": "For how you feel, use *stare*: *non sto bene*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I have a fever",
+          "answers": [
+            "Ho la febbre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho febbre",
+              "why": "You need the article: *la febbre*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I must go to the doctor",
+          "answers": [
+            "Devo andare dal medico"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Devo andare al medico",
+              "why": "To a person, use *da*: *dal medico*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho il raffreddore",
+          "answers": [
+            "I have a cold"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "la febbre",
+              "en": "the fever"
+            },
+            {
+              "it": "la tosse",
+              "en": "the cough"
+            },
+            {
+              "it": "il raffreddore",
+              "en": "the cold"
+            },
+            {
+              "it": "il medico",
+              "en": "the doctor"
+            },
+            {
+              "it": "la medicina",
+              "en": "the medicine"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "How are you? (tu)",
+          "answers": [
+            "Come stai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Come sei",
+              "why": "*Come stai* is the usual way to ask how someone feels."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She is ill",
+          "answers": [
+            "È malata",
+            "Lei è malata"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È malato",
+              "why": "She is a woman: *malata*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u25l5",
+      "title": "Mixed: washing and hurting",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi lavo ___ mani. (I wash my hands.)",
+          "options": [
+            "le",
+            "la",
+            "i",
+            "gli"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "la": "*Mani* is plural: *le*.",
+            "i": "*Mano* is feminine: *le mani*.",
+            "gli": "*Gli* is masculine plural."
+          },
+          "explanation": "With body parts Italian uses the article, not \"my\": mi lavo le mani."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi spazzolo ___ denti. (I brush my teeth.)",
+          "options": [
+            "le",
+            "i",
+            "gli",
+            "il"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "le": "*Dente* is masculine: *i denti*.",
+            "gli": "*Denti* starts with a consonant: *i*.",
+            "il": "*Il* is singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Si lava ___ faccia. (He washes his face.)",
+          "options": [
+            "il",
+            "le",
+            "la",
+            "l'"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "il": "*Faccia* is feminine: *la*.",
+            "le": "*Le* is plural.",
+            "l'": "*Faccia* starts with a consonant."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi ___ male i denti. (My teeth hurt.)",
+          "options": [
+            "fa",
+            "faccio",
+            "fai",
+            "fanno"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "fa": "Teeth are plural: *fanno*.",
+            "faccio": "*Faccio* means \"I do\".",
+            "fai": "*Fai* means \"you do\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I wash my hands",
+          "answers": [
+            "Mi lavo le mani"
+          ],
+          "bank": [
+            "la",
+            "lavo",
+            "le",
+            "mani",
+            "mi",
+            "mie",
+            "ti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi lavo le mie mani",
+              "why": "Italian uses the article, not \"my\": *le mani*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She washes her face",
+          "answers": [
+            "Si lava la faccia",
+            "Lei si lava la faccia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Si lava la sua faccia",
+              "why": "Italian uses the article, not \"her\": *la faccia*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I brush my teeth",
+          "answers": [
+            "Mi spazzolo i denti",
+            "Mi lavo i denti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi spazzolo i miei denti",
+              "why": "Italian uses the article, not \"my\": *i denti*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Mi fa male il braccio",
+          "answers": [
+            "My arm hurts"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mi lavo le mani",
+              "en": "I wash my hands"
+            },
+            {
+              "it": "mi fa male la testa",
+              "en": "my head hurts"
+            },
+            {
+              "it": "ho la febbre",
+              "en": "I have a fever"
+            },
+            {
+              "it": "sto male",
+              "en": "I feel ill"
+            },
+            {
+              "it": "vado dal medico",
+              "en": "I go to the doctor"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My hands hurt and I have a fever",
+          "answers": [
+            "Mi fanno male le mani e ho la febbre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mi fa male le mani e ho la febbre",
+              "why": "Hands are plural: *fanno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He has a headache and a fever",
+          "answers": [
+            "Ha mal di testa e la febbre",
+            "Lui ha mal di testa e la febbre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ha mal di testa e febbre",
+              "why": "You need the article: *la febbre*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "testa",
+      "en": "head",
+      "gender": "f",
+      "plural": "teste"
+    },
+    {
+      "it": "faccia",
+      "en": "face",
+      "gender": "f",
+      "plural": "facce"
+    },
+    {
+      "it": "occhio",
+      "en": "eye",
+      "gender": "m",
+      "plural": "occhi"
+    },
+    {
+      "it": "orecchio",
+      "en": "ear",
+      "gender": "m",
+      "plural": "orecchie"
+    },
+    {
+      "it": "naso",
+      "en": "nose",
+      "gender": "m",
+      "plural": "nasi"
+    },
+    {
+      "it": "bocca",
+      "en": "mouth",
+      "gender": "f",
+      "plural": "bocche"
+    },
+    {
+      "it": "dente",
+      "en": "tooth",
+      "gender": "m",
+      "plural": "denti"
+    },
+    {
+      "it": "gola",
+      "en": "throat",
+      "gender": "f",
+      "plural": "gole"
+    },
+    {
+      "it": "braccio",
+      "en": "arm",
+      "gender": "m",
+      "plural": "braccia"
+    },
+    {
+      "it": "mano",
+      "en": "hand",
+      "gender": "f",
+      "plural": "mani"
+    },
+    {
+      "it": "dito",
+      "en": "finger",
+      "gender": "m",
+      "plural": "dita"
+    },
+    {
+      "it": "gamba",
+      "en": "leg",
+      "gender": "f",
+      "plural": "gambe"
+    },
+    {
+      "it": "piede",
+      "en": "foot",
+      "gender": "m",
+      "plural": "piedi"
+    },
+    {
+      "it": "schiena",
+      "en": "back",
+      "gender": "f",
+      "plural": "schiene"
+    },
+    {
+      "it": "pancia",
+      "en": "stomach, belly",
+      "gender": "f",
+      "plural": "pance"
+    },
+    {
+      "it": "febbre",
+      "en": "fever",
+      "gender": "f",
+      "plural": "febbri"
+    },
+    {
+      "it": "tosse",
+      "en": "cough",
+      "gender": "f",
+      "plural": "tossi"
+    },
+    {
+      "it": "raffreddore",
+      "en": "cold",
+      "gender": "m",
+      "plural": "raffreddori"
+    },
+    {
+      "it": "medico",
+      "en": "doctor",
+      "gender": "m",
+      "plural": "medici"
+    },
+    {
+      "it": "medicina",
+      "en": "medicine",
+      "gender": "f",
+      "plural": "medicine"
+    },
+    {
+      "it": "malato",
+      "en": "ill, sick"
+    },
+    {
+      "it": "male",
+      "en": "badly, pain"
+    },
+    {
+      "it": "lavarsi",
+      "en": "to wash (oneself)"
+    },
+    {
+      "it": "spazzolarsi",
+      "en": "to brush (oneself)"
+    }
+  ],
+  "glossary": {
+    "bocca": "mouth",
+    "braccia": "arms",
+    "braccio": "arm",
+    "dente": "tooth",
+    "denti": "teeth",
+    "dita": "fingers",
+    "dito": "finger",
+    "faccia": "face",
+    "febbre": "fever",
+    "fredde": "cold (f. pl.)",
+    "freddi": "cold (m. pl.)",
+    "gamba": "leg",
+    "gli": "the (m. pl.); to him, to them",
+    "gola": "throat",
+    "le": "the (f. pl.); to her; them (f.)",
+    "mal": "ache, pain, headache (mal di testa)",
+    "malata": "ill (f.)",
+    "malato": "ill (m.)",
+    "male": "badly, pain, hurts, hurt",
+    "mani": "hands",
+    "mano": "hand",
+    "medicina": "medicine",
+    "mi": "to me, myself",
+    "naso": "nose",
+    "occhi": "eyes",
+    "occhio": "eye",
+    "orecchio": "ear",
+    "pancia": "stomach, belly",
+    "piede": "foot",
+    "raffreddore": "cold",
+    "schiena": "back",
+    "spazzolarsi": "to brush (oneself)",
+    "spazzolo": "I brush",
+    "testa": "head",
+    "ti": "to you, yourself",
+    "tosse": "cough"
+  }
+}
