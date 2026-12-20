@@ -37,7 +37,9 @@ function textFeedback(
   if (v.status === 'correct') return { ok: true, title: 'Correct', lines: [] }
   if (v.status === 'accent' || v.status === 'typo')
     return { ok: true, title: 'Correct', lines: [v.note!] }
-  const lines = [v.why, ex.explanation].filter(Boolean) as string[]
+  // The exercise's own explanation was written for its main teaching point, which may have
+  // nothing to do with this slip. When we can name the exact difference, show only that.
+  const lines = (v.kind === 'diff' ? [v.why] : [v.why, ex.explanation]).filter(Boolean) as string[]
   return { ok: false, title: 'Not quite', lines, answer: v.canonical }
 }
 

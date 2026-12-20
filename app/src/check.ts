@@ -3,6 +3,8 @@ export type Verdict = {
   canonical: string
   note?: string
   why?: string
+  /** 'mistake' = matched a documented mistake; 'diff' = generated from the difference to the answer. */
+  kind?: 'mistake' | 'diff'
 }
 
 const stripAccents = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -53,13 +55,59 @@ function oneLetterTypo(input: string, target: string): boolean {
   return diffs === 1
 }
 
-/** True when the input is the target with exactly one word whose ending is wrong. */
-function wrongEnding(input: string, target: string): boolean {
-  const a = input.split(' ')
-  const b = target.split(' ')
-  if (a.length !== b.length) return false
-  const diff = a.map((w, i) => [w, b[i]]).filter(([x, y]) => x !== y)
-  return diff.length === 1 && diff[0][0].length >= 4 && lev(diff[0][0], diff[0][1]) === 1 && endingOnly(diff[0][0], diff[0][1])
+type Op = { kind: 'sub'; got: string; want: string } | { kind: 'miss'; want: string } | { kind: 'extra'; got: string }
+
+/** Word-level alignment of what the learner typed against one accepted answer. */
+function align(got: string[], want: string[]): { ops: Op[]; cost: number } {
+  const n = got.length
+  const m = want.length
+  const dp = Array.from({ length: n + 1 }, (_, i) => [i, ...Array(m).fill(0)])
+  for (let j = 1; j <= m; j++) dp[0][j] = j
+  const same = (x: string, y: string) => fold(x) === fold(y)
+  for (let i = 1; i <= n; i++)
+    for (let j = 1; j <= m; j++)
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + (same(got[i - 1], want[j - 1]) ? 0 : 1))
+  const ops: Op[] = []
+  let i = n
+  let j = m
+  while (i > 0 || j > 0) {
+    if (i > 0 && j > 0 && dp[i][j] === dp[i - 1][j - 1] + (same(got[i - 1], want[j - 1]) ? 0 : 1)) {
+      if (!same(got[i - 1], want[j - 1])) ops.unshift({ kind: 'sub', got: got[i - 1], want: want[j - 1] })
+      i--; j--
+    } else if (i > 0 && dp[i][j] === dp[i - 1][j] + 1) {
+      ops.unshift({ kind: 'extra', got: got[i - 1] })
+      i--
+    } else {
+      ops.unshift({ kind: 'miss', want: want[j - 1] })
+      j--
+    }
+  }
+  return { ops, cost: dp[n][m] }
+}
+
+/**
+ * Say exactly what is different between the learner's answer and the closest accepted answer,
+ * e.g. "You wrote *un*, but it should be *una*". Returns undefined when the answers are too
+ * different to point at one or two words.
+ */
+function describeDiff(input: string, answers: string[]): string | undefined {
+  const got = clean(input).split(' ')
+  let best: { ops: Op[]; cost: number } | undefined
+  for (const a of answers) {
+    const r = align(got, clean(a).split(' '))
+    if (!best || r.cost < best.cost) best = r
+  }
+  if (!best || best.ops.length === 0 || best.ops.length > 2) return undefined
+  return best.ops
+    .map((op) => {
+      if (op.kind === 'miss') return `You left out *${op.want}*.`
+      if (op.kind === 'extra') return `*${op.got}* is not needed here.`
+      const close = lev(fold(op.got), fold(op.want)) <= 2 && (endingOnly(fold(op.got), fold(op.want)) || fold(op.got)[0] === fold(op.want)[0])
+      return close
+        ? `You wrote *${op.got}*, but it should be *${op.want}*. Check the ending: it has to match the gender, number or person.`
+        : `You wrote *${op.got}*, but the sentence needs *${op.want}*.`
+    })
+    .join(' ')
 }
 
 const SUBJECT = new Set(['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro'])
@@ -107,11 +155,7 @@ export function checkText(
       return { status: 'typo', canonical: a, note: `Small typo. It's spelled: ${a}` }
 
   const m = mistakes.find((x) => fold(x.wrong) === fi)
-  if (m) return { status: 'wrong', canonical, why: m.why }
-  const near = answers.find((a) => wrongEnding(fi, fold(a)))
-  return {
-    status: 'wrong',
-    canonical,
-    why: near ? 'Close, but one word has the wrong ending. Check the person (who does it) or the gender and number.' : undefined,
-  }
+  if (m) return { status: 'wrong', canonical, why: m.why, kind: 'mistake' }
+  const diff = describeDiff(input, answers)
+  return { status: 'wrong', canonical, why: diff, kind: diff ? 'diff' : undefined }
 }
