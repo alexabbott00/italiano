@@ -1,0 +1,1246 @@
+{
+  "id": "u18",
+  "order": 18,
+  "title": "Places and directions: c'è, davanti a, a destra",
+  "summary": "c'è, ci sono; sopra, sotto, davanti a, vicino a; a destra, dritto",
+  "concept": {
+    "id": "places",
+    "title": "Places and directions: c'è, davanti a, a destra",
+    "rule": "To say that something **exists or is somewhere**, use **c'è** (there is) and **ci sono** (there are): *C'è un bar vicino a casa*. It is built from *ci* (\"there\") + *è / sono*, so the verb agrees with what comes after it. Words of place come in two groups. Some are followed directly by the noun: **sopra, sotto, dentro, fuori, dietro** (*sopra il tavolo*). Others need a small word first: **davanti a, accanto a, vicino a, di fronte a, lontano da** (*vicino alla stazione*), and that *a / da* joins with the article (*al, alla, dal, dalla*). For directions, **a destra**, **a sinistra** and **dritto** (straight on) say where to go. **Dov'è?** asks \"where is it?\".",
+    "examples": [
+      {
+        "it": "**C'è** un bar vicino a casa.",
+        "en": "There is a bar near the house."
+      },
+      {
+        "it": "**Ci sono** due ragazzi nel parco.",
+        "en": "There are two boys in the park."
+      },
+      {
+        "it": "Il libro è **sopra** il tavolo.",
+        "en": "The book is on the table."
+      },
+      {
+        "it": "La farmacia è **davanti al** cinema.",
+        "en": "The chemist is in front of the cinema."
+      },
+      {
+        "it": "La stazione è **a destra**, poi **dritto**.",
+        "en": "The station is on the right, then straight on."
+      }
+    ],
+    "compare": "English \"there is / there are\" changes with what follows, and so does Italian (*c'è* for one, *ci sono* for more). Also, English \"in front of / next to / near\" are phrases. Italian keeps the same idea but the *a* or *da* at the end merges with the article (*davanti a + il = davanti al*).",
+    "table": {
+      "headers": [
+        "direct (no a/da)",
+        "with a / da"
+      ],
+      "rows": [
+        [
+          "sopra, sotto",
+          "davanti a, accanto a"
+        ],
+        [
+          "dentro, fuori",
+          "vicino a, di fronte a"
+        ],
+        [
+          "dietro",
+          "lontano da"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u18l1",
+      "title": "There is, there are: c'è, ci sono",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ un bar vicino a casa. (There is a bar near the house.)",
+          "options": [
+            "Ci sono",
+            "C'è",
+            "È",
+            "Ci è"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Ci sono": "*Ci sono* is for several things. One bar: *c'è*.",
+            "È": "*È* means \"is\", without \"there\".",
+            "Ci è": "The fixed form is *c'è*."
+          },
+          "explanation": "*C'è* = there is. *Ci sono* = there are."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ due ragazzi nel parco. (There are two boys in the park.)",
+          "options": [
+            "C'è",
+            "Sono",
+            "Ci sono",
+            "Ci è"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "C'è": "*C'è* is for one. Two boys: *ci sono*.",
+            "Sono": "*Sono* means \"are\", without \"there\".",
+            "Ci è": "The fixed form is *ci sono*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Nella mia classe ___ venti studenti. (In my class there are twenty students.)",
+          "options": [
+            "c'è",
+            "sono",
+            "ci è",
+            "ci sono"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "c'è": "Twenty students: *ci sono*.",
+            "sono": "You need *ci* for \"there are\".",
+            "ci è": "The plural is *ci sono*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Nel frigorifero non ___ latte. (There is no milk in the fridge.)",
+          "options": [
+            "c'è",
+            "ci sono",
+            "è",
+            "ci è"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ci sono": "*Latte* is singular: *c'è*.",
+            "è": "You need *ci* for \"there is\".",
+            "ci è": "The form is *c'è*."
+          },
+          "explanation": "Negative: *non c'è*, *non ci sono*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "There is a bar near here",
+          "answers": [
+            "C'è un bar qui vicino"
+          ],
+          "bank": [
+            "bar",
+            "un",
+            "è",
+            "c'",
+            "due",
+            "ci sono",
+            "vicino",
+            "qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ci sono un bar qui vicino",
+              "why": "One bar: *c'è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "There are two restaurants in the town",
+          "answers": [
+            "Ci sono due ristoranti in città",
+            "In città ci sono due ristoranti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "C'è due ristoranti in città",
+              "why": "Plural: *ci sono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "C'è una farmacia vicino alla stazione",
+          "answers": [
+            "There is a chemist near the station",
+            "There is a pharmacy near the station"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "c'è",
+              "en": "there is"
+            },
+            {
+              "it": "ci sono",
+              "en": "there are"
+            },
+            {
+              "it": "non c'è",
+              "en": "there is not"
+            },
+            {
+              "it": "non ci sono",
+              "en": "there are not"
+            },
+            {
+              "it": "c'era",
+              "en": "there was"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Qui ___ molti turisti. (There are many tourists here.)",
+          "options": [
+            "c'è",
+            "ci sono",
+            "sono",
+            "è"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "c'è": "*Turisti* is plural: *ci sono*.",
+            "sono": "You need *ci*.",
+            "è": "You need *ci* and the plural: *ci sono*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "There is no bank here",
+          "answers": [
+            "Non c'è una banca qui",
+            "Qui non c'è una banca",
+            "Non c'è la banca qui"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non ci sono una banca qui",
+              "why": "One bank: *c'è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "There are not many people",
+          "answers": [
+            "Non ci sono molte persone"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non c'è molte persone",
+              "why": "*Persone* is plural: *ci sono*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u18l2",
+      "title": "On, under, inside, outside",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il libro è ___ il tavolo. (The book is on the table.)",
+          "options": [
+            "sotto",
+            "dentro",
+            "sopra",
+            "dietro"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "sotto": "*Sotto* means under.",
+            "dentro": "*Dentro* means inside.",
+            "dietro": "*Dietro* means behind."
+          },
+          "explanation": "*Sopra / sotto / dentro / fuori / dietro* are followed directly by the noun."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il gatto è ___ il letto. (The cat is under the bed.)",
+          "options": [
+            "sopra",
+            "fuori",
+            "dentro",
+            "sotto"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sopra": "*Sopra* means on top of.",
+            "fuori": "*Fuori* means outside.",
+            "dentro": "*Dentro* means inside."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Le chiavi sono ___ la borsa. (The keys are inside the bag.)",
+          "options": [
+            "dentro",
+            "fuori",
+            "sopra",
+            "sotto"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fuori": "*Fuori* means outside.",
+            "sopra": "*Sopra* means on top of.",
+            "sotto": "*Sotto* means under."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "I bambini giocano ___ casa. (The children play outside the house.)",
+          "options": [
+            "dentro",
+            "fuori",
+            "sopra",
+            "sotto"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "dentro": "*Dentro* means inside.",
+            "sopra": "*Sopra* means on top of.",
+            "sotto": "*Sotto* means under."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The cat is under the table",
+          "answers": [
+            "Il gatto è sotto il tavolo"
+          ],
+          "bank": [
+            "sopra",
+            "il",
+            "tavolo",
+            "il",
+            "sotto",
+            "la",
+            "è",
+            "dentro",
+            "gatto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il gatto è sotto al tavolo",
+              "why": "*Sotto* is followed directly by the noun: *sotto il tavolo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The book is on the chair",
+          "answers": [
+            "Il libro è sopra la sedia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il libro è sopra alla sedia",
+              "why": "*Sopra* takes the noun directly."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il cane è fuori",
+          "answers": [
+            "The dog is outside",
+            "The dog is out"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "sopra",
+              "en": "on, above"
+            },
+            {
+              "it": "sotto",
+              "en": "under"
+            },
+            {
+              "it": "dentro",
+              "en": "inside"
+            },
+            {
+              "it": "fuori",
+              "en": "outside"
+            },
+            {
+              "it": "dietro",
+              "en": "behind"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il telefono è ___ la sedia. (The phone is behind the chair.)",
+          "options": [
+            "davanti",
+            "sopra",
+            "dietro",
+            "dentro"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "davanti": "*Davanti* means in front.",
+            "sopra": "*Sopra* means on.",
+            "dentro": "*Dentro* means inside."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The keys are in the kitchen",
+          "answers": [
+            "Le chiavi sono in cucina",
+            "Le chiavi sono nella cucina"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le chiavi è in cucina",
+              "why": "*Chiavi* is plural: *sono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The pen is in the bag",
+          "answers": [
+            "La penna è nella borsa",
+            "La penna è dentro la borsa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La penna è nel borsa",
+              "why": "*Borsa* is feminine: *nella*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u18l3",
+      "title": "In front of, next to, near: davanti a, vicino a",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La farmacia è davanti ___ cinema. (The chemist is in front of the cinema.)",
+          "options": [
+            "il",
+            "del",
+            "allo",
+            "al"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "il": "*Davanti* needs *a*: *davanti al*.",
+            "del": "*Davanti* takes *a*, not *di*.",
+            "allo": "*Cinema* takes *al* (*il cinema*)."
+          },
+          "explanation": "*Davanti a, accanto a, vicino a* + article: a + il = al, a + la = alla, a + l' = all'."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Abito vicino ___ stazione. (I live near the station.)",
+          "options": [
+            "alla",
+            "la",
+            "della",
+            "al"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "la": "*Vicino* needs *a*: *vicino alla*.",
+            "della": "*Vicino* takes *a*, not *di*.",
+            "al": "*Stazione* is feminine: *alla*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il bar è accanto ___ banca. (The bar is next to the bank.)",
+          "options": [
+            "al",
+            "alla",
+            "dalla",
+            "la"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "al": "*Banca* is feminine: *alla*.",
+            "dalla": "*Accanto* takes *a*.",
+            "la": "You need *a*: *accanto alla*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco abita lontano ___ centro. (Marco lives far from the centre.)",
+          "options": [
+            "al",
+            "del",
+            "dal",
+            "il"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "al": "*Lontano* takes *da*: *lontano da*.",
+            "del": "*Lontano* takes *da*, not *di*.",
+            "il": "You need *da*: *lontano dal*."
+          },
+          "explanation": "*Lontano da* + article: da + il = dal, da + la = dalla."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The bank is near the station",
+          "answers": [
+            "La banca è vicino alla stazione"
+          ],
+          "bank": [
+            "al",
+            "banca",
+            "stazione",
+            "la",
+            "alla",
+            "dalla",
+            "vicino",
+            "lontano",
+            "è"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La banca è vicino la stazione",
+              "why": "*Vicino* needs *a*: *vicino alla*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The cinema is in front of the bar",
+          "answers": [
+            "Il cinema è davanti al bar"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il cinema è davanti il bar",
+              "why": "*Davanti* needs *a*: *davanti al*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "La scuola è lontano dalla stazione",
+          "answers": [
+            "The school is far from the station"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "davanti a",
+              "en": "in front of"
+            },
+            {
+              "it": "accanto a",
+              "en": "next to"
+            },
+            {
+              "it": "vicino a",
+              "en": "near"
+            },
+            {
+              "it": "lontano da",
+              "en": "far from"
+            },
+            {
+              "it": "di fronte a",
+              "en": "opposite"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il parco è ___ al museo. (The park is opposite the museum.)",
+          "options": [
+            "dietro",
+            "dentro",
+            "sopra",
+            "di fronte"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "dietro": "*Dietro* means behind.",
+            "dentro": "*Dentro* means inside.",
+            "sopra": "*Sopra* means on."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The pharmacy is next to the bank",
+          "answers": [
+            "La farmacia è accanto alla banca"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La farmacia è accanto la banca",
+              "why": "*Accanto* needs *a*: *accanto alla*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I live far from the centre",
+          "answers": [
+            "Abito lontano dal centro",
+            "Io abito lontano dal centro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Abito lontano al centro",
+              "why": "*Lontano* takes *da*: *dal*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u18l4",
+      "title": "Directions: a destra, a sinistra, dritto",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La stazione è ___ destra. (The station is on the right.)",
+          "options": [
+            "a",
+            "in",
+            "di",
+            "da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "in": "*A destra* is the fixed phrase.",
+            "di": "*A destra* is the fixed phrase.",
+            "da": "*A destra* is the fixed phrase."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La banca è a ___. (The bank is on the left.)",
+          "options": [
+            "destra",
+            "sinistra",
+            "dritto",
+            "dietro"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "destra": "*Destra* is right.",
+            "dritto": "*Dritto* is straight on.",
+            "dietro": "*Dietro* is behind."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Poi andate sempre ___. (Then you all go straight on.)",
+          "options": [
+            "destra",
+            "sinistra",
+            "dritto",
+            "dietro"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "destra": "*Destra* is right.",
+            "sinistra": "*Sinistra* is left.",
+            "dietro": "*Dietro* is behind."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Scusi, ___ la farmacia? (Excuse me, where is the chemist?)",
+          "options": [
+            "dove sono",
+            "dove",
+            "c'è",
+            "dov'è"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "dove sono": "*La farmacia* is singular: *dov'è*.",
+            "dove": "You need the verb: *dov'è*.",
+            "c'è": "*C'è* means \"there is\"."
+          },
+          "explanation": "*Dov'è* = *dove è* (\"where is\"). Plural: *dove sono*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The station is on the right",
+          "answers": [
+            "La stazione è a destra"
+          ],
+          "bank": [
+            "a",
+            "è",
+            "stazione",
+            "la",
+            "in",
+            "dritto",
+            "sinistra",
+            "destra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La stazione è in destra",
+              "why": "The fixed phrase is *a destra*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The bank is on the left",
+          "answers": [
+            "La banca è a sinistra"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La banca è in sinistra",
+              "why": "The fixed phrase is *a sinistra*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Dov'è la stazione?",
+          "answers": [
+            "Where is the station"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "a destra",
+              "en": "on the right"
+            },
+            {
+              "it": "a sinistra",
+              "en": "on the left"
+            },
+            {
+              "it": "dritto",
+              "en": "straight on"
+            },
+            {
+              "it": "la prima strada",
+              "en": "the first street"
+            },
+            {
+              "it": "la seconda strada",
+              "en": "the second street"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La farmacia è la ___ strada a sinistra. (The chemist is the first street on the left.)",
+          "options": [
+            "prima",
+            "primo",
+            "uno",
+            "un"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "primo": "*Strada* is feminine: *prima*.",
+            "uno": "Ordinals: *prima, seconda, terza*.",
+            "un": "Ordinals: *prima, seconda*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Where are the keys?",
+          "answers": [
+            "Dove sono le chiavi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dov'è le chiavi",
+              "why": "*Chiavi* is plural: *dove sono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The post office is straight on",
+          "answers": [
+            "L'ufficio postale è dritto",
+            "La posta è dritto",
+            "L'ufficio postale è sempre dritto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'ufficio postale è a dritto",
+              "why": "*Dritto* needs no *a*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u18l5",
+      "title": "Mixed: where is it?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ un supermercato qui vicino? (Is there a supermarket near here?)",
+          "options": [
+            "Ci sono",
+            "C'è",
+            "È",
+            "Dov'è"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Ci sono": "One supermarket: *c'è*.",
+            "È": "You need *ci* for \"is there\".",
+            "Dov'è": "*Dov'è* means \"where is\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il supermercato è ___ banca. (The supermarket is next to the bank.)",
+          "options": [
+            "accanto la",
+            "accanto della",
+            "accanto alla",
+            "accanto da"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "accanto la": "*Accanto* needs *a*: *alla*.",
+            "accanto della": "*Accanto* takes *a*, not *di*.",
+            "accanto da": "*Accanto* takes *a*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il libro è ___ la borsa. (The book is in the bag.)",
+          "options": [
+            "dentro alla",
+            "dentro di",
+            "fuori",
+            "dentro"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "dentro alla": "*Dentro* takes the noun directly: *dentro la borsa*.",
+            "dentro di": "No *di* needed here.",
+            "fuori": "*Fuori* means outside."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ nessuno. (There is nobody.)",
+          "options": [
+            "c'è",
+            "ci sono",
+            "è",
+            "sono"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ci sono": "*Nessuno* is singular: *c'è*.",
+            "è": "You need *ci*.",
+            "sono": "You need *ci* and singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Where is the museum?",
+          "answers": [
+            "Dov'è il museo"
+          ],
+          "bank": [
+            "c'è",
+            "dov'",
+            "dove",
+            "è",
+            "il",
+            "museo",
+            "sono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dove è il museo",
+              "why": "It is written *dov'è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "There are two chemists near here",
+          "answers": [
+            "Ci sono due farmacie qui vicino",
+            "Qui vicino ci sono due farmacie"
+          ],
+          "mistakes": [
+            {
+              "wrong": "C'è due farmacie qui vicino",
+              "why": "Plural: *ci sono*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il parco è dietro la scuola",
+          "answers": [
+            "The park is behind the school"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "dov'è?",
+              "en": "where is it?"
+            },
+            {
+              "it": "dove sono?",
+              "en": "where are they?"
+            },
+            {
+              "it": "qui vicino",
+              "en": "near here"
+            },
+            {
+              "it": "là",
+              "en": "over there"
+            },
+            {
+              "it": "in centro",
+              "en": "in the centre"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The cinema is on the left, near the park",
+          "answers": [
+            "Il cinema è a sinistra, vicino al parco",
+            "Il cinema è a sinistra vicino al parco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il cinema è a sinistra, vicino il parco",
+              "why": "*Vicino* needs *a*: *al parco*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Is there a chemist here?",
+          "answers": [
+            "C'è una farmacia qui",
+            "C'è una farmacia qui?"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ci sono una farmacia qui",
+              "why": "One chemist: *c'è*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The keys are under the table",
+          "answers": [
+            "Le chiavi sono sotto il tavolo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le chiavi è sotto il tavolo",
+              "why": "*Chiavi* is plural: *sono*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "sopra",
+      "en": "on, above"
+    },
+    {
+      "it": "sotto",
+      "en": "under"
+    },
+    {
+      "it": "dentro",
+      "en": "inside"
+    },
+    {
+      "it": "fuori",
+      "en": "outside"
+    },
+    {
+      "it": "dietro",
+      "en": "behind"
+    },
+    {
+      "it": "davanti a",
+      "en": "in front of"
+    },
+    {
+      "it": "accanto a",
+      "en": "next to"
+    },
+    {
+      "it": "vicino a",
+      "en": "near"
+    },
+    {
+      "it": "lontano da",
+      "en": "far from"
+    },
+    {
+      "it": "di fronte a",
+      "en": "opposite"
+    },
+    {
+      "it": "destra",
+      "en": "right",
+      "gender": "f"
+    },
+    {
+      "it": "sinistra",
+      "en": "left",
+      "gender": "f"
+    },
+    {
+      "it": "dritto",
+      "en": "straight on"
+    },
+    {
+      "it": "strada",
+      "en": "street",
+      "gender": "f",
+      "plural": "strade"
+    },
+    {
+      "it": "stazione",
+      "en": "station",
+      "gender": "f",
+      "plural": "stazioni"
+    },
+    {
+      "it": "banca",
+      "en": "bank",
+      "gender": "f",
+      "plural": "banche"
+    },
+    {
+      "it": "farmacia",
+      "en": "chemist, pharmacy",
+      "gender": "f",
+      "plural": "farmacie"
+    },
+    {
+      "it": "parco",
+      "en": "park",
+      "gender": "m",
+      "plural": "parchi"
+    },
+    {
+      "it": "museo",
+      "en": "museum",
+      "gender": "m",
+      "plural": "musei"
+    },
+    {
+      "it": "bar",
+      "en": "bar, café",
+      "gender": "m"
+    },
+    {
+      "it": "supermercato",
+      "en": "supermarket",
+      "gender": "m",
+      "plural": "supermercati"
+    },
+    {
+      "it": "letto",
+      "en": "bed",
+      "gender": "m",
+      "plural": "letti"
+    },
+    {
+      "it": "sedia",
+      "en": "chair",
+      "gender": "f",
+      "plural": "sedie"
+    },
+    {
+      "it": "cucina",
+      "en": "kitchen",
+      "gender": "f",
+      "plural": "cucine"
+    },
+    {
+      "it": "cinema",
+      "en": "cinema",
+      "gender": "m"
+    },
+    {
+      "it": "centro",
+      "en": "centre",
+      "gender": "m",
+      "plural": "centri"
+    },
+    {
+      "it": "persona",
+      "en": "person",
+      "gender": "f",
+      "plural": "persone"
+    },
+    {
+      "it": "turista",
+      "en": "tourist",
+      "gender": "m",
+      "plural": "turisti"
+    },
+    {
+      "it": "posta",
+      "en": "post office",
+      "gender": "f"
+    }
+  ],
+  "glossary": {
+    "accanto": "next to",
+    "bambini": "children",
+    "bar": "bar",
+    "c'": "there (c'è = there is)",
+    "città": "city, town",
+    "cucina": "kitchen, (he/she) cooks",
+    "davanti": "in front",
+    "dentro": "inside",
+    "destra": "right",
+    "dietro": "behind",
+    "dov'": "where",
+    "dritto": "straight on",
+    "farmacie": "chemists",
+    "frigorifero": "fridge",
+    "fronte": "front",
+    "fuori": "outside",
+    "giocano": "they play",
+    "lontano": "far",
+    "là": "over there",
+    "molte": "many (f.)",
+    "molti": "many",
+    "museo": "museum",
+    "persona": "person",
+    "persone": "people",
+    "posta": "post office",
+    "postale": "postal",
+    "ristoranti": "restaurants",
+    "scusi": "excuse me",
+    "seconda": "second (f.)",
+    "sedia": "chair",
+    "sinistra": "left",
+    "sopra": "on, above",
+    "sotto": "under",
+    "strada": "street",
+    "supermercato": "supermarket",
+    "turista": "tourist",
+    "turisti": "tourists",
+    "vicino": "near"
+  }
+}

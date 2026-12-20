@@ -1,0 +1,1220 @@
+{
+  "id": "u17",
+  "order": 17,
+  "title": "Comparing: più di, come, il più",
+  "summary": "più alto di, alta come, il più alto; migliore, meglio",
+  "concept": {
+    "id": "comparatives",
+    "title": "Comparing: più di, come, il più",
+    "rule": "To compare two things put **più** (more) or **meno** (less) before the adjective and **di** before the thing you compare with: *Marco è più alto di Luca*. Use **che** instead of *di* when the two things you compare are the same kind of word: two adjectives (*più simpatico che intelligente*), two nouns (*più libri che penne*), or two places (*più a Roma che a Milano*). For \"as ... as\" use **come**: *Anna è alta come Luca*. The superlative is the article + *più*: ***il più alto*** (\"the tallest\"), followed by **di** for the group: *il più alto della classe*. Some adjectives have special forms: *buono → migliore*, *cattivo → peggiore*, and the adverbs *bene → meglio*, *male → peggio*.",
+    "examples": [
+      {
+        "it": "Marco è **più alto di** Luca.",
+        "en": "Marco is taller than Luca."
+      },
+      {
+        "it": "Questo libro è **meno caro del** mio.",
+        "en": "This book is less expensive than mine."
+      },
+      {
+        "it": "Anna è alta **come** Luca.",
+        "en": "Anna is as tall as Luca."
+      },
+      {
+        "it": "Ho **più** libri **che** penne.",
+        "en": "I have more books than pens."
+      },
+      {
+        "it": "Marco è **il più alto della** classe.",
+        "en": "Marco is the tallest in the class."
+      }
+    ],
+    "compare": "English adds *-er* (taller) or uses \"more\" (more expensive). Italian always uses *più* with the plain adjective, so there is no change to learn, only the choice between *di* (\"than\" before one thing) and *che* (\"than\" between two of the same kind). The superlative simply adds the article: *il più* = \"the most\".",
+    "table": {
+      "headers": [
+        "",
+        "pattern",
+        "example"
+      ],
+      "rows": [
+        [
+          "more",
+          "più + adj. + di",
+          "Anna è più alta di Luca"
+        ],
+        [
+          "less",
+          "meno + adj. + di",
+          "Luca è meno alto di Anna"
+        ],
+        [
+          "as ... as",
+          "adj. + come",
+          "Anna è alta come Marco"
+        ],
+        [
+          "the most",
+          "il/la più + adj.",
+          "Anna è la più alta"
+        ],
+        [
+          "better",
+          "migliore / meglio",
+          "Questo è migliore. Parli meglio."
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u17l1",
+      "title": "More and less: più, meno, di",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco è ___ alto di Luca. (Marco is taller than Luca.)",
+          "options": [
+            "più",
+            "meno",
+            "come",
+            "che"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "meno": "*Meno* means less: Marco would be shorter.",
+            "come": "*Come* means \"as ... as\".",
+            "che": "*Che* is for comparing two words of the same kind. Before one person use *di*."
+          },
+          "explanation": "*Più ... di* = \"more ... than\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il treno è più veloce ___ autobus. (The train is faster than the bus.)",
+          "options": [
+            "che",
+            "dell'",
+            "di",
+            "del"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "che": "*Che* is for two adjectives or nouns. Before *autobus* use *di*.",
+            "di": "*Di* + *l'autobus* becomes *dell'autobus*.",
+            "del": "*Autobus* starts with a vowel: *dell'*."
+          },
+          "explanation": "*Di* joins with the article: di + il = del, di + la = della, di + l' = dell'."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La macchina è ___ cara della bicicletta. (The car is more expensive than the bike.)",
+          "options": [
+            "meno",
+            "così",
+            "più",
+            "tanto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "meno": "*Meno* would mean cheaper.",
+            "così": "*Così* needs *come*.",
+            "tanto": "*Tanto* needs *quanto*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il tè è ___ caro del caffè. (Tea is cheaper than coffee, literally \"less dear\".)",
+          "options": [
+            "più",
+            "come",
+            "che",
+            "meno"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "più": "*Più* would mean more expensive.",
+            "come": "*Come* would mean equally expensive.",
+            "che": "*Che* is not used before one thing."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Anna is older than Marco",
+          "answers": [
+            "Anna è più vecchia di Marco"
+          ],
+          "bank": [
+            "meno",
+            "è",
+            "marco",
+            "anna",
+            "di",
+            "che",
+            "vecchia",
+            "vecchio",
+            "più"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Anna è più vecchio di Marco",
+              "why": "The adjective agrees with *Anna*: *vecchia*."
+            },
+            {
+              "wrong": "Anna è più vecchia che Marco",
+              "why": "Before one person use *di*, not *che*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The train is faster than the bus",
+          "answers": [
+            "Il treno è più veloce dell'autobus"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il treno è più veloce che l'autobus",
+              "why": "Before one thing use *di*: *dell'autobus*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Roma è più grande di Milano",
+          "answers": [
+            "Rome is bigger than Milan",
+            "Rome is larger than Milan"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "più alto",
+              "en": "taller"
+            },
+            {
+              "it": "meno caro",
+              "en": "cheaper"
+            },
+            {
+              "it": "più lento",
+              "en": "slower"
+            },
+            {
+              "it": "più giovane",
+              "en": "younger"
+            },
+            {
+              "it": "meno difficile",
+              "en": "easier"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questo esercizio è ___ difficile del primo. (This exercise is less difficult than the first.)",
+          "options": [
+            "meno",
+            "più",
+            "come",
+            "che"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "più": "*Più* would mean more difficult.",
+            "come": "*Come* would mean equally difficult.",
+            "che": "*Che* is not used before one thing."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The bus is slower than the train",
+          "answers": [
+            "L'autobus è più lento del treno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'autobus è più lento che il treno",
+              "why": "Before one thing use *di*: *del treno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Luca is younger than Anna",
+          "answers": [
+            "Luca è più giovane di Anna"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Luca è più giovane che Anna",
+              "why": "Use *di* before a single person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u17l2",
+      "title": "As ... as: come",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Anna è alta ___ Luca. (Anna is as tall as Luca.)",
+          "options": [
+            "di",
+            "come",
+            "che",
+            "più"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "di": "*Di* is \"than\". For \"as ... as\" use *come*.",
+            "che": "*Che* is \"than\".",
+            "più": "*Più* would need *di*."
+          },
+          "explanation": "Equality: adjective + *come* (\"as\"), or *così ... come* / *tanto ... quanto* for emphasis."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il caffè è caldo ___ il tè. (The coffee is as hot as the tea.)",
+          "options": [
+            "di",
+            "che",
+            "come",
+            "quanto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "di": "*Di* means \"than\".",
+            "che": "*Che* means \"than\".",
+            "quanto": "*Quanto* pairs with *tanto*: *tanto caldo quanto*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questo libro è ___ interessante quanto quello. (This book is as interesting as that one.)",
+          "options": [
+            "più",
+            "meno",
+            "come",
+            "tanto"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "più": "*Più* would need *di*.",
+            "meno": "*Meno* would need *di*.",
+            "come": "With *quanto* the first word is *tanto*."
+          },
+          "explanation": "*Tanto ... quanto* is the emphatic pair: tanto caro quanto."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "La pizza è ___ buona ___ la pasta. (The pizza is as good as the pasta.)",
+          "options": [
+            "così / come",
+            "più / di",
+            "meno / di",
+            "tanto / che"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "più / di": "That would say \"better than\".",
+            "meno / di": "That would say \"less good than\".",
+            "tanto / che": "*Tanto* pairs with *quanto*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I am as tall as you",
+          "answers": [
+            "Sono alto come te"
+          ],
+          "bank": [
+            "alto",
+            "che",
+            "come",
+            "di",
+            "più",
+            "sono",
+            "te"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono alto di te",
+              "why": "*Di* means \"than\". For \"as tall as\": *come*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She is as young as Marco",
+          "answers": [
+            "È giovane come Marco",
+            "Lei è giovane come Marco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È più giovane come Marco",
+              "why": "Do not add *più* for equality: *giovane come*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Il treno è veloce come l'aereo",
+          "answers": [
+            "The train is as fast as the plane"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "alto come",
+              "en": "as tall as"
+            },
+            {
+              "it": "caro come",
+              "en": "as expensive as"
+            },
+            {
+              "it": "più caro di",
+              "en": "more expensive than"
+            },
+            {
+              "it": "meno caro di",
+              "en": "less expensive than"
+            },
+            {
+              "it": "tanto facile quanto",
+              "en": "as easy as"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco è bravo ___ Luca. (Marco is as good as Luca.)",
+          "options": [
+            "di",
+            "come",
+            "più",
+            "quanto"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "di": "*Di* means \"than\".",
+            "più": "*Più* would need *di*.",
+            "quanto": "*Quanto* needs *tanto* first."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "This car is as old as that one",
+          "answers": [
+            "Questa macchina è vecchia come quella"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Questa macchina è più vecchia come quella",
+              "why": "No *più* in an \"as ... as\" sentence."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We are as tired as you (voi)",
+          "answers": [
+            "Siamo stanchi come voi",
+            "Noi siamo stanchi come voi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Siamo stanchi che voi",
+              "why": "*Che* means \"than\". For \"as\": *come*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u17l3",
+      "title": "Di or che?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho più libri ___ penne. (I have more books than pens.)",
+          "options": [
+            "di",
+            "come",
+            "che",
+            "quanto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "di": "*Di* is for comparing two things. Here you compare two nouns (books and pens): *che*.",
+            "come": "*Come* means \"as\".",
+            "quanto": "*Quanto* needs *tanto*."
+          },
+          "explanation": "*Che* when you compare two nouns, adjectives or verbs of the same kind. *Di* when you compare two different things or people."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco è più simpatico ___ intelligente. (Marco is nicer than clever.)",
+          "options": [
+            "di",
+            "come",
+            "quanto",
+            "che"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "di": "You compare two adjectives about Marco: *che*.",
+            "come": "*Come* means \"as\".",
+            "quanto": "*Quanto* needs *tanto*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Anna è più alta ___ Marco. (Anna is taller than Marco.)",
+          "options": [
+            "di",
+            "che",
+            "come",
+            "quanto"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "che": "Two different people: *di*.",
+            "come": "*Come* means \"as\".",
+            "quanto": "*Quanto* needs *tanto*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangio più pane ___ pasta. (I eat more bread than pasta.)",
+          "options": [
+            "di",
+            "che",
+            "della",
+            "come"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "di": "Two nouns: *che*.",
+            "della": "*Della pasta* uses *di*, but two nouns need *che*.",
+            "come": "*Come* means \"as\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have more books than pens",
+          "answers": [
+            "Ho più libri che penne"
+          ],
+          "bank": [
+            "che",
+            "libri",
+            "più",
+            "ho",
+            "dei",
+            "meno",
+            "di",
+            "penne"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho più libri di penne",
+              "why": "Two nouns of the same kind: *che*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He is nicer than clever",
+          "answers": [
+            "È più simpatico che intelligente",
+            "Lui è più simpatico che intelligente"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È più simpatico di intelligente",
+              "why": "Two adjectives: *che*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Sono più stanco oggi che ieri",
+          "answers": [
+            "I am more tired today than yesterday"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "più di",
+              "en": "more than (two things)"
+            },
+            {
+              "it": "più che",
+              "en": "more than (same kind)"
+            },
+            {
+              "it": "meno di",
+              "en": "less than"
+            },
+            {
+              "it": "quanto",
+              "en": "as much as"
+            },
+            {
+              "it": "come",
+              "en": "as, like"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "A Roma fa più caldo ___ a Milano. (It is hotter in Rome than in Milan.)",
+          "options": [
+            "di",
+            "come",
+            "che",
+            "quanto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "di": "Two places: *che*.",
+            "come": "That would say \"as hot as\".",
+            "quanto": "*Quanto* needs *tanto*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I eat more fruit than meat",
+          "answers": [
+            "Mangio più frutta che carne",
+            "Io mangio più frutta che carne"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangio più frutta di carne",
+              "why": "Two nouns: *che*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She works more than me",
+          "answers": [
+            "Lavora più di me",
+            "Lei lavora più di me"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Lavora più che me",
+              "why": "One person against another: *di*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u17l4",
+      "title": "The most: il più, la più",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco è ___ alto della classe. (Marco is the tallest in the class.)",
+          "options": [
+            "più",
+            "più di",
+            "il meno",
+            "il più"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "più": "The superlative needs the article: *il più*.",
+            "più di": "The superlative is article + *più*: *il più alto*.",
+            "il meno": "*Il meno* means \"the least\"."
+          },
+          "explanation": "Superlative = article + più + adjective: il più alto, la più alta, i più alti, le più alte. The group is introduced by *di*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Anna è ___ bella della città. (Anna is the most beautiful in the town.)",
+          "options": [
+            "la più",
+            "il più",
+            "i più",
+            "più"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "il più": "*Anna* is feminine: *la più*.",
+            "i più": "*I più* is plural.",
+            "più": "You need the article: *la più*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Sono i ragazzi ___ simpatici. (They are the nicest boys.)",
+          "options": [
+            "il più",
+            "più",
+            "la più",
+            "i"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "il più": "*Il più* is singular.",
+            "la più": "*La più* is singular.",
+            "i": "You need *più* too."
+          },
+          "explanation": "Plural: *i più simpatici*, *le più simpatiche*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Roma è la città ___ bella d'Italia. (Rome is the most beautiful city in Italy.)",
+          "options": [
+            "la più",
+            "il più",
+            "più",
+            "più di"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "la più": "When the noun comes first (*la città*), you do not repeat the article: *la città più bella*.",
+            "il più": "The article is already in *la città*.",
+            "più di": "Use *più* alone."
+          },
+          "explanation": "With the noun first, the article is not repeated: *la città più bella* (not *la città la più bella*)."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "He is the tallest in the class",
+          "answers": [
+            "È il più alto della classe"
+          ],
+          "bank": [
+            "la",
+            "il",
+            "classe",
+            "è",
+            "della",
+            "di",
+            "alto",
+            "alta",
+            "più"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È più alto della classe",
+              "why": "The superlative needs the article: *il più alto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She is the nicest",
+          "answers": [
+            "È la più simpatica",
+            "Lei è la più simpatica"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È il più simpatica",
+              "why": "*Simpatica* is feminine: *la più*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Questo è il libro più caro",
+          "answers": [
+            "This is the most expensive book"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il più alto",
+              "en": "the tallest (m.)"
+            },
+            {
+              "it": "la più alta",
+              "en": "the tallest (f.)"
+            },
+            {
+              "it": "i più grandi",
+              "en": "the biggest (m. pl.)"
+            },
+            {
+              "it": "le più belle",
+              "en": "the most beautiful (f. pl.)"
+            },
+            {
+              "it": "il meno caro",
+              "en": "the cheapest"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questo è il ristorante ___ caro di Roma. (This is the most expensive restaurant in Rome.)",
+          "options": [
+            "il più",
+            "meno",
+            "come",
+            "più"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "il più": "The article is already in *il ristorante*.",
+            "meno": "*Meno* would mean the least expensive.",
+            "come": "*Come* means \"as\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He is the youngest in the family",
+          "answers": [
+            "È il più giovane della famiglia",
+            "Lui è il più giovane della famiglia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È il più giovane in famiglia",
+              "why": "After a superlative the group takes *di*: *della famiglia*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "These are the best shoes",
+          "answers": [
+            "Queste sono le scarpe migliori",
+            "Queste sono le migliori scarpe"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Queste sono le scarpe più buone",
+              "why": "The superlative of *buono* is *migliore*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u17l5",
+      "title": "Better and worse: migliore, meglio",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questo vino è ___ di quello. (This wine is better than that one.)",
+          "options": [
+            "migliore",
+            "meglio",
+            "più buono",
+            "più bene"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "meglio": "*Meglio* is the adverb. A wine (a thing described) takes the adjective *migliore*.",
+            "più buono": "Italian uses *migliore* for \"better\".",
+            "più bene": "*Bene* is an adverb and has *meglio*."
+          },
+          "explanation": "*Migliore* = better (adjective, describes a noun). *Meglio* = better (adverb, describes a verb)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Anna parla ___ di Luca. (Anna speaks better than Luca.)",
+          "options": [
+            "migliore",
+            "meglio",
+            "più bene",
+            "più buono"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "migliore": "*Migliore* is for nouns. *Parla* is a verb, so the adverb *meglio*.",
+            "più bene": "The comparative of *bene* is *meglio*.",
+            "più buono": "An adverb needs *meglio*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Oggi sto ___. (Today I feel better.)",
+          "options": [
+            "migliore",
+            "più bene",
+            "meglio",
+            "buono"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "migliore": "*Sto* is a verb: use the adverb *meglio*.",
+            "più bene": "*Bene* becomes *meglio*.",
+            "buono": "*Buono* is an adjective."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questa è ___ pizza della città. (This is the best pizza in town.)",
+          "options": [
+            "la meglio",
+            "la più bene",
+            "la più migliore",
+            "la migliore"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "la meglio": "*Meglio* is an adverb. With a noun: *migliore*.",
+            "la più bene": "Not possible: *la migliore*.",
+            "la più migliore": "Do not add *più*: *migliore* already means \"better\"."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "This wine is worse",
+          "answers": [
+            "Questo vino è peggiore"
+          ],
+          "bank": [
+            "è",
+            "meglio",
+            "migliore",
+            "peggio",
+            "peggiore",
+            "questo",
+            "vino"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Questo vino è peggio",
+              "why": "*Peggio* is the adverb. For a noun (wine): *peggiore*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She sings better than me",
+          "answers": [
+            "Canta meglio di me",
+            "Lei canta meglio di me"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Canta migliore di me",
+              "why": "*Canta* is a verb: the adverb *meglio*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Questa casa è migliore della mia",
+          "answers": [
+            "This house is better than mine"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "migliore",
+              "en": "better (adj.)"
+            },
+            {
+              "it": "peggiore",
+              "en": "worse (adj.)"
+            },
+            {
+              "it": "meglio",
+              "en": "better (adv.)"
+            },
+            {
+              "it": "peggio",
+              "en": "worse (adv.)"
+            },
+            {
+              "it": "il migliore",
+              "en": "the best"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco gioca ___ di me. (Marco plays worse than me.)",
+          "options": [
+            "peggio",
+            "peggiore",
+            "più male",
+            "migliore"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "peggiore": "*Gioca* is a verb: the adverb *peggio*.",
+            "più male": "*Male* becomes *peggio*.",
+            "migliore": "That means better."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Today it is worse than yesterday",
+          "answers": [
+            "Oggi è peggio di ieri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Oggi è peggiore di ieri",
+              "why": "For a situation (\"it is worse\") the adverb *peggio* is used."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They are the best friends",
+          "answers": [
+            "Sono i migliori amici",
+            "Loro sono i migliori amici"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono i meglio amici",
+              "why": "The adjective is *migliori*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "più",
+      "en": "more"
+    },
+    {
+      "it": "meno",
+      "en": "less"
+    },
+    {
+      "it": "come",
+      "en": "as, like, how"
+    },
+    {
+      "it": "che",
+      "en": "than, what"
+    },
+    {
+      "it": "migliore",
+      "en": "better, best"
+    },
+    {
+      "it": "peggiore",
+      "en": "worse, worst"
+    },
+    {
+      "it": "meglio",
+      "en": "better (adverb)"
+    },
+    {
+      "it": "peggio",
+      "en": "worse (adverb)"
+    },
+    {
+      "it": "alto",
+      "en": "tall, high"
+    },
+    {
+      "it": "basso",
+      "en": "short, low"
+    },
+    {
+      "it": "veloce",
+      "en": "fast"
+    },
+    {
+      "it": "lento",
+      "en": "slow"
+    },
+    {
+      "it": "caro",
+      "en": "expensive, dear"
+    },
+    {
+      "it": "facile",
+      "en": "easy"
+    },
+    {
+      "it": "difficile",
+      "en": "difficult"
+    },
+    {
+      "it": "vecchio",
+      "en": "old"
+    },
+    {
+      "it": "bicicletta",
+      "en": "bicycle",
+      "gender": "f",
+      "plural": "biciclette"
+    },
+    {
+      "it": "classe",
+      "en": "class",
+      "gender": "f",
+      "plural": "classi"
+    },
+    {
+      "it": "città",
+      "en": "city, town",
+      "gender": "f"
+    },
+    {
+      "it": "penna",
+      "en": "pen",
+      "gender": "f",
+      "plural": "penne"
+    },
+    {
+      "it": "aereo",
+      "en": "plane",
+      "gender": "m",
+      "plural": "aerei"
+    },
+    {
+      "it": "ristorante",
+      "en": "restaurant",
+      "gender": "m",
+      "plural": "ristoranti"
+    },
+    {
+      "it": "frutta",
+      "en": "fruit",
+      "gender": "f"
+    },
+    {
+      "it": "bello",
+      "en": "beautiful, nice"
+    }
+  ],
+  "glossary": {
+    "aereo": "plane",
+    "alta": "tall (f.), taller, tallest",
+    "alto": "tall, taller, tallest",
+    "bella": "beautiful (f.)",
+    "belle": "beautiful (f. pl.)",
+    "bicicletta": "bicycle",
+    "caldo": "hot, warm",
+    "cara": "expensive (f.)",
+    "caro": "expensive",
+    "città": "city, town",
+    "classe": "class",
+    "esercizio": "exercise",
+    "frutta": "fruit",
+    "gioca": "plays",
+    "intelligente": "clever",
+    "interessante": "interesting",
+    "lento": "slow",
+    "me": "me",
+    "meglio": "better (adv.)",
+    "migliore": "better, best",
+    "migliori": "better (pl.)",
+    "peggio": "worse (adv.)",
+    "peggiore": "worse, worst",
+    "penna": "pen",
+    "penne": "pens",
+    "più": "more",
+    "primo": "first",
+    "quello": "that (m., special start)",
+    "queste": "these (f.)",
+    "tanto": "so much",
+    "vecchia": "old (f.), older",
+    "vecchio": "old, older",
+    "veloce": "fast"
+  }
+}

@@ -1,0 +1,1216 @@
+{
+  "id": "u20",
+  "order": 20,
+  "title": "Clothes, colours and shopping: questo, quello",
+  "summary": "questo / quello; i colori; quanto costa?",
+  "concept": {
+    "id": "demonstratives",
+    "title": "Clothes, colours and shopping: questo, quello",
+    "rule": "**Questo** means \"this\" (close to you) and **quello** means \"that\" (farther away). *Questo* behaves like an ordinary adjective: **questo, questa, questi, queste**. *Quello* takes the same shapes as the **definite article**, because it grew from it: **quel** (*il libro* → *quel libro*), **quello / quell'** (*lo zaino*, *l'amico*), **quella / quell'** (*la casa*, *l'amica*), **quei** (*i libri*), **quegli** (*gli zaini, gli amici*), **quelle** (*le case*). Colours are adjectives and agree (*una gonna rossa*), except **blu, rosa, viola**, which never change. To shop: **Quanto costa?** (one thing), **Quanto costano?** (several), and **Posso provarlo?** to try something on.",
+    "examples": [
+      {
+        "it": "**Questa** camicia è bella.",
+        "en": "This shirt is nice."
+      },
+      {
+        "it": "**Quel** cappotto è caro.",
+        "en": "That coat is expensive."
+      },
+      {
+        "it": "**Quella** gonna è rossa, **quegli** stivali sono neri.",
+        "en": "That skirt is red, those boots are black."
+      },
+      {
+        "it": "Una maglia **blu** e due borse **rosa**.",
+        "en": "A blue jumper and two pink bags. (blu and rosa never change)"
+      },
+      {
+        "it": "**Quanto costano** queste scarpe?",
+        "en": "How much do these shoes cost?"
+      }
+    ],
+    "compare": "English *that* never changes (that coat, that skirt, those boots). Italian *quello* changes like the article that goes with the noun, which is why you see *quel, quello, quell', quella, quei, quegli, quelle*. If you can say *il / lo / l' / la / i / gli / le*, you can say *quel / quello / quell' / quella / quei / quegli / quelle*.",
+    "table": {
+      "headers": [
+        "",
+        "m. sing.",
+        "f. sing.",
+        "m. plur.",
+        "f. plur."
+      ],
+      "rows": [
+        [
+          "this",
+          "questo",
+          "questa",
+          "questi",
+          "queste"
+        ],
+        [
+          "that (normal)",
+          "quel libro",
+          "quella casa",
+          "quei libri",
+          "quelle case"
+        ],
+        [
+          "that (special start)",
+          "quello zaino, quell'amico",
+          "quell'amica",
+          "quegli zaini, quegli amici",
+          "—"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u20l1",
+      "title": "Clothes and colours",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Una gonna ___. (A red skirt.)",
+          "options": [
+            "rossa",
+            "rosso",
+            "rossi",
+            "rosse"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "rosso": "*Gonna* is feminine: *rossa*.",
+            "rossi": "*Rossi* is masculine plural.",
+            "rosse": "*Rosse* is feminine plural."
+          },
+          "explanation": "Colours agree with the noun: una gonna rossa, un cappotto rosso, due gonne rosse."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Un cappotto ___. (A black coat.)",
+          "options": [
+            "nera",
+            "nero",
+            "neri",
+            "nere"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "nera": "*Cappotto* is masculine: *nero*.",
+            "neri": "*Neri* is plural.",
+            "nere": "*Nere* is feminine plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Due camicie ___. (Two white shirts.)",
+          "options": [
+            "bianchi",
+            "bianca",
+            "bianche",
+            "bianco"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "bianchi": "*Camicie* is feminine: *bianche*.",
+            "bianca": "*Bianca* is singular.",
+            "bianco": "*Bianco* is masculine singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Una maglia ___. (A blue jumper.)",
+          "options": [
+            "bla",
+            "blue",
+            "blua",
+            "blu"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "bla": "*Blu* never changes.",
+            "blue": "The Italian is *blu*.",
+            "blua": "*Blu* never changes."
+          },
+          "explanation": "*Blu, rosa* (pink) and *viola* (purple) never change: una maglia blu, due borse rosa."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "A green skirt",
+          "answers": [
+            "Una gonna verde"
+          ],
+          "bank": [
+            "verdi",
+            "verda",
+            "rossa",
+            "una",
+            "gonna",
+            "verde"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Una gonna verda",
+              "why": "*Verde* ends in *-e*: *una gonna verde*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Two white shirts",
+          "answers": [
+            "Due camicie bianche"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Due camicie bianchi",
+              "why": "*Camicie* is feminine: *bianche*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ho una giacca gialla",
+          "answers": [
+            "I have a yellow jacket"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "rosso",
+              "en": "red"
+            },
+            {
+              "it": "verde",
+              "en": "green"
+            },
+            {
+              "it": "giallo",
+              "en": "yellow"
+            },
+            {
+              "it": "grigio",
+              "en": "grey"
+            },
+            {
+              "it": "blu",
+              "en": "blue"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Le scarpe sono ___. (The shoes are pink.)",
+          "options": [
+            "rosa",
+            "rose",
+            "rosi",
+            "rossa"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "rose": "*Rosa* never changes.",
+            "rosi": "*Rosa* never changes.",
+            "rossa": "*Rossa* is red."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "A black coat",
+          "answers": [
+            "Un cappotto nero"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Un cappotto nera",
+              "why": "*Cappotto* is masculine: *nero*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Two blue jumpers",
+          "answers": [
+            "Due maglie blu"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Due maglie blue",
+              "why": "*Blu* never changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u20l2",
+      "title": "This: questo, questa, questi, queste",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ camicia è bella. (This shirt is nice.)",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Questo": "*Camicia* is feminine: *questa*.",
+            "Questi": "*Questi* is plural.",
+            "Queste": "*Queste* is feminine plural."
+          },
+          "explanation": "*Questo* has four forms like any -o adjective: questo, questa, questi, queste."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ cappotto è caro. (This coat is expensive.)",
+          "options": [
+            "Questa",
+            "Questi",
+            "Questo",
+            "Queste"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Questa": "*Cappotto* is masculine: *questo*.",
+            "Questi": "*Questi* is plural.",
+            "Queste": "*Queste* is feminine plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ scarpe sono nuove. (These shoes are new.)",
+          "options": [
+            "Questi",
+            "Questa",
+            "Questo",
+            "Queste"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Questi": "*Scarpe* is feminine: *queste*.",
+            "Questa": "*Questa* is singular.",
+            "Questo": "*Questo* is singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ pantaloni sono neri. (These trousers are black.)",
+          "options": [
+            "Questi",
+            "Queste",
+            "Questo",
+            "Questa"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Queste": "*Pantaloni* is masculine plural: *questi*.",
+            "Questo": "*Questo* is singular.",
+            "Questa": "*Questa* is singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "This jacket is red",
+          "answers": [
+            "Questa giacca è rossa"
+          ],
+          "bank": [
+            "è",
+            "giacca",
+            "questa",
+            "queste",
+            "questo",
+            "rossa",
+            "rosso"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Questo giacca è rossa",
+              "why": "*Giacca* is feminine: *questa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "These shoes are new",
+          "answers": [
+            "Queste scarpe sono nuove"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Questi scarpe sono nuove",
+              "why": "*Scarpe* is feminine: *queste*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Questo vestito è bello",
+          "answers": [
+            "This dress is nice",
+            "This dress is beautiful"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "questo libro",
+              "en": "this book"
+            },
+            {
+              "it": "questa borsa",
+              "en": "this bag"
+            },
+            {
+              "it": "questi libri",
+              "en": "these books"
+            },
+            {
+              "it": "queste borse",
+              "en": "these bags"
+            },
+            {
+              "it": "questo cappello",
+              "en": "this hat"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi piace ___ cappello. (I like this hat.)",
+          "options": [
+            "questa",
+            "questo",
+            "questi",
+            "queste"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "questa": "*Cappello* is masculine.",
+            "questi": "*Cappello* is singular.",
+            "queste": "*Cappello* is masculine singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "This skirt is too big",
+          "answers": [
+            "Questa gonna è troppo grande"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Questo gonna è troppo grande",
+              "why": "*Gonna* is feminine: *questa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "These trousers are cheap",
+          "answers": [
+            "Questi pantaloni sono economici"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Queste pantaloni sono economici",
+              "why": "*Pantaloni* is masculine plural: *questi*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u20l3",
+      "title": "That: quel, quello, quella, quei",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ libro è nuovo. (That book is new.)",
+          "options": [
+            "Quello",
+            "Quella",
+            "Quel",
+            "Quei"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Quello": "*Libro* takes *il*, so *quel*.",
+            "Quella": "*Libro* is masculine.",
+            "Quei": "*Quei* is plural."
+          },
+          "explanation": "*Quello* copies the article: il libro → *quel libro*; lo zaino → *quello zaino*; l'amico → *quell'amico*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ zaino è pesante. (That rucksack is heavy.)",
+          "options": [
+            "Quel",
+            "Quella",
+            "Quegli",
+            "Quello"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Quel": "*Zaino* takes *lo*, so *quello*.",
+            "Quella": "*Zaino* is masculine.",
+            "Quegli": "*Quegli* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ casa è grande. (That house is big.)",
+          "options": [
+            "Quella",
+            "Quel",
+            "Quello",
+            "Quelle"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Quel": "*Casa* is feminine.",
+            "Quello": "*Casa* is feminine.",
+            "Quelle": "*Quelle* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ libri sono vecchi. (Those books are old.)",
+          "options": [
+            "Quel",
+            "Quei",
+            "Quegli",
+            "Quelle"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Quel": "*Libri* is plural.",
+            "Quegli": "*Libri* takes *i*, so *quei*.",
+            "Quelle": "*Libri* is masculine."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ amici sono simpatici. (Those friends are nice.)",
+          "options": [
+            "Quei",
+            "Quelle",
+            "Quegli",
+            "Quell'"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Quei": "*Amici* takes *gli*, so *quegli*.",
+            "Quelle": "*Amici* is masculine.",
+            "Quell'": "*Quell'* is singular."
+          },
+          "explanation": "*Gli amici* → *quegli amici*. Before a vowel in the singular, *quell'amico*."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "That coat is expensive",
+          "answers": [
+            "Quel cappotto è caro"
+          ],
+          "bank": [
+            "cappotto",
+            "cara",
+            "caro",
+            "è",
+            "quel",
+            "quella",
+            "quello"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quello cappotto è caro",
+              "why": "*Cappotto* takes *il*: *quel*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Those shoes are nice",
+          "answers": [
+            "Quelle scarpe sono belle"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quei scarpe sono belle",
+              "why": "*Scarpe* is feminine plural: *quelle*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Quegli stivali sono neri",
+          "answers": [
+            "Those boots are black"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "quel cappello",
+              "en": "that hat"
+            },
+            {
+              "it": "quello zaino",
+              "en": "that rucksack"
+            },
+            {
+              "it": "quell'amico",
+              "en": "that friend (m.)"
+            },
+            {
+              "it": "quella giacca",
+              "en": "that jacket"
+            },
+            {
+              "it": "quegli stivali",
+              "en": "those boots"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ amica è italiana. (That friend is Italian, a woman.)",
+          "options": [
+            "Quella",
+            "Quello",
+            "Quegli",
+            "Quell'"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Quella": "Before a vowel *quella* shortens: *quell'amica*.",
+            "Quello": "*Amica* is feminine.",
+            "Quegli": "*Quegli* is plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Those jackets are green",
+          "answers": [
+            "Quelle giacche sono verdi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quei giacche sono verdi",
+              "why": "*Giacche* is feminine: *quelle*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u20l4",
+      "title": "Shopping: quanto costa?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quanto ___ questa gonna? (How much does this skirt cost?)",
+          "options": [
+            "costa",
+            "costano",
+            "costo",
+            "costi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "costano": "*Costano* is for several things.",
+            "costo": "*Costo* is *io*.",
+            "costi": "*Costi* is *tu*."
+          },
+          "explanation": "One thing: *costa*. Several: *costano*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quanto ___ queste scarpe? (How much do these shoes cost?)",
+          "options": [
+            "costa",
+            "costano",
+            "costo",
+            "costate"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "costa": "*Costa* is for one thing.",
+            "costo": "*Costo* is *io*.",
+            "costate": "*Costate* is *voi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Questa maglia costa venti ___. (This jumper costs twenty euros.)",
+          "options": [
+            "euri",
+            "euros",
+            "euro",
+            "euroi"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "euri": "*Euro* never changes in the plural.",
+            "euros": "The word is *euro*.",
+            "euroi": "*Euro* never changes."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Posso ___ questa giacca? (Can I try on this jacket?)",
+          "options": [
+            "provarla",
+            "prova",
+            "provo",
+            "provare"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "provarla": "The pronoun is already attached: *provarla*. With the noun, plain *provare*.",
+            "prova": "After *posso* use the infinitive.",
+            "provo": "After *posso* use the infinitive."
+          },
+          "explanation": "*Provare* = to try (on). With a pronoun: *Posso provarla?* (\"Can I try it on?\")."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "How much does this cost?",
+          "answers": [
+            "Quanto costa questo"
+          ],
+          "bank": [
+            "costano",
+            "questa",
+            "costo",
+            "quanto",
+            "costa",
+            "questo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quanto costano questo",
+              "why": "One thing: *costa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "How much do these trousers cost?",
+          "answers": [
+            "Quanto costano questi pantaloni"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quanto costa questi pantaloni",
+              "why": "Several things: *costano*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Questo vestito costa cento euro",
+          "answers": [
+            "This dress costs one hundred euros",
+            "This dress costs a hundred euros"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "quanto costa?",
+              "en": "how much is it?"
+            },
+            {
+              "it": "quanto costano?",
+              "en": "how much are they?"
+            },
+            {
+              "it": "la taglia",
+              "en": "the size"
+            },
+            {
+              "it": "provare",
+              "en": "to try on"
+            },
+            {
+              "it": "lo sconto",
+              "en": "the discount"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei ___ giacca blu. (I would like that blue jacket.)",
+          "options": [
+            "quella",
+            "quel",
+            "quello",
+            "quelle"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "quel": "*Giacca* is feminine.",
+            "quello": "*Giacca* is feminine.",
+            "quelle": "*Quelle* is plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Can I try on this skirt?",
+          "answers": [
+            "Posso provare questa gonna",
+            "Posso provarla"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Posso provo questa gonna",
+              "why": "After *posso* use the infinitive: *provare*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like that coat",
+          "answers": [
+            "Vorrei quel cappotto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei quello cappotto",
+              "why": "*Cappotto* takes *il*: *quel*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u20l5",
+      "title": "Mixed: in the shop",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mi piace ___ cappotto grigio. (I like that grey coat.)",
+          "options": [
+            "quello",
+            "quel",
+            "quella",
+            "questa"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "quello": "*Cappotto* takes *il*, so *quel*.",
+            "quella": "*Cappotto* is masculine.",
+            "questa": "That is \"this\", feminine."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quanto costano ___ stivali? (How much do those boots cost?)",
+          "options": [
+            "quei",
+            "quelle",
+            "quegli",
+            "quello"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "quei": "*Stivali* takes *gli*, so *quegli*.",
+            "quelle": "*Stivali* is masculine.",
+            "quello": "*Quello* is singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho una gonna ___ e una maglia ___. (I have a pink skirt and a blue jumper.)",
+          "options": [
+            "rossa / blu",
+            "rose / blue",
+            "rosa / blua",
+            "rosa / blu"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "rossa / blu": "*Rossa* means red, not pink.",
+            "rose / blue": "*Rosa* and *blu* never change.",
+            "rosa / blua": "*Blu* never changes."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Posso ___ questi pantaloni? (Can I try on these trousers?)",
+          "options": [
+            "provare",
+            "provo",
+            "prova",
+            "provi"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "provo": "After *posso* use the infinitive.",
+            "prova": "After *posso* use the infinitive.",
+            "provi": "After *posso* use the infinitive."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I would like those shoes",
+          "answers": [
+            "Vorrei quelle scarpe"
+          ],
+          "bank": [
+            "quei",
+            "quegli",
+            "queste",
+            "vorrei",
+            "quelle",
+            "scarpe"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei quei scarpe",
+              "why": "*Scarpe* is feminine: *quelle*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "This jacket is green and that coat is black",
+          "answers": [
+            "Questa giacca è verde e quel cappotto è nero"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Questo giacca è verde e quel cappotto è nero",
+              "why": "*Giacca* is feminine: *questa*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Quelle scarpe costano settanta euro",
+          "answers": [
+            "Those shoes cost seventy euros"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "questo",
+              "en": "this (m.)"
+            },
+            {
+              "it": "quella",
+              "en": "that (f.)"
+            },
+            {
+              "it": "quei",
+              "en": "those (m.)"
+            },
+            {
+              "it": "queste",
+              "en": "these (f.)"
+            },
+            {
+              "it": "quell'",
+              "en": "that (before a vowel)"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "How much is that red dress?",
+          "answers": [
+            "Quanto costa quel vestito rosso"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Quanto costa quel vestito rossa",
+              "why": "*Vestito* is masculine: *rosso*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like to try those boots",
+          "answers": [
+            "Vorrei provare quegli stivali"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei provare quei stivali",
+              "why": "*Stivali* takes *gli*: *quegli*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "These two bags are pink",
+          "answers": [
+            "Queste due borse sono rosa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Queste due borse sono rose",
+              "why": "*Rosa* never changes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "questo",
+      "en": "this"
+    },
+    {
+      "it": "quello",
+      "en": "that"
+    },
+    {
+      "it": "quanto",
+      "en": "how much"
+    },
+    {
+      "it": "costare",
+      "en": "to cost"
+    },
+    {
+      "it": "provare",
+      "en": "to try"
+    },
+    {
+      "it": "maglia",
+      "en": "jumper, top",
+      "gender": "f",
+      "plural": "maglie"
+    },
+    {
+      "it": "camicia",
+      "en": "shirt",
+      "gender": "f",
+      "plural": "camicie"
+    },
+    {
+      "it": "gonna",
+      "en": "skirt",
+      "gender": "f",
+      "plural": "gonne"
+    },
+    {
+      "it": "vestito",
+      "en": "dress, suit",
+      "gender": "m",
+      "plural": "vestiti"
+    },
+    {
+      "it": "giacca",
+      "en": "jacket",
+      "gender": "f",
+      "plural": "giacche"
+    },
+    {
+      "it": "cappotto",
+      "en": "coat",
+      "gender": "m",
+      "plural": "cappotti"
+    },
+    {
+      "it": "pantaloni",
+      "en": "trousers",
+      "gender": "m"
+    },
+    {
+      "it": "cappello",
+      "en": "hat",
+      "gender": "m",
+      "plural": "cappelli"
+    },
+    {
+      "it": "stivale",
+      "en": "boot",
+      "gender": "m",
+      "plural": "stivali"
+    },
+    {
+      "it": "zaino",
+      "en": "rucksack",
+      "gender": "m",
+      "plural": "zaini"
+    },
+    {
+      "it": "taglia",
+      "en": "size",
+      "gender": "f",
+      "plural": "taglie"
+    },
+    {
+      "it": "sconto",
+      "en": "discount",
+      "gender": "m",
+      "plural": "sconti"
+    },
+    {
+      "it": "giallo",
+      "en": "yellow"
+    },
+    {
+      "it": "grigio",
+      "en": "grey"
+    },
+    {
+      "it": "verde",
+      "en": "green"
+    },
+    {
+      "it": "rosa",
+      "en": "pink"
+    },
+    {
+      "it": "blu",
+      "en": "blue"
+    },
+    {
+      "it": "viola",
+      "en": "purple"
+    },
+    {
+      "it": "euro",
+      "en": "euro",
+      "gender": "m"
+    },
+    {
+      "it": "economico",
+      "en": "cheap"
+    },
+    {
+      "it": "pesante",
+      "en": "heavy"
+    }
+  ],
+  "glossary": {
+    "camicia": "shirt",
+    "camicie": "shirts",
+    "cappello": "hat",
+    "cappotto": "coat",
+    "costano": "cost",
+    "costare": "to cost",
+    "economici": "cheap (pl.)",
+    "economico": "cheap",
+    "euro": "euro",
+    "giacca": "jacket",
+    "giacche": "jackets",
+    "gonna": "skirt",
+    "grigio": "grey",
+    "maglia": "jumper",
+    "maglie": "jumpers",
+    "pantaloni": "trousers",
+    "pesante": "heavy",
+    "piace": "is pleasing",
+    "provare": "to try",
+    "provarla": "to try it on (f.)",
+    "quegli": "those (m., special start)",
+    "quei": "those (m.)",
+    "quel": "that (m.)",
+    "quell'": "that (before a vowel)",
+    "quelle": "those (f.)",
+    "quello": "that (m., special start)",
+    "rosa": "pink",
+    "sconto": "discount",
+    "stivale": "boot",
+    "stivali": "boots",
+    "taglia": "size",
+    "troppo": "too",
+    "vestito": "dress, suit",
+    "viola": "purple"
+  }
+}

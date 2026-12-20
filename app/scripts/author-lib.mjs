@@ -24,7 +24,13 @@ const words = (s) => s.replace(/[.,!?;:]/g, '').replace(/'\s*/g, "' ").split(/\s
 const bankFor = (answers, extra) => {
   const set = []
   const has = (w) => set.some((x) => x.toLowerCase() === w.toLowerCase())
-  for (const a of answers) for (const w of words(a)) if (!has(w)) set.push(w.toLowerCase())
+  const need = new Map() // highest number of times each word is used in any single answer
+  for (const a of answers) {
+    const c = new Map()
+    for (const w of words(a)) c.set(w.toLowerCase(), (c.get(w.toLowerCase()) ?? 0) + 1)
+    for (const [w, n] of c) need.set(w, Math.max(need.get(w) ?? 0, n))
+  }
+  for (const [w, n] of need) for (let i = 0; i < n; i++) set.push(w)
   for (const x of extra) if (!has(x)) set.push(x.toLowerCase())
   return set.map((w, i) => [w, (i * 7 + 3) % set.length]).sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0])).map((x) => x[0])
 }

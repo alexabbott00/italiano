@@ -1,0 +1,1233 @@
+{
+  "id": "u19",
+  "order": 19,
+  "title": "Weather, seasons and dates",
+  "summary": "fa caldo, piove, c'è il sole; le stagioni; i mesi; il 5 maggio",
+  "concept": {
+    "id": "weather-dates",
+    "title": "Weather, seasons and dates",
+    "rule": "Italian describes the weather in three ways. With **fare** for general conditions: *Fa caldo, fa freddo, fa bel tempo, fa brutto tempo*. With a plain verb for precipitation: ***piove*** (it rains), ***nevica*** (it snows). With **c'è** for what is in the sky: *c'è il sole, c'è vento, c'è nebbia*. The question is **Che tempo fa?** The seasons are *la primavera, l'estate, l'autunno, l'inverno*, and the months and days are written **without a capital**: *maggio, lunedì*. For a date use the **cardinal number with *il***: *il 5 maggio*; only the first is ordinal: *il primo maggio*. With seasons use **in** (*in estate*); with months **a** or **in** (*a maggio, in maggio*).",
+    "examples": [
+      {
+        "it": "Che tempo **fa** oggi? **Fa caldo**.",
+        "en": "What is the weather like today? It is hot."
+      },
+      {
+        "it": "Domani **piove**.",
+        "en": "Tomorrow it rains. / It will rain tomorrow."
+      },
+      {
+        "it": "**C'è il sole** e **c'è vento**.",
+        "en": "It is sunny and windy."
+      },
+      {
+        "it": "**In estate** vado al mare.",
+        "en": "In summer I go to the sea."
+      },
+      {
+        "it": "Oggi è **il 5 maggio**. Il mio compleanno è **il primo** aprile.",
+        "en": "Today is the 5th of May. My birthday is the 1st of April."
+      }
+    ],
+    "compare": "English says \"it is hot\" with the verb *to be*. Italian says \"it makes hot\": *fa caldo*, with *fare*. English says \"the 5th of May\"; Italian says *il 5 maggio*, with the plain number, and *il primo* only for the first. Italian months and days start with a small letter.",
+    "table": {
+      "headers": [
+        "stagioni",
+        "mesi"
+      ],
+      "rows": [
+        [
+          "primavera",
+          "marzo, aprile, maggio"
+        ],
+        [
+          "estate",
+          "giugno, luglio, agosto"
+        ],
+        [
+          "autunno",
+          "settembre, ottobre, novembre"
+        ],
+        [
+          "inverno",
+          "dicembre, gennaio, febbraio"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u19l1",
+      "title": "Che tempo fa?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Oggi ___ caldo. (Today it is hot.)",
+          "options": [
+            "è",
+            "fa",
+            "c'è",
+            "ha"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "è": "Italian says \"it makes hot\": *fa caldo*.",
+            "c'è": "*C'è* is for things you can see in the sky (*c'è il sole*).",
+            "ha": "Weather uses *fare*: *fa caldo*."
+          },
+          "explanation": "General conditions use *fare*: fa caldo, fa freddo, fa bel tempo, fa brutto tempo."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "D'inverno ___ freddo. (In winter it is cold.)",
+          "options": [
+            "è",
+            "c'è",
+            "fa",
+            "piove"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "è": "Use *fare*: *fa freddo*.",
+            "c'è": "*C'è* is for sun, wind and fog.",
+            "piove": "*Piove* is \"it rains\"."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Oggi ___ il sole. (Today it is sunny: \"there is the sun\".)",
+          "options": [
+            "fa",
+            "è",
+            "piove",
+            "c'è"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "fa": "*Fa* is for hot, cold, nice weather.",
+            "è": "You need *c'è*: \"there is\".",
+            "piove": "*Piove* is \"it rains\"."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani ___ . (Tomorrow it will rain: the verb \"to rain\".)",
+          "options": [
+            "piove",
+            "fa",
+            "c'è",
+            "è"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fa": "*Fa* needs a word like *caldo*.",
+            "c'è": "*C'è* needs a noun.",
+            "è": "You need the verb *piove*."
+          },
+          "showHint": true,
+          "explanation": "The present is often used for the near future: *domani piove* (\"tomorrow it rains\")."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "It is hot",
+          "answers": [
+            "Fa caldo"
+          ],
+          "bank": [
+            "caldo",
+            "c'è",
+            "è",
+            "fa",
+            "freddo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "È caldo",
+              "why": "Italian says *fa caldo*, not \"is hot\"."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "It is cold today",
+          "answers": [
+            "Oggi fa freddo",
+            "Fa freddo oggi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Oggi è freddo",
+              "why": "Use *fare*: *fa freddo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Che tempo fa?",
+          "answers": [
+            "What is the weather like",
+            "How is the weather",
+            "What is the weather"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "fa caldo",
+              "en": "it is hot"
+            },
+            {
+              "it": "fa freddo",
+              "en": "it is cold"
+            },
+            {
+              "it": "piove",
+              "en": "it rains"
+            },
+            {
+              "it": "nevica",
+              "en": "it snows"
+            },
+            {
+              "it": "c'è vento",
+              "en": "it is windy"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "In montagna ___ molto. (In the mountains it snows a lot.)",
+          "options": [
+            "piove",
+            "nevica",
+            "fa",
+            "c'è"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "piove": "*Piove* is rain.",
+            "fa": "You need a verb for snow: *nevica*.",
+            "c'è": "*C'è* needs a noun."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "It is sunny and windy",
+          "answers": [
+            "C'è il sole e c'è vento",
+            "C'è sole e c'è vento",
+            "C'è il sole e vento"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Fa il sole e vento",
+              "why": "*C'è* is for sun and wind."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "It is raining",
+          "answers": [
+            "Piove"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sta piovendo",
+              "why": "Italian also says *sta piovendo*, but here the simple present *piove* is expected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u19l2",
+      "title": "Seasons and months",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Luglio e agosto sono in ___. (July and August are in summer.)",
+          "options": [
+            "inverno",
+            "autunno",
+            "estate",
+            "primavera"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "inverno": "*Inverno* is winter.",
+            "autunno": "*Autunno* is autumn.",
+            "primavera": "*Primavera* is spring."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Dicembre, gennaio e febbraio sono in ___. (December, January and February are in winter.)",
+          "options": [
+            "estate",
+            "primavera",
+            "autunno",
+            "inverno"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "estate": "*Estate* is summer.",
+            "primavera": "*Primavera* is spring.",
+            "autunno": "*Autunno* is autumn."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Dopo marzo viene ___. (After March comes April.)",
+          "options": [
+            "aprile",
+            "maggio",
+            "febbraio",
+            "giugno"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "maggio": "*Maggio* is May.",
+            "febbraio": "*Febbraio* is February.",
+            "giugno": "*Giugno* is June."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "L'autunno è dopo l'___. (Autumn comes after summer.)",
+          "options": [
+            "inverno",
+            "estate",
+            "primavera",
+            "autunno"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "inverno": "*Inverno* is winter.",
+            "primavera": "*Primavera* is spring.",
+            "autunno": "That is autumn itself."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "My favourite season is summer",
+          "answers": [
+            "La mia stagione preferita è l'estate"
+          ],
+          "bank": [
+            "mia",
+            "è",
+            "inverno",
+            "la",
+            "preferita",
+            "estate",
+            "primavera",
+            "stagione",
+            "l'",
+            "il"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La mia stagione preferita è il estate",
+              "why": "*Estate* is feminine and starts with a vowel: *l'estate*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "In May it is warm",
+          "answers": [
+            "A maggio fa caldo",
+            "In maggio fa caldo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A maggio è caldo",
+              "why": "Weather uses *fare*: *fa caldo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Settembre è il mese di ottobre?",
+          "answers": [
+            "Is September the month of October"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "gennaio",
+              "en": "January"
+            },
+            {
+              "it": "aprile",
+              "en": "April"
+            },
+            {
+              "it": "luglio",
+              "en": "July"
+            },
+            {
+              "it": "ottobre",
+              "en": "October"
+            },
+            {
+              "it": "dicembre",
+              "en": "December"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "In ___ nevica. (In winter it snows.)",
+          "options": [
+            "estate",
+            "primavera",
+            "inverno",
+            "agosto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "estate": "It does not snow in summer.",
+            "primavera": "Spring is usually mild.",
+            "agosto": "*Agosto* is a month."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "March is the first month of spring",
+          "answers": [
+            "Marzo è il primo mese della primavera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Marzo è il primo mese di primavera",
+              "why": "Here *della primavera*: \"of the spring\"."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Febbraio è un mese corto",
+          "answers": [
+            "February is a short month"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u19l3",
+      "title": "Dates: il 5 maggio, il primo aprile",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Oggi è il ___ maggio. (Today is the 5th of May.)",
+          "options": [
+            "quinto",
+            "cinquesimo",
+            "quinta",
+            "cinque"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "quinto": "Dates use plain numbers: *il cinque maggio*. Only the first is ordinal.",
+            "cinquesimo": "Dates use plain numbers.",
+            "quinta": "Dates use plain numbers."
+          },
+          "explanation": "The date is *il* + the cardinal number + month: il cinque maggio. Only the 1st is different: il primo."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il mio compleanno è il ___ aprile. (My birthday is on the 1st of April.)",
+          "options": [
+            "primo",
+            "uno",
+            "una",
+            "prima"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "uno": "The first of the month is the ordinal: *il primo*.",
+            "una": "The first of the month is *il primo*.",
+            "prima": "The first of the month is masculine: *il primo*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Che giorno è oggi? ___ dodici luglio. (What day is it? It is the twelfth of July.)",
+          "options": [
+            "Sono il",
+            "È il",
+            "È la",
+            "Il"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Sono il": "The date is singular: *è il*.",
+            "È la": "The date is masculine: *il*.",
+            "Il": "You need *è*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il Natale è il ___ dicembre. (Christmas is on the 25th of December.)",
+          "options": [
+            "venticinquesimo",
+            "venticinquesima",
+            "venticinque",
+            "venti cinque"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "venticinquesimo": "Dates use plain numbers.",
+            "venticinquesima": "Dates use plain numbers.",
+            "venti cinque": "It is one word: *venticinque*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Today is June 3",
+          "answers": [
+            "Oggi è il tre giugno"
+          ],
+          "bank": [
+            "tre",
+            "il",
+            "è",
+            "oggi",
+            "sono",
+            "la",
+            "terzo",
+            "giugno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Oggi è il terzo giugno",
+              "why": "Dates use plain numbers: *il tre*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My birthday is on March 10",
+          "answers": [
+            "Il mio compleanno è il dieci marzo",
+            "Il mio compleanno è il 10 marzo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il mio compleanno è dieci marzo",
+              "why": "The date needs *il*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Oggi è il primo gennaio",
+          "answers": [
+            "Today is the first of January",
+            "Today is the 1st of January"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il primo maggio",
+              "en": "the 1st of May"
+            },
+            {
+              "it": "il due giugno",
+              "en": "the 2nd of June"
+            },
+            {
+              "it": "il quindici agosto",
+              "en": "the 15th of August"
+            },
+            {
+              "it": "il trenta settembre",
+              "en": "the 30th of September"
+            },
+            {
+              "it": "il venti ottobre",
+              "en": "the 20th of October"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Che giorno è oggi? ___ lunedì. (What day is it today? It is Monday.)",
+          "options": [
+            "Sono",
+            "Fa",
+            "C'è",
+            "È"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Sono": "One day: *è*.",
+            "Fa": "Days of the week use *essere*.",
+            "C'è": "Days use *è*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "What is the date today?",
+          "answers": [
+            "Che giorno è oggi",
+            "Che data è oggi"
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Christmas is on December 25",
+          "answers": [
+            "Il Natale è il venticinque dicembre",
+            "Natale è il 25 dicembre",
+            "Il Natale è il 25 dicembre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il Natale è il venticinquesimo dicembre",
+              "why": "Dates use plain numbers: *venticinque*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u19l4",
+      "title": "In summer, in May: in and a",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ estate vado al mare. (In summer I go to the sea.)",
+          "options": [
+            "In",
+            "A",
+            "Di",
+            "Da"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "A": "Seasons take *in*: *in estate*.",
+            "Di": "Seasons take *in*: *in estate*.",
+            "Da": "Seasons take *in*."
+          },
+          "explanation": "Seasons: *in estate / in inverno / in primavera / in autunno*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ maggio fa caldo. (In May it is warm.)",
+          "options": [
+            "Da",
+            "A",
+            "Su",
+            "Per"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Da": "Months take *a* or *in*.",
+            "Su": "Months take *a* or *in*.",
+            "Per": "Months take *a* or *in*."
+          },
+          "explanation": "Months take *a* or *in*: *a maggio* and *in maggio* are both right."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ inverno nevica. (In winter it snows.)",
+          "options": [
+            "A",
+            "Di",
+            "In",
+            "Per"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "A": "Seasons take *in*.",
+            "Di": "Seasons take *in*.",
+            "Per": "Seasons take *in*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Parto ___ agosto. (I leave in August.)",
+          "options": [
+            "da",
+            "di",
+            "con",
+            "in"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "da": "Months take *a* or *in*.",
+            "di": "Months take *a* or *in*.",
+            "con": "Months take *a* or *in*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "In winter it is cold",
+          "answers": [
+            "In inverno fa freddo"
+          ],
+          "bank": [
+            "a",
+            "caldo",
+            "estate",
+            "fa",
+            "freddo",
+            "in",
+            "inverno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A inverno fa freddo",
+              "why": "Seasons take *in*: *in inverno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "In April it rains",
+          "answers": [
+            "Ad aprile piove",
+            "In aprile piove",
+            "A aprile piove"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Di aprile piove",
+              "why": "Months take *a* or *in*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "In estate vado al mare",
+          "answers": [
+            "In summer I go to the sea",
+            "In the summer I go to the sea",
+            "In summer I go to the seaside"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "in estate",
+              "en": "in summer"
+            },
+            {
+              "it": "in inverno",
+              "en": "in winter"
+            },
+            {
+              "it": "a maggio",
+              "en": "in May"
+            },
+            {
+              "it": "ad aprile",
+              "en": "in April"
+            },
+            {
+              "it": "in autunno",
+              "en": "in autumn"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We go to Rome in September",
+          "answers": [
+            "A settembre andiamo a Roma",
+            "In settembre andiamo a Roma",
+            "Andiamo a Roma a settembre",
+            "Andiamo a Roma in settembre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "A settembre andiamo in Roma",
+              "why": "Cities take *a*: *a Roma*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "In spring it is nice weather",
+          "answers": [
+            "In primavera fa bel tempo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "In primavera è bel tempo",
+              "why": "Weather uses *fare*: *fa bel tempo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She works in the summer",
+          "answers": [
+            "In estate lavora",
+            "Lavora in estate",
+            "Lei lavora in estate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Nell'estate lavora",
+              "why": "Seasons take *in* with no article: *in estate*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u19l5",
+      "title": "Mixed: weather yesterday, tomorrow, always",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ieri ___ freddo. (Yesterday it was cold.)",
+          "options": [
+            "faceva",
+            "fa",
+            "farà",
+            "ha fatto"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "fa": "*Fa* is the present.",
+            "farà": "*Farà* is the future.",
+            "ha fatto": "A general condition uses the imperfect: *faceva*."
+          },
+          "showHint": true,
+          "explanation": "Weather in the past: *faceva freddo* (imperfect, a description); *pioveva* (it was raining)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani ___ freddo. (Tomorrow it will be cold.)",
+          "options": [
+            "fa",
+            "farà",
+            "faceva",
+            "facevo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "fa": "*Fa* is the present.",
+            "faceva": "*Faceva* is the past.",
+            "facevo": "*Facevo* is *io*."
+          },
+          "showHint": true,
+          "explanation": "Future: *farà freddo*, *pioverà*, *nevicherà*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani ___ . (Tomorrow it will snow.)",
+          "options": [
+            "nevica",
+            "nevicava",
+            "nevicherà",
+            "nevicarà"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "nevica": "That is the present.",
+            "nevicava": "That is the past.",
+            "nevicarà": "In -are verbs the *a* becomes *e*, and *c* gets an *h*: *nevicherà*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ieri ___ tutto il giorno. (Yesterday it rained all day.)",
+          "options": [
+            "piove",
+            "pioverà",
+            "piovo",
+            "pioveva"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "piove": "That is the present.",
+            "pioverà": "That is the future.",
+            "piovo": "*Piovere* has no *io* form like this."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Tomorrow it will be sunny",
+          "answers": [
+            "Domani ci sarà il sole"
+          ],
+          "bank": [
+            "c'è",
+            "ci",
+            "domani",
+            "il",
+            "sarà",
+            "sole",
+            "sono"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Domani c'è il sole",
+              "why": "Both are acceptable in Italian, but here the future is asked: *ci sarà*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Yesterday it was hot",
+          "answers": [
+            "Ieri faceva caldo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ieri fa caldo",
+              "why": "That is the present. In the past: *faceva*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Domani pioverà",
+          "answers": [
+            "Tomorrow it will rain",
+            "It will rain tomorrow"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "faceva caldo",
+              "en": "it was hot"
+            },
+            {
+              "it": "pioveva",
+              "en": "it was raining"
+            },
+            {
+              "it": "farà freddo",
+              "en": "it will be cold"
+            },
+            {
+              "it": "nevicherà",
+              "en": "it will snow"
+            },
+            {
+              "it": "ci sarà il sole",
+              "en": "it will be sunny"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "In winter it always used to snow",
+          "answers": [
+            "D'inverno nevicava sempre",
+            "In inverno nevicava sempre"
+          ],
+          "mistakes": [
+            {
+              "wrong": "In inverno nevica sempre",
+              "why": "That is the present. In the past: *nevicava*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Next week it will rain",
+          "answers": [
+            "La settimana prossima pioverà"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La settimana prossima piove",
+              "why": "This is acceptable in speech, but here use the future: *pioverà*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Tomorrow it will be hot in Rome",
+          "answers": [
+            "Domani farà caldo a Roma",
+            "A Roma domani farà caldo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Domani farà caldo in Roma",
+              "why": "Cities take *a*: *a Roma*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "tempo",
+      "en": "weather, time",
+      "gender": "m"
+    },
+    {
+      "it": "sole",
+      "en": "sun",
+      "gender": "m"
+    },
+    {
+      "it": "vento",
+      "en": "wind",
+      "gender": "m"
+    },
+    {
+      "it": "pioggia",
+      "en": "rain",
+      "gender": "f"
+    },
+    {
+      "it": "neve",
+      "en": "snow",
+      "gender": "f"
+    },
+    {
+      "it": "nebbia",
+      "en": "fog",
+      "gender": "f"
+    },
+    {
+      "it": "caldo",
+      "en": "hot"
+    },
+    {
+      "it": "freddo",
+      "en": "cold"
+    },
+    {
+      "it": "piovere",
+      "en": "to rain"
+    },
+    {
+      "it": "nevicare",
+      "en": "to snow"
+    },
+    {
+      "it": "primavera",
+      "en": "spring",
+      "gender": "f"
+    },
+    {
+      "it": "autunno",
+      "en": "autumn",
+      "gender": "m"
+    },
+    {
+      "it": "inverno",
+      "en": "winter",
+      "gender": "m"
+    },
+    {
+      "it": "stagione",
+      "en": "season",
+      "gender": "f",
+      "plural": "stagioni"
+    },
+    {
+      "it": "gennaio",
+      "en": "January"
+    },
+    {
+      "it": "febbraio",
+      "en": "February"
+    },
+    {
+      "it": "marzo",
+      "en": "March"
+    },
+    {
+      "it": "aprile",
+      "en": "April"
+    },
+    {
+      "it": "maggio",
+      "en": "May"
+    },
+    {
+      "it": "giugno",
+      "en": "June"
+    },
+    {
+      "it": "luglio",
+      "en": "July"
+    },
+    {
+      "it": "agosto",
+      "en": "August"
+    },
+    {
+      "it": "settembre",
+      "en": "September"
+    },
+    {
+      "it": "ottobre",
+      "en": "October"
+    },
+    {
+      "it": "novembre",
+      "en": "November"
+    },
+    {
+      "it": "dicembre",
+      "en": "December"
+    },
+    {
+      "it": "compleanno",
+      "en": "birthday",
+      "gender": "m",
+      "plural": "compleanni"
+    },
+    {
+      "it": "primo",
+      "en": "first"
+    },
+    {
+      "it": "Natale",
+      "en": "Christmas",
+      "gender": "m"
+    }
+  ],
+  "glossary": {
+    "ad": "at, in",
+    "agosto": "August",
+    "aprile": "April",
+    "autunno": "autumn",
+    "bel": "nice",
+    "c'": "there (c'è = there is)",
+    "caldo": "hot, warm",
+    "compleanno": "birthday",
+    "corto": "short",
+    "data": "date",
+    "dicembre": "December",
+    "farà": "it will be (weather)",
+    "febbraio": "February",
+    "gennaio": "January",
+    "giugno": "June",
+    "inverno": "winter",
+    "luglio": "July",
+    "maggio": "May",
+    "marzo": "March",
+    "montagna": "mountain",
+    "natale": "Christmas",
+    "nebbia": "fog",
+    "neve": "snow",
+    "nevica": "it snows",
+    "nevicare": "to snow",
+    "nevicava": "it used to snow",
+    "nevicherà": "it will snow",
+    "novembre": "November",
+    "ottobre": "October",
+    "pioggia": "rain",
+    "piove": "it rains",
+    "piovere": "to rain",
+    "pioverà": "it will rain",
+    "pioveva": "it was raining",
+    "preferita": "favourite (f.)",
+    "primavera": "spring",
+    "settembre": "September",
+    "sole": "sun, sunny",
+    "stagione": "season",
+    "venticinque": "twenty-five",
+    "vento": "wind",
+    "viene": "comes"
+  }
+}
