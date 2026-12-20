@@ -102,6 +102,12 @@ function describeDiff(input: string, answers: string[]): string | undefined {
     .map((op) => {
       if (op.kind === 'miss') return `You left out *${op.want}*.`
       if (op.kind === 'extra') return `*${op.got}* is not needed here.`
+      const art = (w: string) => (w === 'a' || w === 'an' ? 'indefinite' : w === 'the' ? 'definite' : '')
+      const [ga, wa] = [art(fold(op.got)), art(fold(op.want))]
+      if (ga && wa && ga !== wa)
+        return wa === 'definite'
+          ? `You wrote *${op.got}*, but it should be *the*. The Italian has a definite article (*il, lo, la, l', i, gli, le*), which always means "the".`
+          : `You wrote *${op.got}*, but it should be *${op.want}*. The Italian has an indefinite article (*un, uno, una, un'*), which means "a" or "an".`
       const close = lev(fold(op.got), fold(op.want)) <= 2 && (endingOnly(fold(op.got), fold(op.want)) || fold(op.got)[0] === fold(op.want)[0])
       return close
         ? `You wrote *${op.got}*, but it should be *${op.want}*. Check the ending: it has to match the gender, number or person.`
