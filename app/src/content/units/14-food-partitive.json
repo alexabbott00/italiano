@@ -1,0 +1,1259 @@
+{
+  "id": "u14",
+  "order": 14,
+  "title": "Food and ordering: some, vorrei",
+  "summary": "del pane, della pasta, dei biscotti; vorrei; il conto",
+  "concept": {
+    "id": "partitive",
+    "title": "Food and ordering: some, vorrei",
+    "rule": "Italian often says **some**, where English can leave it out: *Voglio del pane* (\"I want some bread\"). This **partitive** is **di + the definite article**, so it uses the same shapes you already know from *di il = del*: **del, dello, della, dell'** for one thing and **dei, degli, delle** for several. It exists because an uncounted food or drink needs something to mark \"an amount of it\", and \"of the\" does that. To order politely use **vorrei** (\"I would like\"), a softer version of *voglio*. For measures use *di* with no article: *un bicchiere d'acqua*, *un chilo di pane*, *un po' di formaggio*.",
+    "examples": [
+      {
+        "it": "Vorrei **del** pane.",
+        "en": "I would like some bread."
+      },
+      {
+        "it": "Prendo **dell'**acqua.",
+        "en": "I will have some water."
+      },
+      {
+        "it": "Mangiamo **delle** mele.",
+        "en": "We eat some apples."
+      },
+      {
+        "it": "Ho **dei** biscotti.",
+        "en": "I have some biscuits."
+      },
+      {
+        "it": "Vorrei **un bicchiere d'**acqua e **un po' di** formaggio.",
+        "en": "I would like a glass of water and a bit of cheese."
+      }
+    ],
+    "compare": "English \"some\" is optional (\"I want bread\" is fine). In Italian the bare noun sounds incomplete for food, so you add *del/della/dei/delle*. And English \"I would like\" is one word, *vorrei*, which is a form of *volere* used for polite requests.",
+    "table": {
+      "headers": [
+        "",
+        "m. sing.",
+        "f. sing.",
+        "m. plur.",
+        "f. plur."
+      ],
+      "rows": [
+        [
+          "normal",
+          "del pane",
+          "della pasta",
+          "dei biscotti",
+          "delle mele"
+        ],
+        [
+          "special start / vowel",
+          "dello zucchero, dell'olio",
+          "dell'acqua",
+          "degli spaghetti",
+          "delle arance"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u14l1",
+      "title": "Vorrei and prendo",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ un caffè, per favore. (I would like a coffee, please.)",
+          "options": [
+            "Voglio",
+            "Vorrei",
+            "Vorrebbe",
+            "Vuoi"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Voglio": "*Voglio* is correct but blunt. In a café the polite form is *vorrei*.",
+            "Vorrebbe": "*Vorrebbe* is lui/lei. For \"I would like\": *vorrei*.",
+            "Vuoi": "*Vuoi* means \"you want\". For \"I would like\": *vorrei*."
+          },
+          "showHint": true,
+          "explanation": "*Vorrei* is the polite way to ask for something. *Voglio* sounds like a demand."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ la pasta. (I will have the pasta.)",
+          "options": [
+            "prendi",
+            "prende",
+            "prendo",
+            "prendono"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "prendi": "*Prendi* is the *tu* form.",
+            "prende": "*Prende* is lui/lei.",
+            "prendono": "*Prendono* is *loro*."
+          },
+          "explanation": "*Prendere* (\"to take\") is how you order: *prendo la pasta*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ un panino? (Will you have a sandwich?)",
+          "options": [
+            "prendo",
+            "prende",
+            "prendete",
+            "prendi"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "prendo": "*Prendo* is *io*.",
+            "prende": "*Prende* is lui/lei.",
+            "prendete": "*Prendete* is *voi*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Che cosa ___? (What will you have, formal?)",
+          "options": [
+            "prende",
+            "prendo",
+            "prendi",
+            "prendiamo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "prendo": "*Prendo* is *io*.",
+            "prendi": "*Prendi* is informal *tu*. Formal *Lei* uses *prende*.",
+            "prendiamo": "*Prendiamo* is *noi*."
+          },
+          "explanation": "The formal \"you\" (*Lei*) takes the same verb form as lui/lei: *che cosa prende?*"
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I would like a coffee",
+          "answers": [
+            "Vorrei un caffè"
+          ],
+          "bank": [
+            "voglio",
+            "una",
+            "vorrebbe",
+            "vorrei",
+            "un",
+            "caffè"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voglio un caffè",
+              "why": "Correct but blunt. For a polite request use *vorrei*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I will have the pasta",
+          "answers": [
+            "Prendo la pasta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Prendo pasta",
+              "why": "Here you need the article: *la pasta*."
+            },
+            {
+              "wrong": "Prende la pasta",
+              "why": "*Prende* is lui/lei. For *io*: *prendo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Vorrei un tè e un panino",
+          "answers": [
+            "I would like a tea and a sandwich",
+            "I would like tea and a sandwich"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "vorrei",
+              "en": "I would like"
+            },
+            {
+              "it": "prendo",
+              "en": "I will have"
+            },
+            {
+              "it": "il menù",
+              "en": "the menu"
+            },
+            {
+              "it": "il conto",
+              "en": "the bill"
+            },
+            {
+              "it": "il cameriere",
+              "en": "the waiter"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei ___ acqua, per favore. (I would like water, please.)",
+          "options": [
+            "della",
+            "dell'",
+            "del",
+            "delle"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "della": "*Acqua* starts with a vowel, so *della* shortens to *dell'*.",
+            "del": "*Acqua* is feminine, and it shortens to *dell'*.",
+            "delle": "*Delle* is plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like a glass of wine",
+          "answers": [
+            "Vorrei un bicchiere di vino"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei un bicchiere del vino",
+              "why": "Measures take plain *di*, no article: *un bicchiere di vino*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She will have the fish",
+          "answers": [
+            "Prende il pesce",
+            "Lei prende il pesce"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Prendo il pesce",
+              "why": "*Prendo* is *io*. For she: *prende*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14l2",
+      "title": "Some, singular: del, dello, della, dell'",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voglio ___ pane. (I want some bread.)",
+          "options": [
+            "dello",
+            "della",
+            "del",
+            "dei"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "dello": "*Pane* starts with an ordinary consonant: *del*.",
+            "della": "*Pane* is masculine: *del*.",
+            "dei": "*Dei* is plural. One portion of bread: *del*."
+          },
+          "explanation": "The partitive follows the article you would use for \"the\": *il pane* → *del pane*, *la pasta* → *della pasta*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangio ___ carne. (I eat some meat.)",
+          "options": [
+            "del",
+            "dello",
+            "delle",
+            "della"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "del": "*Carne* is feminine: *della*.",
+            "dello": "*Dello* is masculine, before *z* or *s+consonant*.",
+            "delle": "*Delle* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei ___ zucchero. (I would like some sugar.)",
+          "options": [
+            "dello",
+            "del",
+            "della",
+            "dell'"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "del": "*Zucchero* starts with *z*, so *dello* (like *lo zucchero*).",
+            "della": "*Zucchero* is masculine.",
+            "dell'": "*Zucchero* starts with a consonant."
+          },
+          "explanation": "*Lo zucchero* uses *lo*, so the partitive is *dello zucchero*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Prendiamo ___ acqua. (We will have some water.)",
+          "options": [
+            "della",
+            "dell'",
+            "del",
+            "dello"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "della": "Before a vowel it shortens: *dell'acqua*.",
+            "del": "*Acqua* is feminine, and it shortens.",
+            "dello": "*Dello* is masculine."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I want some bread",
+          "answers": [
+            "Voglio del pane"
+          ],
+          "bank": [
+            "della",
+            "dello",
+            "vorrei",
+            "voglio",
+            "del",
+            "pane"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voglio il pane",
+              "why": "*Il pane* means \"the bread\". For \"some bread\": *del pane*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We eat some meat",
+          "answers": [
+            "Mangiamo della carne",
+            "Noi mangiamo della carne"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangiamo del carne",
+              "why": "*Carne* is feminine: *della*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Vorrei dello zucchero",
+          "answers": [
+            "I would like some sugar"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "del pane",
+              "en": "some bread"
+            },
+            {
+              "it": "della pasta",
+              "en": "some pasta"
+            },
+            {
+              "it": "dello zucchero",
+              "en": "some sugar"
+            },
+            {
+              "it": "dell'acqua",
+              "en": "some water"
+            },
+            {
+              "it": "del formaggio",
+              "en": "some cheese"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Bevo ___ vino. (I drink some wine.)",
+          "options": [
+            "della",
+            "dello",
+            "del",
+            "dell'"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "della": "*Vino* is masculine: *del*.",
+            "dello": "*Vino* does not start with *z* or *s+consonant*.",
+            "dell'": "*Vino* starts with a consonant."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She drinks some milk",
+          "answers": [
+            "Beve del latte",
+            "Lei beve del latte"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Beve della latte",
+              "why": "*Latte* is masculine: *del*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like some rice",
+          "answers": [
+            "Vorrei del riso"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei il riso",
+              "why": "\"The rice\" is *il riso*. For \"some\": *del riso*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14l3",
+      "title": "Some, plural: dei, degli, delle",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho ___ biscotti. (I have some biscuits.)",
+          "options": [
+            "del",
+            "degli",
+            "delle",
+            "dei"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "del": "*Biscotti* is plural: *dei*.",
+            "degli": "*Biscotti* starts with an ordinary consonant: *dei*.",
+            "delle": "*Biscotti* is masculine: *dei*."
+          },
+          "explanation": "Plural partitive: *dei* (like *i*), *degli* (like *gli*), *delle* (like *le*)."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangiamo ___ mele. (We eat some apples.)",
+          "options": [
+            "delle",
+            "dei",
+            "degli",
+            "della"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "dei": "*Mele* is feminine: *delle*.",
+            "degli": "*Degli* is masculine plural.",
+            "della": "*Della* is singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Compro ___ spaghetti. (I buy some spaghetti.)",
+          "options": [
+            "dei",
+            "degli",
+            "delle",
+            "dello"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "dei": "*Spaghetti* starts with *s+consonant*: *degli*.",
+            "delle": "*Spaghetti* is masculine.",
+            "dello": "*Dello* is singular."
+          },
+          "explanation": "*Gli spaghetti* uses *gli*, so the partitive is *degli spaghetti*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei ___ patate. (I would like some potatoes.)",
+          "options": [
+            "dei",
+            "degli",
+            "delle",
+            "della"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "dei": "*Patate* is feminine: *delle*.",
+            "degli": "*Patate* is feminine.",
+            "della": "*Della* is singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I have some biscuits",
+          "answers": [
+            "Ho dei biscotti"
+          ],
+          "bank": [
+            "delle",
+            "degli",
+            "del",
+            "ho",
+            "dei",
+            "biscotti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ho i biscotti",
+              "why": "*I biscotti* means \"the biscuits\"."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We buy some apples",
+          "answers": [
+            "Compriamo delle mele",
+            "Noi compriamo delle mele"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Compriamo dei mele",
+              "why": "*Mele* is feminine: *delle*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Prendo degli spinaci",
+          "answers": [
+            "I will have some spinach",
+            "I will have spinach"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "dei biscotti",
+              "en": "some biscuits"
+            },
+            {
+              "it": "delle mele",
+              "en": "some apples"
+            },
+            {
+              "it": "degli spaghetti",
+              "en": "some spaghetti"
+            },
+            {
+              "it": "delle patate",
+              "en": "some potatoes"
+            },
+            {
+              "it": "dei panini",
+              "en": "some sandwiches"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangiamo ___ panini. (We eat some sandwiches.)",
+          "options": [
+            "delle",
+            "degli",
+            "del",
+            "dei"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "delle": "*Panini* is masculine.",
+            "degli": "*Panini* starts with a consonant.",
+            "del": "*Panini* is plural."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He eats some oranges",
+          "answers": [
+            "Mangia delle arance",
+            "Lui mangia delle arance"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangia degli arance",
+              "why": "*Arance* is feminine: *delle*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like some biscuits",
+          "answers": [
+            "Vorrei dei biscotti"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei dei biscotto",
+              "why": "The noun is plural too: *biscotti*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14l4",
+      "title": "Amounts: un bicchiere di, un po' di",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei un bicchiere ___ acqua. (I would like a glass of water.)",
+          "options": [
+            "d'",
+            "di",
+            "dell'",
+            "della"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "di": "*Di* shortens to *d'* before a vowel: *d'acqua*.",
+            "dell'": "After a measure use plain *di*, no article: *d'acqua*.",
+            "della": "After a measure use plain *di*, no article."
+          },
+          "explanation": "After a measure (bicchiere, bottiglia, chilo, po') use *di* with no article."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei una bottiglia ___ vino. (I would like a bottle of wine.)",
+          "options": [
+            "del",
+            "di",
+            "dello",
+            "d'"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "del": "After a measure: plain *di*, no article.",
+            "dello": "After a measure: plain *di*.",
+            "d'": "*Vino* starts with a consonant: *di*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Un ___ di formaggio, per favore. (A bit of cheese, please.)",
+          "options": [
+            "poco",
+            "pochi",
+            "po'",
+            "piccolo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "poco": "*Un po'* is the fixed phrase for \"a bit\".",
+            "pochi": "*Un po' di* is the fixed phrase.",
+            "piccolo": "*Piccolo* means small."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Compro un chilo ___ mele. (I buy a kilo of apples.)",
+          "options": [
+            "delle",
+            "dei",
+            "d'",
+            "di"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "delle": "After a measure: plain *di*.",
+            "dei": "After a measure: plain *di*.",
+            "d'": "*Mele* starts with a consonant: *di*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "A glass of water",
+          "answers": [
+            "Un bicchiere d'acqua"
+          ],
+          "bank": [
+            "acqua",
+            "bicchiere",
+            "d'",
+            "dell'",
+            "di",
+            "un",
+            "una"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Un bicchiere dell'acqua",
+              "why": "After a measure use plain *di* (*d'*), not the article."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "A bottle of wine",
+          "answers": [
+            "Una bottiglia di vino"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Un bottiglia di vino",
+              "why": "*Bottiglia* is feminine: *una*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Vorrei un po' di pane",
+          "answers": [
+            "I would like a bit of bread",
+            "I would like a little bread",
+            "I would like some bread"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "un bicchiere di vino",
+              "en": "a glass of wine"
+            },
+            {
+              "it": "una bottiglia d'acqua",
+              "en": "a bottle of water"
+            },
+            {
+              "it": "un chilo di pane",
+              "en": "a kilo of bread"
+            },
+            {
+              "it": "un po' di latte",
+              "en": "a bit of milk"
+            },
+            {
+              "it": "un pezzo di torta",
+              "en": "a piece of cake"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Una ___ di acqua, per favore. (A bottle of water, please.)",
+          "options": [
+            "bottiglia",
+            "bicchiere",
+            "chilo",
+            "pezzo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "bicchiere": "A *bicchiere* is a glass. A bottle is *bottiglia*.",
+            "chilo": "A *chilo* is a kilo.",
+            "pezzo": "A *pezzo* is a piece."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "A kilo of apples",
+          "answers": [
+            "Un chilo di mele"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Un chilo delle mele",
+              "why": "After a measure: plain *di*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like a piece of cake",
+          "answers": [
+            "Vorrei un pezzo di torta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei una pezzo di torta",
+              "why": "*Pezzo* is masculine: *un pezzo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14l5",
+      "title": "At the restaurant",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vorrei un ___ per due. (I would like a table for two.)",
+          "options": [
+            "conto",
+            "tavolo",
+            "menù",
+            "cameriere"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "conto": "A *conto* is a bill.",
+            "menù": "A *menù* is a menu.",
+            "cameriere": "A *cameriere* is a waiter."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il ___, per favore. (The bill, please.)",
+          "options": [
+            "tavolo",
+            "menù",
+            "conto",
+            "piatto"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "tavolo": "A *tavolo* is a table.",
+            "menù": "A *menù* is a menu.",
+            "piatto": "A *piatto* is a dish."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Il menù, ___. (The menu, please.)",
+          "options": [
+            "grazie",
+            "prego",
+            "scusi",
+            "per favore"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "grazie": "*Grazie* means thank you.",
+            "prego": "*Prego* means you are welcome.",
+            "scusi": "*Scusi* means excuse me."
+          },
+          "showHint": true
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Che cosa ___? (What will you have, formal?)",
+          "options": [
+            "prende",
+            "prendo",
+            "prendi",
+            "prendete"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "prendo": "*Prendo* is *io*.",
+            "prendi": "*Prendi* is informal.",
+            "prendete": "*Prendete* is plural *voi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "The menu, please",
+          "answers": [
+            "Il menù, per favore"
+          ],
+          "bank": [
+            "favore",
+            "grazie",
+            "il",
+            "il conto",
+            "menù",
+            "per",
+            "prego"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Il menù, grazie",
+              "why": "*Grazie* is thank you. When you ask for something say *per favore*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I would like a table for two",
+          "answers": [
+            "Vorrei un tavolo per due"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voglio un tavolo per due",
+              "why": "Correct but blunt: *vorrei* is the polite form."
+            },
+            {
+              "wrong": "Vorrei una tavolo per due",
+              "why": "*Tavolo* is masculine: *un*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Prendo la pasta e dell'acqua",
+          "answers": [
+            "I will have the pasta and some water",
+            "I will have pasta and some water",
+            "I will have the pasta and water"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "il cameriere",
+              "en": "the waiter"
+            },
+            {
+              "it": "la cameriera",
+              "en": "the waitress"
+            },
+            {
+              "it": "il conto",
+              "en": "the bill"
+            },
+            {
+              "it": "il piatto",
+              "en": "the dish"
+            },
+            {
+              "it": "il tavolo",
+              "en": "the table"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "The bill, please",
+          "answers": [
+            "Il conto, per favore",
+            "Il conto per favore"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La conto, per favore",
+              "why": "*Conto* is masculine: *il*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I will have some meat and some potatoes",
+          "answers": [
+            "Prendo della carne e delle patate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Prendo del carne e delle patate",
+              "why": "*Carne* is feminine: *della*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We would like some water",
+          "answers": [
+            "Vorremmo dell'acqua"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vorrei dell'acqua",
+              "why": "*Vorrei* is *io*. For *noi*: *vorremmo*."
+            }
+          ],
+          "explanation": "Vorremmo is the *noi* form of *vorrei*: \"we would like\"."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "vorrei",
+      "en": "I would like"
+    },
+    {
+      "it": "prendere",
+      "en": "to take, to have (food)"
+    },
+    {
+      "it": "del",
+      "en": "some (m.)"
+    },
+    {
+      "it": "della",
+      "en": "some (f.)"
+    },
+    {
+      "it": "dei",
+      "en": "some (m. pl.)"
+    },
+    {
+      "it": "delle",
+      "en": "some (f. pl.)"
+    },
+    {
+      "it": "acqua",
+      "en": "water",
+      "gender": "f"
+    },
+    {
+      "it": "vino",
+      "en": "wine",
+      "gender": "m"
+    },
+    {
+      "it": "latte",
+      "en": "milk",
+      "gender": "m"
+    },
+    {
+      "it": "formaggio",
+      "en": "cheese",
+      "gender": "m"
+    },
+    {
+      "it": "zucchero",
+      "en": "sugar",
+      "gender": "m"
+    },
+    {
+      "it": "riso",
+      "en": "rice",
+      "gender": "m"
+    },
+    {
+      "it": "carne",
+      "en": "meat",
+      "gender": "f"
+    },
+    {
+      "it": "pesce",
+      "en": "fish",
+      "gender": "m"
+    },
+    {
+      "it": "biscotto",
+      "en": "biscuit",
+      "gender": "m",
+      "plural": "biscotti"
+    },
+    {
+      "it": "patata",
+      "en": "potato",
+      "gender": "f",
+      "plural": "patate"
+    },
+    {
+      "it": "arancia",
+      "en": "orange",
+      "gender": "f",
+      "plural": "arance"
+    },
+    {
+      "it": "panino",
+      "en": "sandwich",
+      "gender": "m",
+      "plural": "panini"
+    },
+    {
+      "it": "bicchiere",
+      "en": "glass",
+      "gender": "m",
+      "plural": "bicchieri"
+    },
+    {
+      "it": "bottiglia",
+      "en": "bottle",
+      "gender": "f",
+      "plural": "bottiglie"
+    },
+    {
+      "it": "chilo",
+      "en": "kilo",
+      "gender": "m",
+      "plural": "chili"
+    },
+    {
+      "it": "pezzo",
+      "en": "piece",
+      "gender": "m",
+      "plural": "pezzi"
+    },
+    {
+      "it": "torta",
+      "en": "cake",
+      "gender": "f",
+      "plural": "torte"
+    },
+    {
+      "it": "tavolo",
+      "en": "table",
+      "gender": "m",
+      "plural": "tavoli"
+    },
+    {
+      "it": "menù",
+      "en": "menu",
+      "gender": "m"
+    },
+    {
+      "it": "conto",
+      "en": "bill",
+      "gender": "m",
+      "plural": "conti"
+    },
+    {
+      "it": "cameriere",
+      "en": "waiter",
+      "gender": "m",
+      "plural": "camerieri"
+    },
+    {
+      "it": "cameriera",
+      "en": "waitress",
+      "gender": "f",
+      "plural": "cameriere"
+    },
+    {
+      "it": "piatto",
+      "en": "dish, plate",
+      "gender": "m",
+      "plural": "piatti"
+    }
+  ],
+  "glossary": {
+    "beve": "drinks",
+    "bicchiere": "glass",
+    "biscotti": "biscuits",
+    "biscotto": "biscuit",
+    "bottiglia": "bottle",
+    "cameriere": "waiter",
+    "carne": "meat",
+    "chilo": "kilo",
+    "conto": "bill",
+    "d'": "of (before a vowel)",
+    "degli": "some (m. pl., special start); of the",
+    "dei": "some (m. pl.); of the",
+    "del": "some (m.); of the",
+    "dell'": "some (before a vowel); of the",
+    "della": "some (f.); of the",
+    "delle": "some (f. pl.); of the",
+    "dello": "some (m., special start); of the",
+    "favore": "favour, please",
+    "formaggio": "cheese",
+    "la": "the (f. sing.); her, it",
+    "latte": "milk",
+    "menù": "menu",
+    "panini": "sandwiches",
+    "panino": "sandwich",
+    "patata": "potato",
+    "patate": "potatoes",
+    "pesce": "fish",
+    "pezzo": "piece",
+    "piatto": "dish, plate",
+    "po'": "bit",
+    "riso": "rice",
+    "spaghetti": "spaghetti",
+    "spinaci": "spinach",
+    "torta": "cake",
+    "vino": "wine",
+    "vorrei": "I would like",
+    "vorremmo": "we would like"
+  }
+}

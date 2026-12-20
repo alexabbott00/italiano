@@ -1,0 +1,1194 @@
+{
+  "id": "u15",
+  "order": 15,
+  "title": "The future: parlerò, sarò, andrò",
+  "summary": "parlerò, venderò, partirò; sarò, avrò, andrò, farò",
+  "concept": {
+    "id": "future",
+    "title": "The future: parlerò, sarò, andrò",
+    "rule": "The future tense says what **will** happen. For regular verbs you keep the whole infinitive, drop the final **-e**, and add the endings **-ò, -ai, -à, -emo, -ete, -anno**. In **-are** verbs the *a* before *-re* becomes **e**: *parlare → parlerò*, *vendere → venderò*, *partire → partirò*. The endings are old forms of *avere* stuck onto the infinitive, which is why they look like *ho, hai, ha, abbiamo, avete, hanno*. Some verbs have an irregular stem (and then the endings are the same): *essere → sarò*, *avere → avrò*, *andare → andrò*, *fare → farò*, *venire → verrò*. The stress falls on the last syllable of *io* and *lui/lei*, so those two carry an accent: *parlerò, parlerà*.",
+    "examples": [
+      {
+        "it": "Domani **parlerò** con Marco.",
+        "en": "Tomorrow I will speak to Marco."
+      },
+      {
+        "it": "Tu **venderai** la macchina?",
+        "en": "Will you sell the car?"
+      },
+      {
+        "it": "Noi **partiremo** alle otto.",
+        "en": "We will leave at eight."
+      },
+      {
+        "it": "**Sarò** a casa alle sette.",
+        "en": "I will be at home at seven."
+      },
+      {
+        "it": "Domani **andrò** a Roma e **farò** la spesa.",
+        "en": "Tomorrow I will go to Rome and do the shopping."
+      }
+    ],
+    "compare": "English builds the future with the helper \"will\". Italian puts the idea into the verb ending (*parlerò* = \"I will speak\"). Italian also often uses the plain present for the near future, just like English \"I am leaving tomorrow\": *domani parto*.",
+    "table": {
+      "headers": [
+        "",
+        "parlare",
+        "vendere",
+        "partire"
+      ],
+      "rows": [
+        [
+          "io",
+          "parler**ò**",
+          "vender**ò**",
+          "partir**ò**"
+        ],
+        [
+          "tu",
+          "parler**ai**",
+          "vender**ai**",
+          "partir**ai**"
+        ],
+        [
+          "lui/lei",
+          "parler**à**",
+          "vender**à**",
+          "partir**à**"
+        ],
+        [
+          "noi",
+          "parler**emo**",
+          "vender**emo**",
+          "partir**emo**"
+        ],
+        [
+          "voi",
+          "parler**ete**",
+          "vender**ete**",
+          "partir**ete**"
+        ],
+        [
+          "loro",
+          "parler**anno**",
+          "vender**anno**",
+          "partir**anno**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u15l1",
+      "title": "-are verbs: parlerò, mangerò",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani io ___ con Marco. (Tomorrow I will speak with Marco.)",
+          "options": [
+            "parlo",
+            "parlerò",
+            "parlarò",
+            "parlerà"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "parlo": "*Parlo* is the present. For \"will speak\": *parlerò*.",
+            "parlarò": "In -are verbs the *a* becomes *e*: *parlerò*.",
+            "parlerà": "*Parlerà* is lui/lei. For *io*: *parlerò*."
+          },
+          "explanation": "Drop the final -e of the infinitive, change -are to -er-, add the ending: parlare → parler- → parlerò."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ la pizza? (Will you eat the pizza?)",
+          "options": [
+            "mangi",
+            "mangierai",
+            "mangerai",
+            "mangerò"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "mangi": "*Mangi* is the present.",
+            "mangierai": "The *i* of *mangiare* drops before *e*: *mangerai*.",
+            "mangerò": "*Mangerò* is *io*. For *tu*: *mangerai*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ domani. (She will work tomorrow.)",
+          "options": [
+            "lavorerò",
+            "lavora",
+            "lavorarà",
+            "lavorerà"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "lavorerò": "*Lavorerò* is *io*.",
+            "lavora": "*Lavora* is the present.",
+            "lavorarà": "The *a* becomes *e*: *lavorerà*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ una casa. (We will buy a house.)",
+          "options": [
+            "compreremo",
+            "compriamo",
+            "comprerete",
+            "comprammo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "compriamo": "*Compriamo* is the present.",
+            "comprerete": "*Comprerete* is *voi*.",
+            "comprammo": "The future ending for *noi* is *-emo*: *compreremo*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I will speak",
+          "answers": [
+            "Parlerò"
+          ],
+          "bank": [
+            "parlerà",
+            "parlarò",
+            "parlo",
+            "parlerò"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Parlarò",
+              "why": "The *a* before *-re* becomes *e*: *parlerò*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You will work tomorrow (tu)",
+          "answers": [
+            "Domani lavorerai",
+            "Lavorerai domani",
+            "Domani tu lavorerai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Domani lavorarai",
+              "why": "The *a* becomes *e*: *lavorerai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Domani compreremo una macchina",
+          "answers": [
+            "Tomorrow we will buy a car"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "parlerò",
+              "en": "I will speak"
+            },
+            {
+              "it": "mangerai",
+              "en": "you will eat"
+            },
+            {
+              "it": "lavorerà",
+              "en": "he/she will work"
+            },
+            {
+              "it": "compreremo",
+              "en": "we will buy"
+            },
+            {
+              "it": "canteranno",
+              "en": "they will sing"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ la musica? (Will you all listen to the music?)",
+          "options": [
+            "ascolterai",
+            "ascolterete",
+            "ascolteranno",
+            "ascoltate"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "ascolterai": "*Ascolterai* is *tu*.",
+            "ascolteranno": "*Ascolteranno* is *loro*.",
+            "ascoltate": "*Ascoltate* is the present."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They will sing tomorrow",
+          "answers": [
+            "Domani canteranno",
+            "Canteranno domani",
+            "Domani loro canteranno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Domani cantaranno",
+              "why": "The *a* becomes *e*: *canteranno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I will eat at eight",
+          "answers": [
+            "Mangerò alle otto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangiarò alle otto",
+              "why": "The *i* drops and the *a* becomes *e*: *mangerò*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u15l2",
+      "title": "-ere and -ire verbs: venderò, partirò",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani io ___ la macchina. (Tomorrow I will sell the car.)",
+          "options": [
+            "vendo",
+            "venderà",
+            "venderò",
+            "vendirò"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "vendo": "*Vendo* is the present.",
+            "venderà": "*Venderà* is lui/lei.",
+            "vendirò": "*Vendere* is an -ere verb: *venderò*."
+          },
+          "explanation": "For -ere and -ire verbs only the ending is added: vendere → venderò, partire → partirò."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ alle otto. (We will leave at eight.)",
+          "options": [
+            "partiamo",
+            "partirete",
+            "partaremo",
+            "partiremo"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "partiamo": "*Partiamo* is the present.",
+            "partirete": "*Partirete* is *voi*.",
+            "partaremo": "*Partire* is -ire: *partiremo*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ una lettera? (Will you write a letter?)",
+          "options": [
+            "scriverai",
+            "scrivi",
+            "scriverò",
+            "scriverà"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "scrivi": "*Scrivi* is the present.",
+            "scriverò": "*Scriverò* is *io*.",
+            "scriverà": "*Scriverà* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ bene. (They will sleep well.)",
+          "options": [
+            "dormono",
+            "dormiranno",
+            "dormirà",
+            "dormiremo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "dormono": "*Dormono* is the present.",
+            "dormirà": "*Dormirà* is one person.",
+            "dormiremo": "*Dormiremo* is *noi*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I will leave",
+          "answers": [
+            "Partirò"
+          ],
+          "bank": [
+            "parterò",
+            "partirà",
+            "parto",
+            "partirò"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Parterò",
+              "why": "*Partire* is -ire: *partirò*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "He will write a letter",
+          "answers": [
+            "Scriverà una lettera",
+            "Lui scriverà una lettera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Scriverò una lettera",
+              "why": "*Scriverò* is *io*. For he: *scriverà*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Dormiremo a Roma",
+          "answers": [
+            "We will sleep in Rome",
+            "We will sleep at Rome"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "venderò",
+              "en": "I will sell"
+            },
+            {
+              "it": "scriverai",
+              "en": "you will write"
+            },
+            {
+              "it": "partirà",
+              "en": "he/she will leave"
+            },
+            {
+              "it": "dormiremo",
+              "en": "we will sleep"
+            },
+            {
+              "it": "capiranno",
+              "en": "they will understand"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ il treno. (You all will take the train.)",
+          "options": [
+            "prenderai",
+            "prendete",
+            "prenderete",
+            "prenderanno"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "prenderai": "*Prenderai* is *tu*.",
+            "prendete": "*Prendete* is the present.",
+            "prenderanno": "*Prenderanno* is *loro*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You will understand (tu)",
+          "answers": [
+            "Capirai",
+            "Tu capirai"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Capirà",
+              "why": "*Capirà* is lui/lei. For *tu*: *capirai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We will read the newspaper",
+          "answers": [
+            "Leggeremo il giornale",
+            "Noi leggeremo il giornale"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Leggiamo il giornale",
+              "why": "That is the present. The future: *leggeremo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u15l3",
+      "title": "Essere and avere: sarò, avrò",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani io ___ a casa. (Tomorrow I will be at home.)",
+          "options": [
+            "sono",
+            "sarà",
+            "essero",
+            "sarò"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sono": "*Sono* is the present.",
+            "sarà": "*Sarà* is lui/lei.",
+            "essero": "The future of *essere* is irregular: *sarò*."
+          },
+          "explanation": "*Essere* has an irregular future stem *sar-*: sarò, sarai, sarà, saremo, sarete, saranno."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ stanco. (You will be tired.)",
+          "options": [
+            "sarai",
+            "sarò",
+            "sei",
+            "sarà"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "sarò": "*Sarò* is *io*.",
+            "sei": "*Sei* is the present.",
+            "sarà": "*Sarà* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ una casa grande. (We will have a big house.)",
+          "options": [
+            "abbiamo",
+            "avremo",
+            "avrete",
+            "averemo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "abbiamo": "*Abbiamo* is the present.",
+            "avrete": "*Avrete* is *voi*.",
+            "averemo": "The future of *avere* is irregular: *avremo*."
+          },
+          "explanation": "*Avere* has the irregular future stem *avr-*: avrò, avrai, avrà, avremo, avrete, avranno."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lei ___ ventidue anni. (She will be twenty-two.)",
+          "options": [
+            "avrò",
+            "ha",
+            "avrà",
+            "sarà"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "avrò": "*Avrò* is *io*.",
+            "ha": "*Ha* is the present.",
+            "sarà": "Age uses *avere*: *avrà ventidue anni*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I will be at home",
+          "answers": [
+            "Sarò a casa"
+          ],
+          "bank": [
+            "sono",
+            "avrò",
+            "sarà",
+            "sarò",
+            "a",
+            "casa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono a casa",
+              "why": "That is the present. The future: *sarò*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We will have a dog",
+          "answers": [
+            "Avremo un cane",
+            "Noi avremo un cane"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Averemo un cane",
+              "why": "The future stem of *avere* is *avr-*: *avremo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Domani sarà lunedì",
+          "answers": [
+            "Tomorrow will be Monday",
+            "Tomorrow it will be Monday"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "sarò",
+              "en": "I will be"
+            },
+            {
+              "it": "sarai",
+              "en": "you will be"
+            },
+            {
+              "it": "avrà",
+              "en": "he/she will have"
+            },
+            {
+              "it": "avremo",
+              "en": "we will have"
+            },
+            {
+              "it": "saranno",
+              "en": "they will be"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ in Italia. (They will be in Italy.)",
+          "options": [
+            "sarà",
+            "saremo",
+            "sono",
+            "saranno"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sarà": "*Sarà* is one person.",
+            "saremo": "*Saremo* is *noi*.",
+            "sono": "*Sono* is the present."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You will have time (tu)",
+          "answers": [
+            "Avrai tempo",
+            "Tu avrai tempo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Averai tempo",
+              "why": "The stem is irregular: *avrai*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They will be tired",
+          "answers": [
+            "Saranno stanchi",
+            "Loro saranno stanchi"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sarebbero stanchi",
+              "why": "*Sarebbero* means \"they would be\". For \"will be\": *saranno*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u15l4",
+      "title": "Andare, fare, venire: andrò, farò, verrò",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani io ___ a Roma. (Tomorrow I will go to Rome.)",
+          "options": [
+            "andrò",
+            "vado",
+            "anderò",
+            "andrà"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "vado": "*Vado* is the present.",
+            "anderò": "The future stem of *andare* is irregular: *andr-*.",
+            "andrà": "*Andrà* is lui/lei."
+          },
+          "explanation": "*Andare* → *andr-*, *fare* → *far-*, *venire* → *verr-*. The endings are the usual ones."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ la spesa. (We will do the shopping.)",
+          "options": [
+            "facciamo",
+            "faremo",
+            "farete",
+            "fareremo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "facciamo": "*Facciamo* is the present.",
+            "farete": "*Farete* is *voi*.",
+            "fareremo": "The stem is *far-*: *faremo*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ alla festa? (Will you come to the party?)",
+          "options": [
+            "vieni",
+            "venirai",
+            "verrai",
+            "verrò"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "vieni": "*Vieni* is the present.",
+            "venirai": "The future stem of *venire* is *verr-*: *verrai*.",
+            "verrò": "*Verrò* is *io*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lui ___ domani. (He will go tomorrow.)",
+          "options": [
+            "andrò",
+            "va",
+            "andrai",
+            "andrà"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "andrò": "*Andrò* is *io*.",
+            "va": "*Va* is the present.",
+            "andrai": "*Andrai* is *tu*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I will go to Rome",
+          "answers": [
+            "Andrò a Roma"
+          ],
+          "bank": [
+            "vado",
+            "anderò",
+            "andrà",
+            "andrò",
+            "a",
+            "roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Anderò a Roma",
+              "why": "The stem of *andare* is *andr-*: *andrò*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We will do the shopping tomorrow",
+          "answers": [
+            "Domani faremo la spesa",
+            "Faremo la spesa domani"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Domani fareremo la spesa",
+              "why": "The stem is *far-*: *faremo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Verrò alla festa",
+          "answers": [
+            "I will come to the party"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "andrò",
+              "en": "I will go"
+            },
+            {
+              "it": "farai",
+              "en": "you will do"
+            },
+            {
+              "it": "verrà",
+              "en": "he/she will come"
+            },
+            {
+              "it": "andremo",
+              "en": "we will go"
+            },
+            {
+              "it": "faranno",
+              "en": "they will do"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Domani ___ tardi a casa. (Tomorrow I will come home late.)",
+          "options": [
+            "tornerò",
+            "torno",
+            "tornarò",
+            "tornerà"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "torno": "*Torno* is the present.",
+            "tornarò": "In -are verbs the *a* becomes *e*: *tornerò*.",
+            "tornerà": "*Tornerà* is lui/lei."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They will come to the party",
+          "answers": [
+            "Verranno alla festa",
+            "Loro verranno alla festa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Venirano alla festa",
+              "why": "The stem is *verr-*: *verranno*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You will go to school (voi)",
+          "answers": [
+            "Andrete a scuola",
+            "Voi andrete a scuola"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Anderete a scuola",
+              "why": "The stem is *andr-*: *andrete*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u15l5",
+      "title": "Mixed: tomorrow and next week",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "___ andrò al mare. (Next week I will go to the sea.)",
+          "options": [
+            "Ieri",
+            "La settimana prossima",
+            "Stamattina",
+            "La settimana scorsa"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Ieri": "*Ieri* is yesterday.",
+            "Stamattina": "*Stamattina* is this morning.",
+            "La settimana scorsa": "*Scorsa* means last."
+          },
+          "showHint": true,
+          "explanation": "*Prossimo* means next: *la settimana prossima*, *l'anno prossimo*, *il mese prossimo*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Che cosa ___ domani? (What will you do tomorrow? tu)",
+          "options": [
+            "fai",
+            "farò",
+            "farai",
+            "farà"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "fai": "*Fai* is the present.",
+            "farò": "*Farò* is *io*.",
+            "farà": "*Farà* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tra due giorni ___ a Roma. (In two days we will be in Rome.)",
+          "options": [
+            "siamo",
+            "saranno",
+            "saremmo",
+            "saremo"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "siamo": "*Siamo* is the present.",
+            "saranno": "*Saranno* is *loro*.",
+            "saremmo": "*Saremmo* means \"we would be\"."
+          },
+          "explanation": "*Tra* + time means \"in\" a period: *tra due giorni*, \"in two days\"."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quando ___ la lezione? (When will the lesson finish?)",
+          "options": [
+            "finirà",
+            "finisce",
+            "finirò",
+            "finirai"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "finisce": "*Finisce* is the present.",
+            "finirò": "*Finirò* is *io*.",
+            "finirai": "*Finirai* is *tu*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Next year I will go to Italy",
+          "answers": [
+            "L'anno prossimo andrò in Italia"
+          ],
+          "bank": [
+            "vado",
+            "anno",
+            "italia",
+            "l'",
+            "in",
+            "a",
+            "andrò",
+            "scorso",
+            "prossimo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'anno prossimo vado in Italia",
+              "why": "That uses the present. Here the future: *andrò*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Tomorrow we will be in Milan",
+          "answers": [
+            "Domani saremo a Milano",
+            "Saremo a Milano domani"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Domani siamo a Milano",
+              "why": "That is the present. The future: *saremo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Tra due ore partirò",
+          "answers": [
+            "In two hours I will leave"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "domani",
+              "en": "tomorrow"
+            },
+            {
+              "it": "dopodomani",
+              "en": "the day after tomorrow"
+            },
+            {
+              "it": "la settimana prossima",
+              "en": "next week"
+            },
+            {
+              "it": "l'anno prossimo",
+              "en": "next year"
+            },
+            {
+              "it": "tra due giorni",
+              "en": "in two days"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We will leave the day after tomorrow",
+          "answers": [
+            "Partiremo dopodomani",
+            "Dopodomani partiremo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Partiamo dopodomani",
+              "why": "That is the present. The future: *partiremo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She will come next week",
+          "answers": [
+            "Verrà la settimana prossima",
+            "La settimana prossima verrà"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Verrò la settimana prossima",
+              "why": "*Verrò* is *io*. For she: *verrà*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I will work in Rome next year",
+          "answers": [
+            "L'anno prossimo lavorerò a Roma",
+            "Lavorerò a Roma l'anno prossimo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'anno prossimo lavorarò a Roma",
+              "why": "The *a* becomes *e*: *lavorerò*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "domani",
+      "en": "tomorrow"
+    },
+    {
+      "it": "dopodomani",
+      "en": "the day after tomorrow"
+    },
+    {
+      "it": "prossimo",
+      "en": "next"
+    },
+    {
+      "it": "scorso",
+      "en": "last"
+    },
+    {
+      "it": "settimana",
+      "en": "week",
+      "gender": "f",
+      "plural": "settimane"
+    },
+    {
+      "it": "anno",
+      "en": "year",
+      "gender": "m",
+      "plural": "anni"
+    },
+    {
+      "it": "mese",
+      "en": "month",
+      "gender": "m",
+      "plural": "mesi"
+    },
+    {
+      "it": "tra",
+      "en": "in (a time), between"
+    },
+    {
+      "it": "giorno",
+      "en": "day",
+      "gender": "m",
+      "plural": "giorni"
+    },
+    {
+      "it": "ora",
+      "en": "hour, time",
+      "gender": "f",
+      "plural": "ore"
+    },
+    {
+      "it": "mare",
+      "en": "sea",
+      "gender": "m",
+      "plural": "mari"
+    },
+    {
+      "it": "tempo",
+      "en": "time, weather",
+      "gender": "m"
+    },
+    {
+      "it": "tornare",
+      "en": "to return"
+    }
+  ],
+  "glossary": {
+    "andremo": "we will go",
+    "andrete": "you all will go",
+    "andrò": "I will go",
+    "avrai": "you will have",
+    "avremo": "we will have",
+    "avrà": "he/she will have",
+    "canteranno": "they will sing",
+    "capirai": "you will understand",
+    "capiranno": "they will understand",
+    "compreremo": "we will buy",
+    "domani": "tomorrow",
+    "dopodomani": "the day after tomorrow",
+    "dormiremo": "we will sleep",
+    "farai": "you will do",
+    "faranno": "they will do",
+    "faremo": "we will do",
+    "farò": "I will do",
+    "giorni": "days",
+    "l'": "the (before a vowel); him, her, it",
+    "la": "the (f. sing.); her, it",
+    "lavorerai": "you will work",
+    "lavorerà": "he/she will work",
+    "lavorerò": "I will work",
+    "leggeremo": "we will read",
+    "mangerai": "you will eat",
+    "mangerò": "I will eat",
+    "mese": "month",
+    "parlerò": "I will speak",
+    "partiremo": "we will leave",
+    "partirà": "he/she will leave",
+    "partirò": "I will leave",
+    "prossima": "next (f.)",
+    "prossimo": "next",
+    "sarai": "you will be",
+    "saranno": "they will be",
+    "saremo": "we will be",
+    "sarà": "he/she will be",
+    "sarò": "I will be",
+    "scorso": "last",
+    "scriverai": "you will write",
+    "scriverà": "he/she will write",
+    "settimana": "week",
+    "tempo": "time, weather",
+    "tra": "in (a time), between",
+    "venderai": "you will sell",
+    "venderò": "I will sell",
+    "verranno": "they will come",
+    "verrà": "he/she will come",
+    "verrò": "I will come"
+  }
+}

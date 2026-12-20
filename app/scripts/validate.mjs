@@ -10,7 +10,7 @@ const warn = (u, m) => { warns++; console.log(`warn  ${u}: ${m}`) }
 const ids = new Set(), concepts = new Set()
 const files = readdirSync(dir).filter((x) => x.endsWith('.json')).sort()
 const all = files.map((f) => ({ f, u: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) }))
-const gloss = new Set(all.flatMap(({ u }) => Object.keys(u.glossary ?? {}).map((k) => k.toLowerCase())))
+const gloss = new Set(all.flatMap(({ u }) => [...Object.keys(u.glossary ?? {}), ...(u.vocab ?? []).map((v) => v.it)].map((k) => k.toLowerCase())))
 // Same glossary the app builds (src/glossary.ts), inverted for English taps.
 const fullGloss = new Map()
 for (const { u } of all) for (const v of u.vocab ?? []) fullGloss.set(v.it.toLowerCase(), v.en + (v.gender ? ` (${v.gender}.)` : ''))

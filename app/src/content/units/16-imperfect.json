@@ -1,0 +1,1210 @@
+{
+  "id": "u16",
+  "order": 16,
+  "title": "The imperfect: how things used to be",
+  "summary": "parlavo, vendevo, dormivo; ero, avevo, facevo",
+  "concept": {
+    "id": "imperfect",
+    "title": "The imperfect: how things used to be",
+    "rule": "The imperfect (*imperfetto*) describes the past as a **background or a habit**: what things were like, or what you **used to** do, with no clear start or end. The stem of the infinitive takes **-avo, -avi, -ava, -avamo, -avate, -avano** for -are verbs, **-evo...** for -ere verbs and **-ivo...** for -ire verbs: *parlavo, vendevo, dormivo*. It is called \"imperfect\" because the action is not presented as finished, unlike the passato prossimo, which counts a completed event. *Essere* is the main irregular: **ero, eri, era, eravamo, eravate, erano**. Also irregular: *fare → facevo*, *dire → dicevo*, *bere → bevevo*.",
+    "examples": [
+      {
+        "it": "Da bambino **giocavo** a calcio ogni giorno.",
+        "en": "As a child I used to play football every day."
+      },
+      {
+        "it": "Quando **ero** piccolo, **abitavo** a Roma.",
+        "en": "When I was small, I lived in Rome."
+      },
+      {
+        "it": "Mio padre **leggeva** il giornale ogni mattina.",
+        "en": "My father used to read the paper every morning."
+      },
+      {
+        "it": "**Eravamo** stanchi e **dormivamo** presto.",
+        "en": "We were tired and used to sleep early."
+      },
+      {
+        "it": "Ieri **ho mangiato** una pizza.",
+        "en": "Yesterday I ate a pizza. (one finished event, so passato prossimo)"
+      }
+    ],
+    "compare": "English has to choose different words: \"I used to play\", \"I was playing\", \"I played (regularly)\". Italian covers them all with one tense, the imperfect, and keeps the passato prossimo for one completed event. The test: if you could say \"used to\" or \"was ...ing\", it is the imperfect.",
+    "table": {
+      "headers": [
+        "",
+        "parlare",
+        "vendere",
+        "dormire",
+        "essere"
+      ],
+      "rows": [
+        [
+          "io",
+          "parl**avo**",
+          "vend**evo**",
+          "dorm**ivo**",
+          "**ero**"
+        ],
+        [
+          "tu",
+          "parl**avi**",
+          "vend**evi**",
+          "dorm**ivi**",
+          "**eri**"
+        ],
+        [
+          "lui/lei",
+          "parl**ava**",
+          "vend**eva**",
+          "dorm**iva**",
+          "**era**"
+        ],
+        [
+          "noi",
+          "parl**avamo**",
+          "vend**evamo**",
+          "dorm**ivamo**",
+          "**eravamo**"
+        ],
+        [
+          "voi",
+          "parl**avate**",
+          "vend**evate**",
+          "dorm**ivate**",
+          "**eravate**"
+        ],
+        [
+          "loro",
+          "parl**avano**",
+          "vend**evano**",
+          "dorm**ivano**",
+          "**erano**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u16l1",
+      "title": "-are verbs: parlavo, giocavo",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Da bambino io ___ a calcio. (As a child I used to play football.)",
+          "options": [
+            "gioco",
+            "giocavo",
+            "giocai",
+            "giocava"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "gioco": "*Gioco* is the present.",
+            "giocai": "*Giocai* is a literary past. Habits use the imperfect: *giocavo*.",
+            "giocava": "*Giocava* is lui/lei."
+          },
+          "explanation": "Imperfect of -are verbs: stem + -avo, -avi, -ava, -avamo, -avate, -avano."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ sempre con Marco. (You always used to talk with Marco.)",
+          "options": [
+            "parli",
+            "parlavo",
+            "parlavi",
+            "parlava"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "parli": "*Parli* is the present.",
+            "parlavo": "*Parlavo* is *io*.",
+            "parlava": "*Parlava* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mia madre ___ in un ufficio. (My mother used to work in an office.)",
+          "options": [
+            "lavora",
+            "lavoravo",
+            "lavoravano",
+            "lavorava"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "lavora": "*Lavora* is the present.",
+            "lavoravo": "*Lavoravo* is *io*.",
+            "lavoravano": "*Lavoravano* is plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ la musica ogni sera. (We used to listen to music every evening.)",
+          "options": [
+            "ascoltavamo",
+            "ascoltiamo",
+            "ascoltavate",
+            "ascoltavano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ascoltiamo": "*Ascoltiamo* is the present.",
+            "ascoltavate": "*Ascoltavate* is *voi*.",
+            "ascoltavano": "*Ascoltavano* is *loro*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I used to speak",
+          "answers": [
+            "Parlavo"
+          ],
+          "bank": [
+            "parlai",
+            "parlava",
+            "parlo",
+            "parlavo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Parlo",
+              "why": "That is the present. For \"used to speak\": *parlavo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You used to work in Rome (tu)",
+          "answers": [
+            "Lavoravi a Roma",
+            "Tu lavoravi a Roma"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Lavoravo a Roma",
+              "why": "*Lavoravo* is *io*. For *tu*: *lavoravi*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Abitavamo a Napoli",
+          "answers": [
+            "We used to live in Naples",
+            "We lived in Naples",
+            "We were living in Naples"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "parlavo",
+              "en": "I used to speak"
+            },
+            {
+              "it": "giocavi",
+              "en": "you used to play"
+            },
+            {
+              "it": "lavorava",
+              "en": "he/she used to work"
+            },
+            {
+              "it": "cantavamo",
+              "en": "we used to sing"
+            },
+            {
+              "it": "abitavano",
+              "en": "they used to live"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ sempre la pizza. (You all always used to eat pizza.)",
+          "options": [
+            "mangiate",
+            "mangiavate",
+            "mangiavamo",
+            "mangiavano"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "mangiate": "*Mangiate* is the present.",
+            "mangiavamo": "*Mangiavamo* is *noi*.",
+            "mangiavano": "*Mangiavano* is *loro*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They used to play football",
+          "answers": [
+            "Giocavano a calcio",
+            "Loro giocavano a calcio"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Giocava a calcio",
+              "why": "*Loro* is plural: *giocavano*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I used to eat a lot of pasta",
+          "answers": [
+            "Mangiavo molta pasta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangiavo molto pasta",
+              "why": "*Pasta* is feminine: *molta*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u16l2",
+      "title": "-ere and -ire verbs: vendevo, dormivo",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Io ___ il giornale ogni mattina. (I used to read the paper every morning.)",
+          "options": [
+            "leggo",
+            "leggavo",
+            "leggevo",
+            "leggeva"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "leggo": "*Leggo* is the present.",
+            "leggavo": "*Leggere* is -ere: *-evo*.",
+            "leggeva": "*Leggeva* is lui/lei."
+          },
+          "explanation": "Imperfect: -ere → -evo, -evi, -eva, -evamo, -evate, -evano; -ire → -ivo, -ivi, -iva, -ivamo, -ivate, -ivano."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Da bambino ___ molto. (As a child I used to sleep a lot.)",
+          "options": [
+            "dormo",
+            "dormevo",
+            "dormiva",
+            "dormivo"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "dormo": "*Dormo* is the present.",
+            "dormevo": "*Dormire* is -ire: *-ivo*.",
+            "dormiva": "*Dormiva* is lui/lei."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Lui ___ una macchina rossa. (He used to have a red car.)",
+          "options": [
+            "aveva",
+            "ha",
+            "avevo",
+            "avevano"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ha": "*Ha* is the present.",
+            "avevo": "*Avevo* is *io*.",
+            "avevano": "*Avevano* is *loro*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ sempre tardi. (We always used to arrive late: -ire verb.)",
+          "options": [
+            "finiamo",
+            "finivamo",
+            "finevamo",
+            "finivate"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "finiamo": "*Finiamo* is the present.",
+            "finevamo": "*Finire* is -ire: *-ivamo*.",
+            "finivate": "*Finivate* is *voi*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I used to read",
+          "answers": [
+            "Leggevo"
+          ],
+          "bank": [
+            "leggivo",
+            "leggeva",
+            "leggo",
+            "leggevo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Leggivo",
+              "why": "*Leggere* is -ere: *leggevo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She used to sleep a lot",
+          "answers": [
+            "Dormiva molto",
+            "Lei dormiva molto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dormevo molto",
+              "why": "*Dormevo* is wrong: *dormire* is -ire. For she: *dormiva*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Prendevo il treno ogni giorno",
+          "answers": [
+            "I used to take the train every day",
+            "I took the train every day"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "leggevo",
+              "en": "I used to read"
+            },
+            {
+              "it": "vendevi",
+              "en": "you used to sell"
+            },
+            {
+              "it": "dormiva",
+              "en": "he/she used to sleep"
+            },
+            {
+              "it": "capivamo",
+              "en": "we used to understand"
+            },
+            {
+              "it": "avevano",
+              "en": "they used to have"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voi ___ la televisione? (Did you all use to watch TV? -ere verb: vedere)",
+          "options": [
+            "vedete",
+            "vedevamo",
+            "vedevate",
+            "vedevano"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "vedete": "*Vedete* is the present.",
+            "vedevamo": "*Vedevamo* is *noi*.",
+            "vedevano": "*Vedevano* is *loro*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We used to write letters",
+          "answers": [
+            "Scrivevamo lettere",
+            "Noi scrivevamo lettere"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Scrivavamo lettere",
+              "why": "*Scrivere* is -ere: *scrivevamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They used to have a dog",
+          "answers": [
+            "Avevano un cane",
+            "Loro avevano un cane"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Aveva un cane",
+              "why": "*Loro* is plural: *avevano*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u16l3",
+      "title": "Essere and irregulars: ero, facevo",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quando ___ piccolo, abitavo a Roma. (When I was small, I lived in Rome.)",
+          "options": [
+            "sono",
+            "eri",
+            "era",
+            "ero"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "sono": "*Sono* is the present.",
+            "eri": "*Eri* is *tu*.",
+            "era": "*Era* is lui/lei."
+          },
+          "explanation": "The imperfect of *essere* is irregular: ero, eri, era, eravamo, eravate, erano."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Tu ___ molto stanco ieri. (You were very tired yesterday.)",
+          "options": [
+            "eri",
+            "ero",
+            "sei",
+            "era"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ero": "*Ero* is *io*.",
+            "sei": "*Sei* is the present.",
+            "era": "*Era* is lui/lei."
+          },
+          "explanation": "A state or description in the past (\"was tired\") uses the imperfect."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Noi ___ a casa. (We were at home.)",
+          "options": [
+            "erano",
+            "eravamo",
+            "eravate",
+            "siamo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "erano": "*Erano* is *loro*.",
+            "eravate": "*Eravate* is *voi*.",
+            "siamo": "*Siamo* is the present."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Da bambino io ___ i compiti ogni giorno. (As a child I used to do my homework every day.)",
+          "options": [
+            "faccio",
+            "fai",
+            "facevo",
+            "fava"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "faccio": "*Faccio* is the present.",
+            "fai": "*Fai* is the present.",
+            "fava": "*Fare* is irregular: *facevo*."
+          },
+          "explanation": "*Fare* has an irregular imperfect stem: *face-*: facevo, facevi, faceva, facevamo, facevate, facevano."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I was tired",
+          "answers": [
+            "Ero stanco"
+          ],
+          "bank": [
+            "stanco",
+            "eri",
+            "sono",
+            "ero",
+            "era"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Sono stanco",
+              "why": "That is the present. In the past: *ero*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We were happy",
+          "answers": [
+            "Eravamo felici",
+            "Noi eravamo felici"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Erano felici",
+              "why": "*Erano* is *loro*. For *noi*: *eravamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Facevo la spesa ogni sabato",
+          "answers": [
+            "I used to do the shopping every Saturday",
+            "I did the shopping every Saturday"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ero",
+              "en": "I was"
+            },
+            {
+              "it": "eri",
+              "en": "you were"
+            },
+            {
+              "it": "era",
+              "en": "he/she was"
+            },
+            {
+              "it": "eravamo",
+              "en": "we were"
+            },
+            {
+              "it": "erano",
+              "en": "they were"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Loro ___ molto simpatici. (They were very nice.)",
+          "options": [
+            "era",
+            "eravate",
+            "sono",
+            "erano"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "era": "*Era* is one person.",
+            "eravate": "*Eravate* is *voi*.",
+            "sono": "*Sono* is the present."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She used to do the shopping",
+          "answers": [
+            "Faceva la spesa",
+            "Lei faceva la spesa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Facevo la spesa",
+              "why": "*Facevo* is *io*. For she: *faceva*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "You were at home (voi)",
+          "answers": [
+            "Eravate a casa",
+            "Voi eravate a casa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Erate a casa",
+              "why": "The *voi* form is *eravate*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u16l4",
+      "title": "Habits: ogni giorno, spesso, da bambino",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Da bambino ___ giocavo a calcio. (As a child I played football every day.)",
+          "options": [
+            "ogni giorno",
+            "ieri",
+            "domani",
+            "una volta"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ieri": "*Ieri* is a single day.",
+            "domani": "*Domani* is tomorrow.",
+            "una volta": "*Una volta* is one time."
+          },
+          "explanation": "Words like *ogni giorno, spesso, sempre, di solito, da bambino, una volta* point to the imperfect: they signal a repeated habit."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mia nonna ___ la pasta ogni domenica. (My grandmother used to make pasta every Sunday.)",
+          "options": [
+            "fa",
+            "faceva",
+            "ha fatto",
+            "facevo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "fa": "*Fa* is the present.",
+            "ha fatto": "Every Sunday is a habit: imperfect, *faceva*.",
+            "facevo": "*Facevo* is *io*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Spesso ___ al cinema. (We often used to go to the cinema.)",
+          "options": [
+            "andiamo",
+            "siamo andati",
+            "andavamo",
+            "andavano"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "andiamo": "*Andiamo* is the present.",
+            "siamo andati": "A repeated habit uses the imperfect: *andavamo*.",
+            "andavano": "*Andavano* is *loro*."
+          },
+          "explanation": "*Andare* is regular in the imperfect: andavo, andavi, andava..."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quando ero giovane ___ molto. (When I was young I travelled a lot.)",
+          "options": [
+            "viaggio",
+            "viaggiavi",
+            "viaggiava",
+            "viaggiavo"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "viaggio": "*Viaggio* is the present.",
+            "viaggiavi": "*Viaggiavi* is *tu*.",
+            "viaggiava": "*Viaggiava* is lui/lei."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "As a child I used to play every day",
+          "answers": [
+            "Da bambino giocavo ogni giorno"
+          ],
+          "bank": [
+            "ogni",
+            "giocavo",
+            "bambino",
+            "da",
+            "ieri",
+            "bambina",
+            "gioco",
+            "giorno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Da bambino ho giocato ogni giorno",
+              "why": "A repeated habit takes the imperfect: *giocavo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We often used to eat at home",
+          "answers": [
+            "Spesso mangiavamo a casa",
+            "Mangiavamo spesso a casa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Spesso mangiamo a casa",
+              "why": "That is the present. In the past: *mangiavamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Da bambina andavo sempre al mare",
+          "answers": [
+            "As a child I always used to go to the sea",
+            "As a child I always went to the sea",
+            "As a child I always went to the seaside"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ogni giorno",
+              "en": "every day"
+            },
+            {
+              "it": "spesso",
+              "en": "often"
+            },
+            {
+              "it": "sempre",
+              "en": "always"
+            },
+            {
+              "it": "di solito",
+              "en": "usually"
+            },
+            {
+              "it": "da bambino",
+              "en": "as a child"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "My father used to read every evening",
+          "answers": [
+            "Mio padre leggeva ogni sera"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mio padre leggevo ogni sera",
+              "why": "For one person (*lui*): *leggeva*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "They always used to sleep early",
+          "answers": [
+            "Dormivano sempre presto",
+            "Loro dormivano sempre presto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Dormiva sempre presto",
+              "why": "*Loro* is plural: *dormivano*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I usually ate at eight",
+          "answers": [
+            "Di solito mangiavo alle otto",
+            "Mangiavo di solito alle otto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Di solito ho mangiato alle otto",
+              "why": "A habit takes the imperfect: *mangiavo*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u16l5",
+      "title": "Imperfect or passato prossimo?",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Da bambino ___ sempre la pizza. (As a child I always ate pizza.)",
+          "options": [
+            "mangiavo",
+            "ho mangiato",
+            "mangio",
+            "mangerò"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "ho mangiato": "A repeated habit: imperfect, *mangiavo*.",
+            "mangio": "*Mangio* is the present.",
+            "mangerò": "*Mangerò* is the future."
+          },
+          "explanation": "Habit or background → imperfect. One finished event → passato prossimo."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ieri ___ una pizza. (Yesterday I ate a pizza.)",
+          "options": [
+            "mangiavo",
+            "ho mangiato",
+            "mangio",
+            "mangerò"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "mangiavo": "One finished event yesterday: passato prossimo.",
+            "mangio": "*Mangio* is the present.",
+            "mangerò": "*Mangerò* is the future."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Quando ero piccolo, ___ a Roma. (When I was small I lived in Rome.)",
+          "options": [
+            "ho abitato",
+            "abito",
+            "abitavo",
+            "abiterò"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "ho abitato": "A long background state: imperfect, *abitavo*.",
+            "abito": "*Abito* is the present.",
+            "abiterò": "*Abiterò* is the future."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ieri sera ___ un film. (Last night we watched a film.)",
+          "options": [
+            "guardavamo",
+            "guardiamo",
+            "guarderemo",
+            "abbiamo guardato"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "guardavamo": "One finished event: passato prossimo.",
+            "guardiamo": "*Guardiamo* is the present.",
+            "guarderemo": "*Guarderemo* is the future."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "Yesterday I read a book",
+          "answers": [
+            "Ieri ho letto un libro"
+          ],
+          "bank": [
+            "un",
+            "letto",
+            "ho",
+            "ieri",
+            "giorno",
+            "ogni",
+            "leggevo",
+            "libro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ieri leggevo un libro",
+              "why": "One finished event yesterday: passato prossimo, *ho letto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "As a child I used to read every day",
+          "answers": [
+            "Da bambino leggevo ogni giorno"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Da bambino ho letto ogni giorno",
+              "why": "A repeated habit: imperfect, *leggevo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Ieri ho dormito otto ore",
+          "answers": [
+            "Yesterday I slept eight hours",
+            "Yesterday I slept for eight hours"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "ero",
+              "en": "I was"
+            },
+            {
+              "it": "avevo",
+              "en": "I used to have"
+            },
+            {
+              "it": "ho avuto",
+              "en": "I had (once)"
+            },
+            {
+              "it": "facevo",
+              "en": "I used to do"
+            },
+            {
+              "it": "ho fatto",
+              "en": "I did (once)"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Last week I bought a car",
+          "answers": [
+            "La settimana scorsa ho comprato una macchina",
+            "Ho comprato una macchina la settimana scorsa"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La settimana scorsa compravo una macchina",
+              "why": "One finished event: passato prossimo, *ho comprato*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We used to go to the sea every summer",
+          "answers": [
+            "Andavamo al mare ogni estate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Siamo andati al mare ogni estate",
+              "why": "A habit takes the imperfect: *andavamo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She was tired and slept early",
+          "answers": [
+            "Era stanca e dormiva presto",
+            "Lei era stanca e dormiva presto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Ero stanca e dormiva presto",
+              "why": "Both verbs are about *her*: *era*, *dormiva*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "bambino",
+      "en": "child (m.)",
+      "gender": "m",
+      "plural": "bambini"
+    },
+    {
+      "it": "bambina",
+      "en": "child (f.)",
+      "gender": "f",
+      "plural": "bambine"
+    },
+    {
+      "it": "spesso",
+      "en": "often"
+    },
+    {
+      "it": "una volta",
+      "en": "once, one time"
+    },
+    {
+      "it": "ogni",
+      "en": "every"
+    },
+    {
+      "it": "calcio",
+      "en": "football",
+      "gender": "m"
+    },
+    {
+      "it": "ufficio",
+      "en": "office",
+      "gender": "m",
+      "plural": "uffici"
+    },
+    {
+      "it": "nonna",
+      "en": "grandmother",
+      "gender": "f",
+      "plural": "nonne"
+    },
+    {
+      "it": "nonno",
+      "en": "grandfather",
+      "gender": "m",
+      "plural": "nonni"
+    },
+    {
+      "it": "viaggiare",
+      "en": "to travel"
+    },
+    {
+      "it": "giocare",
+      "en": "to play"
+    },
+    {
+      "it": "sabato",
+      "en": "Saturday",
+      "gender": "m"
+    },
+    {
+      "it": "estate",
+      "en": "summer",
+      "gender": "f"
+    },
+    {
+      "it": "giovane",
+      "en": "young"
+    },
+    {
+      "it": "felice",
+      "en": "happy"
+    }
+  ],
+  "glossary": {
+    "abitavamo": "we used to live",
+    "abitavano": "they used to live",
+    "abitavo": "I used to live",
+    "andavamo": "we used to go",
+    "andavo": "I used to go",
+    "avevano": "they used to have",
+    "avevo": "I used to have",
+    "bambina": "child (f.)",
+    "bambino": "child",
+    "calcio": "football",
+    "cantavamo": "we used to sing",
+    "capivamo": "we used to understand",
+    "dormiva": "used to sleep",
+    "dormivamo": "we used to sleep",
+    "dormivano": "they used to sleep",
+    "era": "was",
+    "erano": "they were",
+    "eravamo": "we were",
+    "eravate": "you all were",
+    "eri": "you were",
+    "ero": "I was",
+    "estate": "summer",
+    "faceva": "used to do",
+    "facevo": "I used to do",
+    "giocare": "to play",
+    "giocavano": "they used to play",
+    "giocavi": "you used to play",
+    "giocavo": "I used to play",
+    "la": "the (f. sing.); her, it",
+    "lavorava": "used to work",
+    "lavoravi": "you used to work",
+    "leggeva": "used to read",
+    "leggevo": "I used to read",
+    "lettere": "letters",
+    "mangiavamo": "we used to eat",
+    "mangiavo": "I used to eat",
+    "molta": "a lot of (f.)",
+    "nonna": "grandmother",
+    "nonno": "grandfather",
+    "ogni": "every",
+    "parlavo": "I used to speak",
+    "prendevo": "I used to take",
+    "scorsa": "last (f.)",
+    "scrivevamo": "we used to write",
+    "spesso": "often",
+    "televisione": "television",
+    "vendevi": "you used to sell",
+    "viaggiare": "to travel",
+    "volta": "time (occasion)"
+  }
+}

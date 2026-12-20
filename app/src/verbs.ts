@@ -3,21 +3,26 @@
 
 export type FormMap = Map<string, string[]>
 
+const fut = (s: string) => ['ò', 'ai', 'à', 'emo', 'ete', 'anno'].map((e) => s + e) // sarò, sarai, ...
+
+/** Imperfect of verbs whose imperfect is regular on a stem ending in the theme vowel: impf('ave') -> avevo, avevi, ... */
+const impf = (s: string) => ['vo', 'vi', 'va', 'vamo', 'vate', 'vano'].map((e) => s + e)
+
 const IRREGULAR: Record<string, string[]> = {
-  essere: ['sono', 'sei', 'è', 'siamo', 'siete', 'stato', 'stata', 'stati', 'state'],
-  avere: ['ho', 'hai', 'ha', 'abbiamo', 'avete', 'hanno', 'avuto'],
-  andare: ['vado', 'vai', 'va', 'andiamo', 'andate', 'vanno', 'andato', 'andata', 'andati', 'andate'],
-  fare: ['faccio', 'fai', 'fa', 'facciamo', 'fate', 'fanno', 'fatto'],
-  volere: ['voglio', 'vuoi', 'vuole', 'vogliamo', 'volete', 'vogliono', 'voluto'],
-  potere: ['posso', 'puoi', 'può', 'possiamo', 'potete', 'possono', 'potuto'],
-  dire: ['dico', 'dici', 'dice', 'diciamo', 'dite', 'dicono', 'detto'],
-  venire: ['vengo', 'vieni', 'viene', 'veniamo', 'venite', 'vengono', 'venuto', 'venuta', 'venuti', 'venute'],
-  uscire: ['esco', 'esci', 'esce', 'usciamo', 'uscite', 'escono', 'uscito', 'uscita', 'usciti'],
-  bere: ['bevo', 'bevi', 'beve', 'beviamo', 'bevete', 'bevono', 'bevuto'],
-  dare: ['do', 'dai', 'dà', 'diamo', 'date', 'danno', 'dato'],
-  stare: ['sto', 'stai', 'sta', 'stiamo', 'state', 'stanno'],
-  dovere: ['devo', 'devi', 'deve', 'dobbiamo', 'dovete', 'devono', 'dovuto'],
-  sapere: ['so', 'sai', 'sa', 'sappiamo', 'sapete', 'sanno', 'saputo'],
+  essere: ['sono', 'sei', 'è', 'siamo', 'siete', 'stato', 'stata', 'stati', 'state', ...fut('sar'), 'ero', 'eri', 'era', 'eravamo', 'eravate', 'erano', 'sii', 'sia'],
+  avere: ['ho', 'hai', 'ha', 'abbiamo', 'avete', 'hanno', 'avuto', ...fut('avr'), 'abbi', ...impf('ave')],
+  andare: ['vado', 'vai', 'va', 'andiamo', 'andate', 'vanno', 'andato', 'andata', 'andati', 'andate', ...fut('andr'), 'vada', ...impf('anda')],
+  fare: ['faccio', 'fai', 'fa', 'facciamo', 'fate', 'fanno', 'fatto', ...fut('far'), 'facevo', 'facevi', 'faceva', 'facevamo', 'facevate', 'facevano', 'faccia'],
+  volere: ['voglio', 'vuoi', 'vuole', 'vogliamo', 'volete', 'vogliono', 'voluto', ...fut('vorr'), 'vorrei', 'vorresti', 'vorrebbe', 'vorremmo', 'vorreste', 'vorrebbero', ...impf('vole')],
+  potere: ['posso', 'puoi', 'può', 'possiamo', 'potete', 'possono', 'potuto', ...fut('potr'), ...impf('pote')],
+  dire: ['dico', 'dici', 'dice', 'diciamo', 'dite', 'dicono', 'detto', 'dicevo', 'dicevi', 'diceva', 'dicevamo', 'dicevate', 'dicevano', 'di\'', 'dica'],
+  venire: ['vengo', 'vieni', 'viene', 'veniamo', 'venite', 'vengono', 'venuto', 'venuta', 'venuti', 'venute', ...fut('verr'), 'venga', ...impf('veni')],
+  uscire: ['esco', 'esci', 'esce', 'usciamo', 'uscite', 'escono', 'uscito', 'uscita', 'usciti', 'esca', ...impf('usci')],
+  bere: ['bevo', 'bevi', 'beve', 'beviamo', 'bevete', 'bevono', 'bevuto', ...fut('berr'), 'bevevo', 'bevevi', 'beveva', 'bevevamo', 'bevevate', 'bevevano', 'beva'],
+  dare: ['do', 'dai', 'dà', 'diamo', 'date', 'danno', 'dato', ...fut('dar'), 'dia', ...impf('da')],
+  stare: ['sto', 'stai', 'sta', 'stiamo', 'state', 'stanno', ...fut('star'), 'stia', ...impf('sta')],
+  dovere: ['devo', 'devi', 'deve', 'dobbiamo', 'dovete', 'devono', 'dovuto', ...fut('dovr'), ...impf('dove')],
+  sapere: ['so', 'sai', 'sa', 'sappiamo', 'sapete', 'sanno', 'saputo', ...fut('sapr'), 'sappi', 'sappia', ...impf('sape')],
   leggere: ['letto'],
   vedere: ['visto'],
   prendere: ['preso'],
@@ -39,16 +44,25 @@ function regular(inf: string): string[] {
   const soft = /[cg]$/.test(stem) // giocare -> giochi, cercare -> cerchi
   const iStem = /i$/.test(stem) ? stem.slice(0, -1) : stem // mangiare -> mang(i)
   const hStem = soft ? stem + 'h' : stem
+  const imp = (v: string) => ['o', 'i', 'a', 'amo', 'ate', 'ano'].map((e) => stem + v + e) // parlavo, parlavi, ...
   if (type === 'are') {
     const iform = /[cg]$/.test(stem) ? hStem : iStem
-    return [stem + 'o', iform + 'i', stem + 'a', iform + 'iamo', stem + 'ate', stem + 'ano', stem + 'ato', stem + 'ata', stem + 'ati', stem + 'ate']
+    return [
+      stem + 'o', iform + 'i', stem + 'a', iform + 'iamo', stem + 'ate', stem + 'ano', stem + 'ato', stem + 'ata', stem + 'ati', stem + 'ate',
+      ...fut(iform + 'er'), ...imp('av'), iform + 'ino', // parlerò, mangerò, cercherò; parlavo; parlino (formal imperative)
+    ]
   }
-  if (type === 'ere') return [stem + 'o', stem + 'i', stem + 'e', stem + 'iamo', stem + 'ete', stem + 'ono', stem + 'uto', stem + 'uta', stem + 'uti', stem + 'ute']
+  if (type === 'ere')
+    return [
+      stem + 'o', stem + 'i', stem + 'e', stem + 'iamo', stem + 'ete', stem + 'ono', stem + 'uto', stem + 'uta', stem + 'uti', stem + 'ute',
+      ...fut(stem + 'er'), ...imp('ev'), stem + 'a', stem + 'ano', // venderò; vendevo; legga, leggano
+    ]
   if (type === 'ire') {
     return [
       stem + 'o', stem + 'i', stem + 'e', stem + 'iamo', stem + 'ite', stem + 'ono',
       stem + 'isco', stem + 'isci', stem + 'isce', stem + 'iscono', // finire, capire, preferire...
       stem + 'ito', stem + 'ita', stem + 'iti', stem + 'ite',
+      ...fut(stem + 'ir'), ...imp('iv'), stem + 'a', stem + 'ano', stem + 'isca', stem + 'iscano', // partirò; dormivo; dorma
     ]
   }
   return []
@@ -94,7 +108,8 @@ export function infinitivesIn(sentence: string, forms: FormMap, nouns: Set<strin
     const cands = forms.get(t)
     if (!cands || nouns.has(t)) return
     const prev = (toks[i - 1] ?? '').replace(/'$/, '')
-    if (NOT_VERB_AFTER.has(prev)) return
+    const objPronoun = ['lo', 'la', 'li', 'le', 'l'].includes(prev) // lo compro, la mangio
+    if (NOT_VERB_AFTER.has(prev) && !objPronoun) return
     const refl = cands.find((c) => c.endsWith('si') && c !== t)
     const plain = cands.find((c) => !c.endsWith('si') || c === t)
     const pick = PRONOUNS.has(prev) ? (refl ?? plain) : (plain ?? refl)

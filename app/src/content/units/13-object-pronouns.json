@@ -1,0 +1,1182 @@
+{
+  "id": "u13",
+  "order": 13,
+  "title": "Object pronouns: lo, la, li, le",
+  "summary": "Lo mangio, la vedo; voglio mangiarlo; l'ho mangiata",
+  "concept": {
+    "id": "object-pronouns",
+    "title": "Object pronouns: lo, la, li, le",
+    "rule": "A direct object pronoun stands in for the thing or person that receives the action, so you do not have to repeat the noun: *Mangio la pizza* becomes *La mangio* (I eat it). It copies the **gender and number** of the noun it replaces: **lo** (masculine singular), **la** (feminine singular), **li** (masculine plural), **le** (feminine plural). It goes **before** the conjugated verb, because Italian treats it as part of the verb: *lo vedo*. With an infinitive it attaches to the **end** (the final -e drops): *voglio mangiarla*. Before a vowel, *lo* and *la* shorten to **l'**: *l'ho visto*.",
+    "examples": [
+      {
+        "it": "Compro il libro. **Lo** compro.",
+        "en": "I buy the book. I buy it."
+      },
+      {
+        "it": "Vedo Anna. **La** vedo.",
+        "en": "I see Anna. I see her."
+      },
+      {
+        "it": "Compro i libri. **Li** compro.",
+        "en": "I buy the books. I buy them."
+      },
+      {
+        "it": "Voglio mangiare la pizza. Voglio **mangiarla**.",
+        "en": "I want to eat the pizza. I want to eat it."
+      },
+      {
+        "it": "Ho mangiato la pizza. **L'**ho mangiat**a**.",
+        "en": "I ate the pizza. I ate it."
+      }
+    ],
+    "compare": "English *it, him, her, them* come after the verb (I see him). Italian puts the pronoun before it (*lo vedo*) and has no separate \"it\": *lo* means him or it depending on the noun, *la* means her or it. Italian also picks the pronoun by the noun's gender, so a pizza is *la* (\"her\") even though English says \"it\".",
+    "table": {
+      "headers": [
+        "",
+        "singular",
+        "plural"
+      ],
+      "rows": [
+        [
+          "masculine",
+          "**lo** (l')",
+          "**li**"
+        ],
+        [
+          "feminine",
+          "**la** (l')",
+          "**le**"
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "u13l1",
+      "title": "Lo and la",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangio la pizza. → ___ mangio.",
+          "options": [
+            "La",
+            "Lo",
+            "Li",
+            "Le"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Lo": "*pizza* is feminine, so the pronoun is *la*.",
+            "Li": "*Li* is plural. One pizza is singular: *la*.",
+            "Le": "*Le* is plural. One pizza is singular: *la*."
+          },
+          "explanation": "The pronoun copies the gender and number of the noun it replaces."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Compro il libro. → ___ compro.",
+          "options": [
+            "La",
+            "Lo",
+            "Li",
+            "Le"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "La": "*libro* is masculine: *lo*.",
+            "Li": "*Li* is plural. One book is singular: *lo*.",
+            "Le": "*Le* is feminine plural. One masculine book: *lo*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vedo Marco. → ___ vedo. (I see him.)",
+          "options": [
+            "La",
+            "Li",
+            "Lo",
+            "Le"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "La": "Marco is a man: *lo*.",
+            "Li": "*Li* is plural. Marco is one person: *lo*.",
+            "Le": "*Le* is feminine plural. Marco is one man: *lo*."
+          },
+          "explanation": "People get pronouns too: *lo* is him, *la* is her."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Aspetto Anna. → ___ aspetto. (I wait for her.)",
+          "options": [
+            "Lo",
+            "Le",
+            "Li",
+            "La"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Lo": "Anna is a woman: *la*.",
+            "Le": "*Le* is plural. Anna is one person: *la*.",
+            "Li": "*Li* is masculine plural. Anna is one woman: *la*."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I eat it (the pizza)",
+          "answers": [
+            "La mangio"
+          ],
+          "bank": [
+            "mangio",
+            "li",
+            "lo",
+            "la",
+            "mangia"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Mangio la",
+              "why": "The pronoun goes before the verb: *la mangio*."
+            },
+            {
+              "wrong": "Lo mangio",
+              "why": "*pizza* is feminine, so *la*, not *lo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I buy it (the book)",
+          "answers": [
+            "Lo compro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La compro",
+              "why": "*libro* is masculine: *lo*."
+            },
+            {
+              "wrong": "Compro lo",
+              "why": "The pronoun goes before the verb: *lo compro*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Lo vedo",
+          "answers": [
+            "I see him",
+            "I see it"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "lo mangio",
+              "en": "I eat it (m.)"
+            },
+            {
+              "it": "la mangio",
+              "en": "I eat it (f.)"
+            },
+            {
+              "it": "lo vedo",
+              "en": "I see him"
+            },
+            {
+              "it": "la vedo",
+              "en": "I see her"
+            },
+            {
+              "it": "lo compro",
+              "en": "I buy it (m.)"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco ___ aspetta. (Marco waits for her.)",
+          "options": [
+            "la",
+            "lo",
+            "le",
+            "li"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lo": "She is a woman: *la*.",
+            "le": "*Le* is plural. One woman: *la*.",
+            "li": "*Li* is plural. One woman: *la*."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She waits for him",
+          "answers": [
+            "Lo aspetta",
+            "Lei lo aspetta"
+          ],
+          "mistakes": [
+            {
+              "wrong": "La aspetta",
+              "why": "He is a man: *lo*. *La* would mean she waits for her."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "La chiamo",
+          "answers": [
+            "I call her",
+            "I call it"
+          ],
+          "bank": [
+            "it",
+            "her",
+            "call",
+            "i",
+            "you",
+            "calls",
+            "they",
+            "him"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u13l2",
+      "title": "Li and le",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Compro i libri. → ___ compro.",
+          "options": [
+            "Lo",
+            "Li",
+            "Le",
+            "La"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Lo": "*Lo* is singular. *Libri* is plural: *li*.",
+            "Le": "*Le* is for feminine plurals. *Libri* is masculine: *li*.",
+            "La": "*La* is feminine singular. *Libri* is masculine plural: *li*."
+          },
+          "explanation": "*Li* means \"them\" for masculine or mixed groups. *Le* means \"them\" for feminine groups."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vedo le amiche. → ___ vedo.",
+          "options": [
+            "Li",
+            "La",
+            "Le",
+            "Lo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "Li": "*Amiche* is feminine: *le*.",
+            "La": "*La* is singular. *Amiche* is plural: *le*.",
+            "Lo": "*Lo* is masculine singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Chiamo Marco e Luca. → ___ chiamo. (I call them.)",
+          "options": [
+            "Le",
+            "Lo",
+            "La",
+            "Li"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "Le": "Marco and Luca are men: *li*.",
+            "Lo": "*Lo* is singular. There are two people: *li*.",
+            "La": "*La* is feminine singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Mangiamo le mele. → ___ mangiamo.",
+          "options": [
+            "Le",
+            "Li",
+            "La",
+            "Lo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "Li": "*Mele* is feminine plural: *le*.",
+            "La": "*La* is singular. *Mele* is plural: *le*.",
+            "Lo": "*Lo* is masculine singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I eat them (the apples)",
+          "answers": [
+            "Le mangio"
+          ],
+          "bank": [
+            "mangio",
+            "mangia",
+            "li",
+            "le",
+            "la"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Li mangio",
+              "why": "*mele* is feminine plural: *le*, not *li*."
+            },
+            {
+              "wrong": "Mangio le",
+              "why": "The pronoun goes before the verb: *le mangio*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I buy them (the books)",
+          "answers": [
+            "Li compro"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le compro",
+              "why": "*libri* is masculine: *li*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We see them (the girls)",
+          "answers": [
+            "Le vediamo",
+            "Noi le vediamo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Li vediamo",
+              "why": "*ragazze* is feminine plural: *le*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Li aspetto",
+          "answers": [
+            "I wait for them"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "li compro",
+              "en": "I buy them (m.)"
+            },
+            {
+              "it": "le compro",
+              "en": "I buy them (f.)"
+            },
+            {
+              "it": "li vedo",
+              "en": "I see them (m.)"
+            },
+            {
+              "it": "le vedo",
+              "en": "I see them (f.)"
+            },
+            {
+              "it": "li chiamo",
+              "en": "I call them (m.)"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Luca ___ chiama. (Luca calls them, his sisters.)",
+          "options": [
+            "li",
+            "le",
+            "lo",
+            "la"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "li": "Sisters are feminine: *le*.",
+            "lo": "*Lo* is singular.",
+            "la": "*La* is singular."
+          },
+          "showHint": true
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "bank",
+          "source": "Le ascolto",
+          "answers": [
+            "I listen to them"
+          ],
+          "bank": [
+            "them",
+            "to",
+            "listen",
+            "i",
+            "they",
+            "hear",
+            "it",
+            "her"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u13l3",
+      "title": "With infinitives: voglio mangiarla",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voglio mangiare la pizza. → Voglio ___. (I want to eat it.)",
+          "options": [
+            "mangiarlo",
+            "mangiarli",
+            "mangiarla",
+            "mangiare la"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "mangiarlo": "*pizza* is feminine: *-la*.",
+            "mangiarli": "*Li* is plural. One pizza: *-la*.",
+            "mangiare la": "The pronoun joins the infinitive and the final -e drops: *mangiarla*."
+          },
+          "explanation": "After an infinitive the pronoun attaches to it and the final -e disappears: mangiare + la = mangiarla."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Posso aprire la finestra. → Posso ___.",
+          "options": [
+            "aprirlo",
+            "aprire la",
+            "aprirle",
+            "aprirla"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "aprirlo": "*finestra* is feminine: *-la*.",
+            "aprire la": "Attach the pronoun: *aprirla*.",
+            "aprirle": "*Le* is plural. One window: *-la*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Vogliamo comprare le scarpe. → Vogliamo ___.",
+          "options": [
+            "comprarle",
+            "comprarli",
+            "comprarla",
+            "comprare le"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "comprarli": "*scarpe* is feminine plural: *-le*.",
+            "comprarla": "*-la* is singular. *Scarpe* is plural: *-le*.",
+            "comprare le": "Attach the pronoun: *comprarle*."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voglio vedere Marco. → ___ voglio vedere.",
+          "options": [
+            "Li",
+            "Lo",
+            "La",
+            "Le"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "Li": "*Li* is plural. Marco is one man: *lo*.",
+            "La": "Marco is a man: *lo*.",
+            "Le": "*Le* is feminine plural."
+          },
+          "explanation": "With *volere/potere* + infinitive the pronoun can go before the first verb (*lo voglio vedere*) or on the end (*voglio vederlo*)."
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I want to eat it (the pizza)",
+          "answers": [
+            "La voglio mangiare",
+            "Voglio mangiarla"
+          ],
+          "bank": [
+            "la",
+            "lo",
+            "mangiare",
+            "mangiarla",
+            "mangiarlo",
+            "mangio",
+            "voglio"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Voglio mangiare la",
+              "why": "The pronoun attaches to the infinitive (*mangiarla*) or goes before *voglio*."
+            },
+            {
+              "wrong": "Voglio mangiarlo",
+              "why": "*pizza* is feminine: *-la*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Can I open it? (the window)",
+          "answers": [
+            "La posso aprire",
+            "Posso aprirla"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Posso aprirlo",
+              "why": "*finestra* is feminine: *-la*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We want to buy them (the shoes)",
+          "answers": [
+            "Le vogliamo comprare",
+            "Vogliamo comprarle"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Vogliamo comprarli",
+              "why": "*scarpe* is feminine plural: *-le*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Voglio vederlo",
+          "answers": [
+            "I want to see him",
+            "I want to see it"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "mangiarla",
+              "en": "to eat it (f.)"
+            },
+            {
+              "it": "mangiarlo",
+              "en": "to eat it (m.)"
+            },
+            {
+              "it": "vederli",
+              "en": "to see them (m.)"
+            },
+            {
+              "it": "vederle",
+              "en": "to see them (f.)"
+            },
+            {
+              "it": "aprirla",
+              "en": "to open it (f.)"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Voglio comprare il libro. → Voglio ___.",
+          "options": [
+            "comprarla",
+            "comprarli",
+            "comprarlo",
+            "comprare lo"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "comprarla": "*libro* is masculine: *-lo*.",
+            "comprarli": "One book is singular: *-lo*.",
+            "comprare lo": "Attach the pronoun: *comprarlo*."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u13l4",
+      "title": "In the past: l'ho mangiata",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho mangiato la pizza. → L'ho ___.",
+          "options": [
+            "mangiato",
+            "mangiati",
+            "mangiate",
+            "mangiata"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "mangiato": "When the pronoun comes first, the participle agrees with it. *Pizza* is feminine: *mangiata*.",
+            "mangiati": "*Mangiati* is masculine plural. One pizza: *mangiata*.",
+            "mangiate": "*Mangiate* is feminine plural. One pizza: *mangiata*."
+          },
+          "explanation": "With lo/la/li/le the participle agrees in gender and number: l'ho mangiato (m.), l'ho mangiata (f.), li ho mangiati, le ho mangiate."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho comprato il libro. → L'ho ___.",
+          "options": [
+            "comprato",
+            "comprata",
+            "comprati",
+            "comprate"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "comprata": "*libro* is masculine: *comprato*.",
+            "comprati": "One book is singular: *comprato*.",
+            "comprate": "*Comprate* is feminine plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho visto i ragazzi. → Li ho ___.",
+          "options": [
+            "visto",
+            "visti",
+            "viste",
+            "vista"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "visto": "*Li* is plural, so the participle is plural: *visti*.",
+            "viste": "*Viste* is feminine plural. *Ragazzi* is masculine: *visti*.",
+            "vista": "*Vista* is feminine singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Ho comprato le scarpe. → Le ho ___.",
+          "options": [
+            "comprato",
+            "comprati",
+            "comprate",
+            "comprata"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "comprato": "*Le* is plural, so *comprate*.",
+            "comprati": "*Scarpe* is feminine: *comprate*.",
+            "comprata": "*Comprata* is singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I ate it (the pizza)",
+          "answers": [
+            "L'ho mangiata"
+          ],
+          "bank": [
+            "lo",
+            "mangiato",
+            "la",
+            "l'",
+            "ho",
+            "mangiata"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'ho mangiato",
+              "why": "*pizza* is feminine, so the participle is *mangiata*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I saw him yesterday",
+          "answers": [
+            "L'ho visto ieri"
+          ],
+          "mistakes": [
+            {
+              "wrong": "L'ho vista ieri",
+              "why": "*Lo* is masculine: *visto*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "We bought them (the books)",
+          "answers": [
+            "Li abbiamo comprati"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Li abbiamo comprato",
+              "why": "The participle agrees with *li*: *comprati*."
+            },
+            {
+              "wrong": "Li abbiamo comprate",
+              "why": "*Libri* is masculine: *comprati*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "She ate them (the apples)",
+          "answers": [
+            "Le ha mangiate",
+            "Lei le ha mangiate"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le ha mangiato",
+              "why": "The participle agrees with *le*: *mangiate*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "L'ho letto",
+          "answers": [
+            "I read it",
+            "I have read it"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "l'ho mangiata",
+              "en": "I ate it (f.)"
+            },
+            {
+              "it": "l'ho mangiato",
+              "en": "I ate it (m.)"
+            },
+            {
+              "it": "li ho visti",
+              "en": "I saw them (m.)"
+            },
+            {
+              "it": "le ho viste",
+              "en": "I saw them (f.)"
+            },
+            {
+              "it": "l'ho vista",
+              "en": "I saw her"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Hai comprato la borsa? Sì, ___ comprata. (Yes, I bought it.)",
+          "options": [
+            "la ho",
+            "lo ho",
+            "ho la",
+            "l'ho"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "la ho": "*La* shortens to *l'* before *ho*: *l'ho*.",
+            "lo ho": "It is feminine, and the word shortens to *l'ho*.",
+            "ho la": "The pronoun goes before *ho*."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u13l5",
+      "title": "Mixed: non lo vedo",
+      "exercises": [
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ capisco. (I do not understand it, the lesson.)",
+          "options": [
+            "la",
+            "lo",
+            "li",
+            "le"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "lo": "*lezione* is feminine: *la*.",
+            "li": "*Li* is plural.",
+            "le": "*Le* is plural."
+          },
+          "explanation": "In a negative sentence *non* comes first, then the pronoun, then the verb: *non la capisco*."
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Non ___ vedo. (I do not see them, the keys.)",
+          "options": [
+            "li",
+            "le",
+            "la",
+            "lo"
+          ],
+          "answer": 1,
+          "whyWrong": {
+            "li": "*Chiavi* is feminine plural: *le*.",
+            "la": "*La* is singular.",
+            "lo": "*Lo* is masculine singular."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Marco compra il pane e ___ mangia. (… and eats it.)",
+          "options": [
+            "la",
+            "li",
+            "lo",
+            "le"
+          ],
+          "answer": 2,
+          "whyWrong": {
+            "la": "*pane* is masculine: *lo*.",
+            "li": "*Li* is plural.",
+            "le": "*Le* is feminine plural."
+          }
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Dove sono i libri? Non ___ trovo. (I cannot find them.)",
+          "options": [
+            "le",
+            "lo",
+            "la",
+            "li"
+          ],
+          "answer": 3,
+          "whyWrong": {
+            "le": "*Libri* is masculine: *li*.",
+            "lo": "*Lo* is singular.",
+            "la": "*La* is feminine singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "bank",
+          "source": "I do not see him",
+          "answers": [
+            "Non lo vedo"
+          ],
+          "bank": [
+            "la",
+            "vede",
+            "li",
+            "non",
+            "lo",
+            "vedo"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Lo non vedo",
+              "why": "*Non* comes first: *non lo vedo*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I do not understand it (the lesson)",
+          "answers": [
+            "Non la capisco"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Non lo capisco",
+              "why": "*lezione* is feminine: *la*."
+            },
+            {
+              "wrong": "La non capisco",
+              "why": "*Non* comes first."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "Do you know them? (tu, Marco and Anna)",
+          "answers": [
+            "Li conosci",
+            "Tu li conosci"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le conosci",
+              "why": "A mixed group takes the masculine plural: *li*."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "it-en",
+          "mode": "type",
+          "source": "Non li trovo",
+          "answers": [
+            "I cannot find them",
+            "I can't find them",
+            "I do not find them",
+            "I don't find them"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Match the pairs",
+          "pairs": [
+            {
+              "it": "non lo vedo",
+              "en": "I do not see him"
+            },
+            {
+              "it": "non la capisco",
+              "en": "I do not understand her/it"
+            },
+            {
+              "it": "non li trovo",
+              "en": "I cannot find them (m.)"
+            },
+            {
+              "it": "non le conosco",
+              "en": "I do not know them (f.)"
+            },
+            {
+              "it": "la aiuto",
+              "en": "I help her"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I help her",
+          "answers": [
+            "La aiuto",
+            "Io la aiuto"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Aiuto la",
+              "why": "The pronoun goes before the verb: *la aiuto*."
+            },
+            {
+              "wrong": "Lo aiuto",
+              "why": "She is a woman: *la*."
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "prompt": "Choose the correct form",
+          "question": "Cerco le chiavi ma non ___ trovo. (I look for the keys but cannot find them.)",
+          "options": [
+            "le",
+            "li",
+            "la",
+            "lo"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "li": "*Chiavi* is feminine: *le*.",
+            "la": "*La* is singular.",
+            "lo": "*Lo* is singular."
+          }
+        },
+        {
+          "type": "translate",
+          "dir": "en-it",
+          "mode": "type",
+          "source": "I invite them (Marco and Luca)",
+          "answers": [
+            "Li invito",
+            "Io li invito"
+          ],
+          "mistakes": [
+            {
+              "wrong": "Le invito",
+              "why": "Marco and Luca are men: *li*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "it": "lo",
+      "en": "him / it (m.)"
+    },
+    {
+      "it": "la",
+      "en": "her / it (f.)"
+    },
+    {
+      "it": "li",
+      "en": "them (m.)"
+    },
+    {
+      "it": "le",
+      "en": "them (f.)"
+    },
+    {
+      "it": "aiutare",
+      "en": "to help"
+    },
+    {
+      "it": "cercare",
+      "en": "to look for"
+    },
+    {
+      "it": "trovare",
+      "en": "to find"
+    },
+    {
+      "it": "invitare",
+      "en": "to invite"
+    },
+    {
+      "it": "conoscere",
+      "en": "to know (a person)"
+    },
+    {
+      "it": "capire",
+      "en": "to understand"
+    },
+    {
+      "it": "scarpa",
+      "en": "shoe",
+      "gender": "f",
+      "plural": "scarpe"
+    },
+    {
+      "it": "pane",
+      "en": "bread",
+      "gender": "m"
+    },
+    {
+      "it": "lezione",
+      "en": "lesson",
+      "gender": "f",
+      "plural": "lezioni"
+    },
+    {
+      "it": "mela",
+      "en": "apple",
+      "gender": "f",
+      "plural": "mele"
+    }
+  ],
+  "glossary": {
+    "aiutare": "to help",
+    "aiuto": "I help",
+    "aprirla": "to open it (f.)",
+    "aspetto": "I wait for",
+    "cercare": "to look for",
+    "cerco": "I look for",
+    "comprarle": "to buy them (f.)",
+    "comprata": "bought (f.)",
+    "comprati": "bought (m. pl.)",
+    "conoscere": "to know (a person)",
+    "conosci": "you know (a person)",
+    "conosco": "I know (a person)",
+    "invitare": "to invite",
+    "invito": "I invite",
+    "l'": "the (before a vowel); him, her, it",
+    "la": "the (f. sing.); her, it",
+    "le": "the (f. pl.); them (f.)",
+    "li": "them (m.)",
+    "lo": "the (m., special start); him, it",
+    "mangiarla": "to eat it (f.)",
+    "mangiarlo": "to eat it (m.)",
+    "mangiata": "eaten (f.)",
+    "trovare": "to find",
+    "trovo": "I find",
+    "vederle": "to see them (f.)",
+    "vederli": "to see them (m.)",
+    "vederlo": "to see him/it",
+    "vista": "seen (f.)",
+    "viste": "seen (f. pl.)",
+    "visti": "seen (m. pl.)"
+  }
+}
