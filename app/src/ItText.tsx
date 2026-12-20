@@ -1,5 +1,7 @@
 ﻿import { useState } from 'react'
-import { glossary, toItalian } from "./glossary"
+import { glossary, toItalian, singularOf } from "./glossary"
+
+const singularNote = (s: string[]) => (s.length ? ` · singular: ${s.join(", ")}` : "")
 
 type Seg = { t: string; bold?: boolean; skip?: boolean }
 
@@ -33,7 +35,7 @@ export function ItText({ text, reveal = false }: { text: string; reveal?: boolea
   return (
     <span className="ittext">
       {nodes}
-      {open && <span className="gloss"><b>{open}</b>: {glossary.get(open.toLowerCase())}</span>}
+      {open && <span className="gloss"><b>{open}</b>: {glossary.get(open.toLowerCase())}{singularNote(singularOf(open))}</span>}
     </span>
   )
 }
@@ -60,7 +62,7 @@ export function EnText({ text, prefer }: { text: string; prefer: string[] }) {
   return (
     <span className="ittext">
       {nodes}
-      {open && <span className="gloss"><b>{open}</b>: {toItalian(open, prefer).join(", ") || "no entry yet"}</span>}
+      {open && <span className="gloss"><b>{open}</b>: {toItalian(open, prefer).join(", ") || "no entry yet"}{singularNote([...new Set(toItalian(open, prefer).flatMap(singularOf))])}</span>}
     </span>
   )
 }

@@ -47,6 +47,29 @@ function withSiblings(words: string[]): string[] {
   return [...out]
 }
 
+// Plural -> singular, from the vocab lists (amici -> amico) plus the plural articles.
+const singularFromVocab = new Map<string, string>()
+for (const u of units)
+  for (const v of u.vocab)
+    if (v.plural && v.plural.toLowerCase() !== v.it.toLowerCase()) singularFromVocab.set(v.plural.toLowerCase(), v.it.toLowerCase())
+const ARTICLE_SINGULAR: Record<string, string[]> = { i: ['il'], gli: ['lo', "l'"], le: ['la', "l'"] }
+
+/** Singular form(s) of an Italian plural word, or [] when the word is not a known plural. */
+export function singularOf(word: string): string[] {
+  const w = word.toLowerCase()
+  if (ARTICLE_SINGULAR[w]) return ARTICLE_SINGULAR[w]
+  const v = singularFromVocab.get(w)
+  if (v) return [v]
+  const en = glossary.get(w)
+  if (!en || !isPlural(en) || /^(you|they|we)\b/.test(en)) return []
+  // plural adjectives and possessives: nuovi -> nuovo, nuove -> nuova, miei -> mio
+  const fem = /\(f\./.test(en)
+  return (byBase.get(base(en)) ?? []).filter((s) => {
+    const g = glossary.get(s)!
+    return s !== w && !isPlural(g) && /\(f\./.test(g) === fem
+  })
+}
+
 // Order masculine before feminine so pairs read "rosso, rossa".
 const rank = (w: string) => (/\(f\./.test(glossary.get(w) ?? '') ? 1 : 0)
 export const toItalian = (word: string, prefer: string[]) => {
