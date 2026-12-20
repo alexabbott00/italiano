@@ -47,7 +47,7 @@ export function Translate({ text }: { text: string }) {
 }
 
 /** English sentence where each word can be tapped to see the Italian word(s) for it. */
-export function EnText({ text, prefer, verbs = [] }: { text: string; prefer: string[]; verbs?: string[] }) {
+export function EnText({ text, prefer }: { text: string; prefer: string[] }) {
   const [open, setOpen] = useState<string | null>(null)
   const nodes = text.split(/(\([^)]*\))/g).flatMap((part, pi) => {
     if (part.startsWith('(')) return [<span key={pi}>{part}</span>]
@@ -60,7 +60,6 @@ export function EnText({ text, prefer, verbs = [] }: { text: string; prefer: str
   return (
     <span className="ittext">
       {nodes}
-      {verbs.length > 0 && <span className="verbhint"> ({verbs.join(", ")})</span>}
       {open && <span className="gloss"><b>{open}</b>: {toItalian(open, prefer).join(", ") || "no entry yet"}</span>}
     </span>
   )

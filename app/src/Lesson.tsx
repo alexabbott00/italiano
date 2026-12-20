@@ -4,7 +4,6 @@ import { checkText } from './check'
 import { rich, plain } from './rich'
 import { ConceptCard } from './ConceptCard'
 import { ItText, EnText, Translate } from "./ItText"
-import { verbsIn } from "./glossary"
 import { units, type Located } from './units'
 
 type Feedback = { ok: boolean; title: string; lines: string[]; answer?: string; answerIt?: boolean; italian?: string; translation?: string }
@@ -80,7 +79,7 @@ function ExTranslate({ ex, onDone, locked }: Props & { ex: Extract<Exercise, { t
     <>
       <h2 className="prompt">{toIt ? 'Translate to Italian' : 'Translate to English'}</h2>
       <p className="question">
-        {toIt ? <EnText text={ex.source} prefer={ex.answers.flatMap((a) => a.toLowerCase().match(/[\p{L}]+'?/gu) ?? [])} verbs={/\(\w+(are|ere|ire|rre|si)\)/i.test(ex.source) ? [] : verbsIn(ex.answers[0])} /> : <ItText text={ex.source} />}
+        {toIt ? <EnText text={ex.source} prefer={ex.answers.flatMap((a) => a.toLowerCase().match(/[\p{L}]+'?/gu) ?? [])} /> : <ItText text={ex.source} />}
       </p>
       {useBank ? (
         <>
