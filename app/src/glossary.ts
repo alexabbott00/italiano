@@ -20,4 +20,38 @@ const toInfinitive = (word: string) => {
 
 // English -> Italian lookup built from the glosses, for tapping words in "translate to Italian".
 const inv = buildInverse(glossary)
-export const toItalian = (word: string, prefer: string[]) => [...new Set(lookup(inv, word, prefer).map(toInfinitive))]
+// Function words whose Italian form depends on the noun: show every form, not just the one this sentence needs.
+const GENERIC: Record<string, string[]> = {
+  a: ['un', 'uno', 'una', "un'"],
+  an: ['un', 'uno', 'una', "un'"],
+  the: ['il', 'lo', "l'", 'la', 'i', 'gli', 'le'],
+}
+
+// Glosses with the gender/number markers removed: "red (f.)" and "red" both become "red".
+const base = (en: string) => en.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
+const isPlural = (en: string) => /\([^)]*pl/.test(en)
+const byBase = new Map<string, string[]>()
+for (const [it, en] of glossary) {
+  const b = base(en)
+  if (b) byBase.set(b, [...(byBase.get(b) ?? []), it])
+}
+
+/** The relevant Italian word(s) plus their gender siblings: rossa -> rosso, rossa; amica -> amico, amica. */
+function withSiblings(words: string[]): string[] {
+  const out = new Set(words)
+  for (const w of words) {
+    const en = glossary.get(w)
+    if (!en) continue
+    for (const sib of byBase.get(base(en)) ?? []) if (isPlural(en) || !isPlural(glossary.get(sib)!)) out.add(sib)
+  }
+  return [...out]
+}
+
+// Order masculine before feminine so pairs read "rosso, rossa".
+const rank = (w: string) => (/\(f\./.test(glossary.get(w) ?? '') ? 1 : 0)
+export const toItalian = (word: string, prefer: string[]) => {
+  const g = GENERIC[word.toLowerCase()]
+  if (g) return g
+  const found = withSiblings(lookup(inv, word, prefer)).sort((a, b) => rank(a) - rank(b))
+  return [...new Set(found.map(toInfinitive))].slice(0, 6)
+}
