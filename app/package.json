@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "test": "node scripts/validate.mjs && node scripts/test-hints.mjs",
+    "build": "npm test && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"
   },
