@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { schedule, nextLabel, newCard, type CardState, type Progress, type Rating } from './db'
 import { learnedWords } from './introduced'
 import type { VocabItem } from './types'
+import { useSaved } from './nav'
 
 type Card = { v: VocabItem; dir: 'it' | 'en' }
 type Dir = 'it' | 'en' | 'mix'
@@ -37,29 +38,37 @@ export function flashcardCounts(p: Progress) {
   return { words: words.length, fresh, newToday, learning, due, total: due + learning + newToday }
 }
 
-export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progress) => void; back: () => void }) {
+export function Flashcards({ path, go, leave, p, update }: {
+  path: string
+  go: (to: string) => void
+  leave: (to: string) => void
+  p: Progress
+  update: (p: Progress) => void
+}) {
   const words = useMemo(() => learnedWords(p), [p.lessons]) // eslint-disable-line react-hooks/exhaustive-deps
   const counts = flashcardCounts(p)
   const [dir, setDir] = useState<Dir>('mix')
-  const [queue, setQueue] = useState<Card[] | null>(null)
-  const [graded, setGraded] = useState(true)
-  const [i, setI] = useState(0)
+  // "cards" is the menu; "cards/study", "cards/cram" and "cards/removed" are the pages under it.
+  const [session, setSession] = useSaved(path, () => ({ queue: null as Card[] | null, graded: true, i: 0 }))
+  const { queue, graded, i } = session
+  const studying = path === 'cards/study' || path === 'cards/cram'
   const [flipped, setFlipped] = useState(false)
   const [menu, setMenu] = useState(false)
-  const [showRemoved, setShowRemoved] = useState(false)
-
   const front = () => (dir === 'mix' ? (Math.random() < 0.5 ? 'it' : 'en') : dir)
-  const startStudy = () => {
+  const makeStudy = () => {
     const now = Date.now()
     const due = words.filter((v) => active(p, v.it) && p.cards[v.it] && p.cards[v.it].due <= now)
       .sort((a, b) => p.cards[a.it].due - p.cards[b.it].due)
     const fresh = words.filter((v) => active(p, v.it) && !p.cards[v.it]).sort(() => Math.random() - 0.5).slice(0, NEW_PER_SESSION)
-    setQueue([...due, ...fresh].map((v) => ({ v, dir: front() })))
-    setGraded(true); setI(0); setFlipped(false)
+    return [...due, ...fresh].map((v) => ({ v, dir: front() }))
   }
-  const startCram = () => {
-    setQueue(words.filter((v) => active(p, v.it)).sort(() => Math.random() - 0.5).map((v) => ({ v, dir: front() })))
-    setGraded(false); setI(0); setFlipped(false)
+  const makeCram = () =>
+    words.filter((v) => active(p, v.it)).sort(() => Math.random() - 0.5).map((v) => ({ v, dir: front() }))
+  // Build the cards first and save them under the new page's name, which that page then reads.
+  const start = (to: 'cards/study' | 'cards/cram') => {
+    const next = { queue: to === 'cards/study' ? makeStudy() : makeCram(), graded: to === 'cards/study', i: 0 }
+    go(to)
+    try { sessionStorage.setItem(`italiano-page:${to}`, JSON.stringify(next)) } catch { /* storage unavailable */ }
   }
 
   const cur = queue?.[i]
@@ -69,7 +78,7 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
     if (!cur || !queue) return
     const until = ms === FOREVER ? FOREVER : Date.now() + ms
     update({ ...p, cards: { ...p.cards, [cur.v.it]: { ...(state ?? newCard()), suspendedUntil: until } } })
-    setQueue(queue.filter((c, idx) => idx < i || c.v.it !== cur.v.it))
+    setSession({ ...session, queue: queue.filter((c, idx) => idx < i || c.v.it !== cur.v.it) })
     setMenu(false); setFlipped(false)
   }
 
@@ -88,7 +97,7 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
     } else if (r === 'again') {
       next = [...queue, cur]
     }
-    setQueue(next); setFlipped(false); setI(i + 1)
+    setSession({ ...session, queue: next, i: i + 1 }); setFlipped(false)
   }
 
   useEffect(() => {
@@ -114,10 +123,10 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
     update({ ...p, cards })
   }
 
-  if (!queue && showRemoved) {
+  if (path === 'cards/removed') {
     return (
       <div className="screen">
-        <button className="linkbtn back" onClick={() => setShowRemoved(false)}>← Flashcards</button>
+        <button className="linkbtn back" onClick={() => leave('cards')}>← Flashcards</button>
         <h1>Removed words</h1>
         {!removed.length && <p className="muted">Nothing removed.</p>}
         <div className="list">
@@ -136,10 +145,10 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
     )
   }
 
-  if (!queue) {
+  if (!studying || !queue) {
     return (
       <div className="screen">
-        <button className="linkbtn back" onClick={back}>← Back</button>
+        <button className="linkbtn back" onClick={() => leave('')}>← Back</button>
         <h1>Flashcards</h1>
         <p className="muted">
           Only words you have met in a rule card or a completed lesson. How often a word returns depends on how well you rate it.
@@ -156,9 +165,9 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
             </button>
           ))}
         </div>
-        <button className="primary" disabled={!counts.total} onClick={startStudy}>Study now ({counts.total})</button>
-        <button className="primary alt" disabled={!words.length} onClick={startCram}>Practise all without scheduling ({words.length})</button>
-        {removed.length > 0 && <button className="linkbtn" onClick={() => setShowRemoved(true)}>Removed words ({removed.length})</button>}
+        <button className="primary" disabled={!counts.total} onClick={() => start('cards/study')}>Study now ({counts.total})</button>
+        <button className="primary alt" disabled={!words.length} onClick={() => start('cards/cram')}>Practise all without scheduling ({words.length})</button>
+        {removed.length > 0 && <button className="linkbtn" onClick={() => go('cards/removed')}>Removed words ({removed.length})</button>}
         {!words.length && <p className="muted">Finish a lesson to unlock your first words.</p>}
       </div>
     )
@@ -169,7 +178,7 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
       <div className="screen center">
         <h1>Session finished</h1>
         <p className="muted">Cards you struggled with will come back sooner.</p>
-        <button className="primary" onClick={() => setQueue(null)}>Done</button>
+        <button className="primary" onClick={() => leave('cards')}>Done</button>
       </div>
     )
   }
@@ -181,7 +190,7 @@ export function Flashcards({ p, update, back }: { p: Progress; update: (p: Progr
   return (
     <div className="screen">
       <header className="lhead">
-        <button className="icon" aria-label="Stop" onClick={() => setQueue(null)}>✕</button>
+        <button className="icon" aria-label="Stop" onClick={() => leave('cards')}>✕</button>
         <div className="bar"><div style={{ width: `${Math.round((i / queue.length) * 100)}%` }} /></div>
         <span className="muted small">{kind}</span>
       </header>

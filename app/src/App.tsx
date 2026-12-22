@@ -10,29 +10,22 @@ import {
   dueKeys, emptyProgress, exportProgress, grade, importProgress, loadProgress, saveProgress,
   type Progress,
 } from './db'
+import { useRoute, useSaved } from './nav'
 import type { Concept } from './types'
-
-type View =
-  | { k: 'home' }
-  | { k: 'unit'; id: string }
-  | { k: 'lesson'; unitId: string; lessonId: string }
-  | { k: "review" }
-  | { k: "general" }
-  | { k: "recap"; unitId: string }
-  | { k: "bank" }
-  | { k: "cards" }
-  | { k: 'settings' }
 
 const conceptMap: Record<string, Concept> = Object.fromEntries(units.map((u) => [u.concept.id, u.concept]))
 
 export default function App() {
   const [p, setP] = useState<Progress | null>(null)
-  const [view, setView] = useState<View>({ k: 'home' })
+  const { path, go, leave } = useRoute()
+  const [page = '', id = '', sub = ''] = path.split('/')
+  const unit = units.find((x) => x.id === id)
+  const lesson = unit?.lessons.find((x) => x.id === sub)
 
   useEffect(() => { loadProgress().then(setP) }, [])
 
   // On the home screen, scroll the next lesson's node into view (after loading and after each lesson).
-  const homeReady = view.k === 'home' && p !== null
+  const homeReady = page === '' && p !== null
   useEffect(() => {
     if (!homeReady) return
     const id = requestAnimationFrame(() =>
@@ -47,17 +40,18 @@ export default function App() {
   const doneCount = Object.keys(p.lessons).length
   const nextLesson = units.flatMap((u) => u.lessons.map((l) => ({ u, l }))).find(({ l }) => !p.lessons[l.id])
 
-  const Back = ({ to, label = 'Back' }: { to: View; label?: string }) => (
-    <button className="linkbtn back" onClick={() => setView(to)}>← {label}</button>
+  const Back = ({ to, label = 'Back' }: { to: string; label?: string }) => (
+    <button className="linkbtn back" onClick={() => leave(to)}>← {label}</button>
   )
 
-  if (view.k === 'lesson') {
-    const u = units.find((x) => x.id === view.unitId)!
-    const l = u.lessons.find((x) => x.id === view.lessonId)!
+  if (page === 'lesson' && unit && lesson) {
+    const u = unit
+    const l = lesson
     const items = l.exercises.map((ex, i) => ({ key: `${l.id}#${i}`, ex, unit: u, lessonId: l.id }))
     let latest = p
     return (
       <Lesson
+        key={path} path={path}
         title={`${u.title}: ${l.title}`} items={items} concepts={conceptMap}
         onGrade={(key, ok) => { latest = grade(latest, key, ok); update(latest) }}
         onFinish={() => {
@@ -66,14 +60,14 @@ export default function App() {
             concepts: { ...latest.concepts, [u.concept.id]: true },
             lessons: { ...latest.lessons, [l.id]: { done: (latest.lessons[l.id]?.done ?? 0) + 1 } },
           })
-          setView({ k: 'unit', id: u.id })
+          leave(`unit/${u.id}`)
         }}
-        onExit={() => setView({ k: 'unit', id: u.id })}
+        onExit={() => leave(`unit/${u.id}`)}
       />
     )
   }
 
-  if (view.k === "general") {
+  if (page === "general") {
     const items = exercises
       .filter((e) => p.lessons[e.lessonId])
       .sort(() => Math.random() - 0.5)
@@ -81,15 +75,16 @@ export default function App() {
     let latest = p
     return (
       <Lesson
+        key={path} path={path}
         title="General review" items={items} concepts={conceptMap}
         onGrade={(key, ok) => { latest = grade(latest, key, ok); update(latest) }}
-        onFinish={() => setView({ k: "home" })} onExit={() => setView({ k: "home" })}
+        onFinish={() => leave("")} onExit={() => leave("")}
       />
     )
   }
 
-  if (view.k === "recap") {
-    const u = units.find((x) => x.id === view.unitId)!
+  if (page === "recap" && unit) {
+    const u = unit
     const items = u.lessons
       .flatMap((l) => l.exercises.map((ex, i) => ({ key: `${l.id}#${i}`, ex, unit: u, lessonId: l.id })))
       .sort(() => Math.random() - 0.5)
@@ -97,37 +92,39 @@ export default function App() {
     let latest = p
     return (
       <Lesson
+        key={path} path={path}
         title={`Recap: ${u.title}`} items={items} concepts={conceptMap}
         onGrade={(key, ok) => { latest = grade(latest, key, ok); update(latest) }}
-        onFinish={() => setView({ k: "home" })} onExit={() => setView({ k: "home" })}
+        onFinish={() => leave("")} onExit={() => leave("")}
       />
     )
   }
 
-  if (view.k === 'review') {
+  if (page === 'review') {
     const set = new Set(due)
     const items = exercises.filter((e) => set.has(e.key)).sort(() => Math.random() - 0.5).slice(0, 15)
     let latest = p
     return (
       <Lesson
+        key={path} path={path}
         title="Review" items={items} concepts={conceptMap}
         onGrade={(key, ok) => { latest = grade(latest, key, ok); update(latest) }}
-        onFinish={() => setView({ k: 'home' })} onExit={() => setView({ k: 'home' })}
+        onFinish={() => leave('')} onExit={() => leave('')}
       />
     )
   }
 
-  if (view.k === 'unit') {
-    const u = units.find((x) => x.id === view.id)!
+  if (page === 'unit' && unit) {
+    const u = unit
     return (
       <div className="screen">
-        <Back to={{ k: 'home' }} />
+        <Back to="" />
         <h1>{u.title}</h1>
         <ConceptCard c={u.concept} />
         <h3>Lessons</h3>
         <div className="list">
           {u.lessons.map((l, i) => (
-            <button key={l.id} className="row" onClick={() => setView({ k: 'lesson', unitId: u.id, lessonId: l.id })}>
+            <button key={l.id} className="row" onClick={() => go(`lesson/${u.id}/${l.id}`)}>
               <span>{i + 1}. {l.title}</span>
               <span className="muted">{p.lessons[l.id] ? 'Done' : `${l.exercises.length} exercises`}</span>
             </button>
@@ -137,14 +134,14 @@ export default function App() {
     )
   }
 
-  if (view.k === "cards") return <Flashcards p={p} update={update} back={() => setView({ k: "home" })} />
+  if (page === "cards") return <Flashcards key={path} path={path} go={go} leave={leave} p={p} update={update} />
 
-  if (view.k === 'bank') return <Bank p={p} back={() => setView({ k: 'home' })} />
+  if (page === 'bank') return <Bank p={p} openId={id} go={go} leave={leave} />
 
-  if (view.k === 'settings') {
+  if (page === 'settings') {
     return (
       <div className="screen">
-        <Back to={{ k: 'home' }} />
+        <Back to="" />
         <h1>Settings</h1>
         <p className="muted">Progress is saved on this device only. Export a copy to back it up or move it.</p>
         <button className="primary" onClick={() => exportProgress(p)}>Export progress</button>
@@ -167,32 +164,33 @@ export default function App() {
         <h1>Italiano</h1>
       </header>
       <div className="list">
-        <button className="row" disabled={!doneCount} onClick={() => setView({ k: "general" })}>
+        <button className="row" disabled={!doneCount} onClick={() => go("general")}>
           <span>General review<small>Mixed practice from everything you have completed</small></span><span className="muted">{doneCount} lessons</span>
         </button>
-        <button className="row" disabled={!due.length} onClick={() => setView({ k: 'review' })}>
+        <button className="row" disabled={!due.length} onClick={() => go('review')}>
           <span>Due for review</span><span className="muted">{due.length} due</span>
         </button>
-        <button className="row" disabled={!learnedWords(p).length} onClick={() => setView({ k: "cards" })}>
+        <button className="row" disabled={!learnedWords(p).length} onClick={() => go("cards")}>
           <span>Flashcards</span><span className="muted">{flashcardCounts(p).total} to study</span>
         </button>
-        <button className="row" onClick={() => setView({ k: 'bank' })}><span>Knowledge bank</span><span className="muted">Concepts and vocabulary</span></button>
+        <button className="row" onClick={() => go('bank')}><span>Knowledge bank</span><span className="muted">Concepts and vocabulary</span></button>
       </div>
       {units.map((u) => (
         <Roadmap key={u.id} unit={u} p={p} nextLessonId={nextLesson?.l.id}
-          openRule={() => setView({ k: "unit", id: u.id })}
-          openRecap={() => setView({ k: "recap", unitId: u.id })}
-          openLesson={(lessonId) => setView({ k: "lesson", unitId: u.id, lessonId })} />
+          openRule={() => go(`unit/${u.id}`)}
+          openRecap={() => go(`recap/${u.id}`)}
+          openLesson={(lessonId) => go(`lesson/${u.id}/${lessonId}`)} />
       ))}
-      <button className="linkbtn" onClick={() => setView({ k: 'settings' })}>Settings</button>
+      <button className="linkbtn" onClick={() => go('settings')}>Settings</button>
     </div>
   )
 }
 
-function Bank({ p, back }: { p: Progress; back: () => void }) {
-  const [tab, setTab] = useState<'c' | 'v'>('c')
-  const [q, setQ] = useState('')
-  const [open, setOpen] = useState<Concept | null>(null)
+function Bank({ p, openId, go, leave }: { p: Progress; openId: string; go: (to: string) => void; leave: (to: string) => void }) {
+  const [{ tab, q }, setFilter] = useSaved('bank', () => ({ tab: 'c' as 'c' | 'v', q: '' }))
+  const setTab = (t: 'c' | 'v') => setFilter({ tab: t, q })
+  const setQ = (s: string) => setFilter({ tab, q: s })
+  const open = conceptMap[openId]
   const met = units.filter((u) => p.concepts[u.concept.id])
   const vocab = useMemo(
     () => learnedWords(p)
@@ -201,11 +199,11 @@ function Bank({ p, back }: { p: Progress; back: () => void }) {
     [p, q],
   )
   if (open) return (
-    <div className="screen"><button className="linkbtn back" onClick={() => setOpen(null)}>← Bank</button><ConceptCard c={open} /></div>
+    <div className="screen"><button className="linkbtn back" onClick={() => leave('bank')}>← Bank</button><ConceptCard c={open} /></div>
   )
   return (
     <div className="screen">
-      <button className="linkbtn back" onClick={back}>← Back</button>
+      <button className="linkbtn back" onClick={() => leave('')}>← Back</button>
       <h1>Knowledge bank</h1>
       <div className="tabs">
         <button className={tab === 'c' ? 'on' : ''} onClick={() => setTab('c')}>Concepts</button>
@@ -216,7 +214,7 @@ function Bank({ p, back }: { p: Progress; back: () => void }) {
         <div className="list">
           {!met.length && <p className="muted">Concepts appear here once you start a lesson in their unit.</p>}
           {met.filter((u) => (u.concept.title + u.concept.rule).toLowerCase().includes(q.toLowerCase())).map((u) => (
-            <button key={u.id} className="row" onClick={() => setOpen(u.concept)}><span>{u.concept.title}</span><span className="muted">Unit {u.order}</span></button>
+            <button key={u.id} className="row" onClick={() => go(`bank/${u.concept.id}`)}><span>{u.concept.title}</span><span className="muted">Unit {u.order}</span></button>
           ))}
         </div>
       ) : (

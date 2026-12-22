@@ -4,7 +4,8 @@ import { checkText } from './check'
 import { rich, plain } from './rich'
 import { ConceptCard } from './ConceptCard'
 import { ItText, EnText, Translate } from "./ItText"
-import { units, type Located } from './units'
+import { units, allExercises, type Located } from './units'
+import { useSaved, usePopup } from './nav'
 
 type Feedback = { ok: boolean; title: string; lines: string[]; answer?: string; answerIt?: boolean; italian?: string; translation?: string }
 const shuffle = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5)
@@ -156,6 +157,7 @@ function ExMatch({ ex, onDone, locked }: Props & { ex: Extract<Exercise, { type:
 }
 
 export function Lesson(props: {
+  path: string
   title: string
   items: Located[]
   concepts: Record<string, Concept>
@@ -163,17 +165,23 @@ export function Lesson(props: {
   onFinish: () => void
   onExit: () => void
 }) {
-  const [queue, setQueue] = useState(props.items)
-  const [i, setI] = useState(0)
-  const [fb, setFb] = useState<Feedback | null>(null)
-  const [graded, setGraded] = useState<Set<string>>(new Set())
-  const [requeues, setRequeues] = useState<Record<string, number>>({})
-  const [showCard, setShowCard] = useState<Concept | null>(null)
+  // Saved per page, so a refresh carries on from the same question.
+  const [run, setRun] = useSaved(props.path, () => ({
+    keys: props.items.map((x) => x.key),
+    i: 0,
+    fb: null as Feedback | null,
+    graded: [] as string[],
+    requeues: {} as Record<string, number>,
+  }))
+  const byKey = useMemo(() => new Map(allExercises().map((x) => [x.key, x])), [])
+  const queue = run.keys.flatMap((k) => byKey.get(k) ?? [])
+  const { i, fb, requeues } = run
+  const [cardOpen, openCard, closeCard] = usePopup('card')
   const cur = queue[i]
 
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
-      if (e.key !== "Enter" || e.repeat || e.shiftKey || showCard) return
+      if (e.key !== "Enter" || e.repeat || e.shiftKey || cardOpen) return
       if ((e.target as HTMLElement).tagName === "BUTTON") return
       const btn = document.querySelector<HTMLButtonElement>(".fb .primary, .exbody .primary:not(:disabled), .screen.center .primary")
       if (btn) { e.preventDefault(); btn.click() }
@@ -197,17 +205,18 @@ export function Lesson(props: {
   const progress = Math.min(100, Math.round((i / queue.length) * 100))
 
   function done(f: Feedback) {
-    setFb(f)
-    if (!graded.has(cur.key)) {
-      setGraded(new Set(graded).add(cur.key))
-      props.onGrade(cur.key, f.ok)
-    }
-    if (!f.ok && (requeues[cur.key] ?? 0) < 2) {
-      setRequeues({ ...requeues, [cur.key]: (requeues[cur.key] ?? 0) + 1 })
-      setQueue([...queue, cur])
-    }
+    const first = !run.graded.includes(cur.key)
+    const again = !f.ok && (requeues[cur.key] ?? 0) < 2
+    setRun({
+      ...run,
+      fb: f,
+      graded: first ? [...run.graded, cur.key] : run.graded,
+      requeues: again ? { ...requeues, [cur.key]: (requeues[cur.key] ?? 0) + 1 } : requeues,
+      keys: again ? [...run.keys, cur.key] : run.keys,
+    })
+    if (first) props.onGrade(cur.key, f.ok)
   }
-  const next = () => { setFb(null); setI(i + 1) }
+  const next = () => setRun({ ...run, fb: null, i: i + 1 })
   const common = { onDone: done, locked: !!fb }
 
   return (
@@ -215,7 +224,7 @@ export function Lesson(props: {
       <header className="lhead">
         <button className="icon" aria-label="Exit lesson" onClick={props.onExit}>✕</button>
         <div className="bar"><div style={{ width: `${progress}%` }} /></div>
-        {concept && <button className="linkbtn" onClick={() => setShowCard(concept)}>Rule</button>}
+        {concept && <button className="linkbtn" onClick={openCard}>Rule</button>}
       </header>
       <main key={`${i}`} className="exbody">
         {ex.type === 'mc' && <ExMC ex={ex} {...common} />}
@@ -229,16 +238,16 @@ export function Lesson(props: {
           {fb.italian && <div className="ans"><ItText text={fb.italian} /> {fb.translation && <Translate text={fb.translation} />}</div>}
           {fb.lines.map((l, k) => <p key={k}>{rich(l)}</p>)}
           <div className="fbrow">
-            {!fb.ok && concept && <button className="linkbtn" onClick={() => setShowCard(concept)}>See the rule</button>}
+            {!fb.ok && concept && <button className="linkbtn" onClick={openCard}>See the rule</button>}
             <button className="primary" onClick={next}>Continue</button>
           </div>
         </footer>
       )}
-      {showCard && (
-        <div className="modal" onClick={() => setShowCard(null)}>
+      {cardOpen && concept && (
+        <div className="modal" onClick={closeCard}>
           <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            <ConceptCard c={showCard} />
-            <button className="primary" onClick={() => setShowCard(null)}>Back to lesson</button>
+            <ConceptCard c={concept} />
+            <button className="primary" onClick={closeCard}>Back to lesson</button>
           </div>
         </div>
       )}
