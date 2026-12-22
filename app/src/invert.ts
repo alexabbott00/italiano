@@ -5,6 +5,8 @@ export type Inverse = Map<string, Set<string>>
 export function buildInverse(glossary: Map<string, string>): Inverse {
   const inv: Inverse = new Map()
   for (const [it, en] of glossary) {
+    // Deliberately wrong forms stay tappable in Italian but are never offered as a translation.
+    if (/\((wrong|incorrect)\b|\(-[a-z/-]+ ending\)/i.test(en)) continue
     const words = en.toLowerCase().replace(/\([^)]*\)/g, ' ').match(/[a-z]+(?:'[a-z]+)*/g) ?? []
     for (const w of words) {
       if (!inv.has(w)) inv.set(w, new Set())
